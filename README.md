@@ -3,6 +3,9 @@ Python Qaunt Trading + AI(LLM) Live Research
 
 ## Additional project: Mobile AI Super App
 
+**Development roadmap:** [Phased development plan](docs/mobile-ai-super-app/development-plan.md)
+
+
 This repository also tracks the design and future development of a **mobile-only, local-first AI Super App**. The product concept is to let users install multiple AI Mini Apps, local AI models and collaborating AI agents on a smartphone, with inference performed on the device using available CPU/GPU/NPU resources.
 
 ### Core requirements
