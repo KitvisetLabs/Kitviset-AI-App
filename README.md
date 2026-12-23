@@ -20,4 +20,12 @@ This repository also tracks the design and future development of a **mobile-only
 
 **Project specification:** [docs/mobile-ai-super-app/README.md](docs/mobile-ai-super-app/README.md)
 
+
+### Feasibility and MVP documents
+- [MVP specification](docs/mobile-ai-super-app/mvp-spec.md)
+- [Device and platform compatibility matrix](docs/mobile-ai-super-app/device-compatibility-matrix.md)
+- [Architecture Decision Records (ADRs)](docs/mobile-ai-super-app/decisions/)
+
+**Current Phase 0 status:** Initial architecture decisions and feasibility documents have been drafted. Runtime, Mini App distribution and device support remain subject to prototype testing and platform-policy review.
+
 **Status:** Requirements and architecture concept documented; implementation and platform feasibility work remain pending. This is a separate workstream from the existing Python Quant Trading / AI Live Research project.
