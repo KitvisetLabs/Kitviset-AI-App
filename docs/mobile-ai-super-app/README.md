@@ -1,0 +1,289 @@
+# Mobile AI Super App
+## Project vision and requirements
+
+**Status:** Concept / architecture specification — not yet implemented  
+**Product direction:** Mobile-only, local-first, offline-capable, open developer ecosystem  
+**Repository:** https://github.com/KitvisetLabs/Kitviset-AI-App
+
+> This document records the agreed product direction. It is a design baseline for contributors and AI coding/research agents, not a claim that the application or its components already exist.
+
+## 1. Executive vision
+
+Build a mobile-only AI Super App that turns one smartphone into a platform for installing and using many independent AI applications (Mini Apps), AI models, and collaborating AI agents.
+
+The app should feel like a collection of capable AI products—chat assistants, image creators, video tools, voice assistants, coding tools, research agents and business assistants—while performing AI inference locally on the phone.
+
+The platform must **not call cloud AI services or cloud AI inference APIs**. Internet access is used only when the user chooses to download or update the Super App, Mini Apps, models, runtimes, or other required packages. Once all required components are installed, supported tasks must run offline on the device.
+
+## 2. Non-negotiable product principles
+
+1. **Mobile only:** no desktop application is in scope.
+2. **Cross-mobile-platform design:** target Android, iOS and other mobile operating systems where technically and legally feasible.
+3. **Local inference:** AI computation runs on the phone using its available CPU, GPU and/or NPU.
+4. **No cloud AI inference:** no remote AI API fallback, hidden cloud processing, or mandatory cloud account for inference.
+5. **Offline after installation:** the user can disconnect from the internet and continue using installed features, subject to each feature's local resource requirements.
+6. **User control:** users choose what to install, update, run, grant permissions to, and remove.
+7. **Shared local models:** multiple Mini Apps can reuse one installed model rather than storing duplicate copies.
+8. **Open ecosystem:** independent developers can build and distribute Mini Apps, model adapters and agent tools through documented standards.
+9. **Security by default:** downloaded packages and models are verified, permission-scoped and isolated.
+10. **Honest compatibility:** the platform must show device requirements and verified compatibility rather than promising every model will run on every phone.
+
+## 3. User-facing capabilities
+
+### 3.1 AI communication
+- Text chat and conversational assistants.
+- Local conversation history and user-controlled data storage.
+- Optional local speech input and spoken responses.
+
+### 3.2 Image
+- Text-to-image generation where supported by the device.
+- Image editing and image-to-image workflows.
+- Local image understanding and visual assistance.
+
+### 3.3 Video
+- Video generation and image-to-video workflows using models that fit the device.
+- Local video editing, transformation and enhancement tools.
+- Clear limits for resolution, duration, memory and processing time.
+
+### 3.4 Voice and audio
+- Speech recognition, text-to-speech and voice conversation.
+- Audio generation or transformation where suitable local models exist.
+- Offline voice processing after required assets are installed.
+
+### 3.5 Coding and development
+- Local coding assistants.
+- Code explanation, generation, refactoring and debugging.
+- Project-aware tools with explicit file permissions and user approval for sensitive actions.
+
+### 3.6 AI Agents
+Users can create and run multiple local agents, including Personal Assistant, Research, Business, Coding, Image Creator, Video Creator and Voice agents.
+
+Agents can delegate tasks to one another, call approved local tools, and use shared local models through an Agent Manager / Orchestrator. Agent collaboration must remain on-device unless the user explicitly uses a separate non-inference network feature; cloud AI inference is outside this project's scope.
+
+## 4. Core platform architecture
+
+The Super App is the mobile shell, launcher, local runtime host and discovery/installation experience. Mini Apps are independent feature packages that run inside controlled platform capabilities.
+
+### 4.1 Mobile Super App Shell
+- Home screen and Mini App launcher.
+- Local account/profile and preferences where needed; core inference must not depend on a cloud identity service.
+- Installation, update, removal and storage management interfaces.
+- Offline status and device capability indicators.
+
+### 4.2 Mini App Store / Package Manager
+- Browse, search, install, update and uninstall Mini Apps.
+- Support community, developer and curated repositories.
+- Resolve dependencies and model requirements.
+- Offer one-click installation of a Mini App together with its required runtime, model and assets.
+- Show package version, publisher, permissions, license, integrity and compatibility before installation.
+
+### 4.3 AI Model Store and Model Source Connectors
+Support multiple model sources rather than depending on a single vendor:
+- Hugging Face model repositories.
+- GitHub releases and repositories.
+- Ollama model library where compatible artifacts are available.
+- ModelScope.
+- Custom repositories and developer-hosted registries.
+
+A source connector retrieves metadata and artifacts. The platform must inspect the model's actual format, architecture, license and runtime requirements; a repository listing alone does not establish that a model is mobile-compatible or commercially usable.
+
+### 4.4 Model Manager
+- Download, verify, import, index, update and remove models.
+- Track model versions, hashes, provenance, licenses and compatibility.
+- Store a single shared copy when multiple Mini Apps use the same model artifact.
+- Track which Mini Apps and agents depend on each model.
+- When uninstalling a Mini App, do not delete a shared model still used elsewhere. If a model becomes unused, ask the user before deleting it.
+- Support model storage locations and user-controlled storage cleanup.
+
+### 4.5 Local AI Runtime and adapters
+Provide a common local inference interface with platform/runtime adapters. Candidate technologies to evaluate include:
+- llama.cpp for supported LLM formats such as GGUF.
+- ONNX Runtime for supported ONNX models.
+- LiteRT for supported mobile ML workloads.
+- Core ML for iOS acceleration and model execution.
+- MLC LLM for supported devices and model configurations.
+
+These are candidates, not a commitment that every runtime supports every device or model. Safetensors is primarily a weight-storage/interchange format; it does not by itself guarantee direct mobile execution. Conversion, quantization or compilation may be required.
+
+### 4.6 Agent Manager / Orchestrator
+- Create, configure, pause, resume and remove local agents.
+- Define agent identity, purpose, tools, model preferences and permissions.
+- Coordinate multi-agent workflows and task delegation.
+- Maintain local task state and logs.
+- Apply resource limits, cancellation and user approval gates.
+- Ensure agents cannot bypass the Mini App permission system or operating-system sandbox.
+
+### 4.7 Local Resource Manager
+Inspect and manage available RAM and storage, CPU/GPU/NPU capabilities, device temperature and thermal throttling signals where available, battery and power state, model memory estimates, runtime requirements, concurrent inference jobs and task queues.
+
+Load models on demand, reuse loaded models when practical, unload idle models safely, and warn users before memory- or storage-intensive operations. Background execution and task resumption are best-effort because mobile operating systems control app lifecycle and background limits.
+
+### 4.8 Permission and sandbox system
+Mini Apps must not receive unrestricted access to device resources. Use explicit, revocable permissions for:
+- Files and folders.
+- Camera and microphone.
+- Photos and media.
+- Location, contacts or other sensitive device capabilities, if a specific Mini App genuinely needs them.
+- Network access (disabled by default for inference packages; download/update access is handled by the platform).
+- Inter-Mini-App communication and agent tools.
+
+Downloaded packages must not execute arbitrary native code with unrestricted privileges.
+
+## 5. Mini App package and developer ecosystem
+
+Proposed package extension: **.aipack**.
+
+A package may include a manifest, user interface, application logic, static assets and localization, declared permissions, model and runtime dependencies, version constraints and compatibility declarations, publisher identity, integrity hashes/signatures and license information.
+
+### 5.1 Runtime approach
+Evaluate a constrained runtime such as WebView plus WebAssembly and a permissioned Mini App SDK/API. Native platform adapters may provide approved device and inference capabilities.
+
+Do not assume that downloading and executing arbitrary APK/DEX or equivalent native code is acceptable on every platform. iOS distribution and code-execution rules require a platform-specific design and review.
+
+### 5.2 Developer SDK
+Publish stable APIs for Mini App lifecycle and navigation, model discovery and requests, local inference sessions, permissioned file and media access, agent creation and orchestration, resource estimates and task scheduling, local notifications and user approval prompts, localization and accessibility.
+
+### 5.3 Distribution and business models
+Allow developers to choose supported distribution and monetization approaches, such as open-source Mini Apps, freeware, freemium, paid Mini Apps, paid model downloads, subscriptions or commercial licenses where permitted by platform rules.
+
+Do not label all open-weight models as open source or assume commercial use is permitted. Display the exact license and restrictions supplied by the model publisher and require users/developers to comply with them.
+
+## 6. Offline operation and data boundaries
+
+Offline capability means that, after installation, an enabled feature can complete its AI inference without sending prompts, files, audio, images, video or model inputs to a remote AI service.
+
+The offline installation set may include the Mini App package and assets, model weights and tokenizer files, runtime libraries and platform adapters, dependencies and configuration, required local safety resources and metadata, and license notices and provenance records.
+
+The app should provide a visible network policy and clear status. Download/update operations require internet access; core inference must not silently fall back to a cloud service. Optional non-AI network features, if ever introduced, must be separately declared, permissioned and outside the inference path.
+
+## 7. Security, privacy and supply-chain requirements
+
+- Verify checksums and signatures where available.
+- Record source, publisher, version and provenance.
+- Inspect manifests and dependency declarations.
+- Display license terms before use.
+- Use least-privilege permissions and sandbox isolation.
+- Keep user data and inference artifacts local by default.
+- Protect local model files and conversation data according to user-selected security settings.
+- Provide safe update and rollback mechanisms.
+- Treat model files, prompts, agent tools and Mini App content as untrusted input.
+- Maintain a vulnerability reporting process and security documentation.
+
+## 8. Device compatibility and engineering constraints
+
+“Support all mobile operating systems” is a portability goal, not a guarantee that every feature runs identically everywhere. Implement platform adapters and maintain a tested device/runtime compatibility matrix.
+
+Important constraints:
+- Android and iOS have different sandbox, storage, background execution, hardware acceleration and distribution rules.
+- Flutter may be evaluated for shared UI, but it does not make inference runtimes automatically cross-platform.
+- Model file size is not equal to inference RAM usage. Weights, KV cache, activations and runtime buffers also consume memory.
+- Image and especially video generation can exceed the practical memory, battery or thermal budget of many phones.
+- Quantized or smaller models may be needed for constrained devices.
+- Some model architectures or operators may not be supported by a given runtime or accelerator.
+- Long-running background tasks cannot be guaranteed when the OS suspends or terminates an app.
+
+The product should adapt model choice, context length, resolution, output duration and concurrency to actual device capability.
+
+## 9. Suggested repository structure
+
+This project can be developed within this repository as a clearly separated workstream:
+
+- docs/mobile-ai-super-app/ — product and architecture specifications.
+- apps/mobile-shell/ — mobile Super App shell.
+- core/miniapp-runtime/ — sandboxed Mini App runtime.
+- core/package-manager/ — package installation and lifecycle.
+- core/model-manager/ — shared local model lifecycle.
+- core/model-source-connectors/ — model source integrations.
+- core/inference-runtime/ — local inference abstraction.
+- core/agent-orchestrator/ — local multi-agent coordination.
+- core/resource-manager/ — device-aware scheduling.
+- core/permissions/ — permission enforcement.
+- core/local-storage/ — local data and artifact storage.
+- platform/android/ and platform/ios/ — native platform adapters.
+- specs/ — package, model, agent and SDK standards.
+- examples/ and tests/ — reference apps and validation.
+
+This is a proposed target layout. Directories should be created as implementation begins, not represented as completed components prematurely.
+
+## 10. Development roadmap
+
+### Phase 0 — Specification and feasibility
+- Freeze product principles and non-goals.
+- Define Mini App, model and agent manifests.
+- Research Android and iOS distribution/runtime constraints.
+- Establish device capability tiers and benchmark methodology.
+- Select an initial supported model family and runtime.
+
+### Phase 1 — Local inference proof of concept
+- Build a minimal mobile shell.
+- Download/import one compatible model.
+- Run text inference fully offline.
+- Verify network isolation during inference.
+- Measure RAM, storage, latency, battery and thermal behavior.
+
+### Phase 2 — Model Manager
+- Add model sources, integrity verification and license metadata.
+- Add shared model storage and dependency tracking.
+- Add safe model lifecycle and storage management.
+
+### Phase 3 — Mini App platform
+- Define and validate .aipack manifests.
+- Implement a sandboxed Mini App runtime and SDK.
+- Add install/update/uninstall and permission prompts.
+- Publish a sample chat Mini App.
+
+### Phase 4 — Agents and multimodal features
+- Implement local Agent Manager and orchestration.
+- Add voice, image and coding Mini Apps.
+- Evaluate video workflows on supported device tiers.
+- Add resource-aware task queues and recovery.
+
+### Phase 5 — Open ecosystem
+- Publish developer documentation and examples.
+- Add community registries and signing/publishing workflows.
+- Add compatibility reports, benchmarks and security review.
+- Expand platform adapters as feasible.
+
+## 11. Acceptance criteria
+
+A milestone is not complete merely because its UI exists. Demonstrate and test:
+1. A model can be installed and verified from a declared source.
+2. An installed AI Mini App completes inference with the phone disconnected from the internet.
+3. Network inspection confirms no remote AI inference request is made.
+4. Multiple Mini Apps can share one model installation.
+5. Removing one Mini App does not delete a model still used by another.
+6. Permissions are explicit, revocable and enforced.
+7. Unsupported model/device combinations fail with a clear explanation rather than silently using cloud inference.
+8. Resource use, latency and thermal behavior are measured on named test devices.
+9. Agent-to-agent workflows execute locally and respect permissions and resource limits.
+10. Each release documents tested operating systems, devices, model formats and known limitations.
+
+## 12. Non-goals and open research questions
+
+Out of scope:
+- Desktop application development.
+- Cloud AI inference or remote AI API fallback.
+- A claim that every open model can run on every smartphone.
+- Unrestricted execution of arbitrary downloaded native applications.
+
+Research questions for contributors:
+- Which cross-platform UI and package-runtime combination best satisfies Android and iOS rules?
+- Which runtime adapters should be implemented first?
+- What manifest schema best describes models, licenses, hardware needs and dependencies?
+- How should Mini App signing, repository trust and reproducible builds work?
+- What device tiers and benchmark suite should define supported workloads?
+- How should local agent memory, permissions and recovery be represented?
+
+## 13. Contribution guidance for AI agents and human developers
+
+Before implementing a feature:
+1. Read this specification and the relevant architecture documents.
+2. Preserve the mobile-only, local-inference and no-cloud-AI requirements.
+3. Do not claim a feature is implemented until code and tests demonstrate it.
+4. Document assumptions, platform limitations and license implications.
+5. Prefer small, independently testable components and interoperable interfaces.
+6. Update this project overview and roadmap when requirements or implementation status change.
+
+---
+
+**Current status:** Requirements captured; implementation, runtime selection and platform feasibility work remain to be done.
