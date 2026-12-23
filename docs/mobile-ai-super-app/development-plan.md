@@ -359,3 +359,17 @@ All decisions should be recorded as ADRs with context, options, evidence, decisi
 ---
 
 **Planning status:** Ready for feasibility work and MVP scoping. No implementation should be described as complete until the relevant release gate has passed.
+
+
+## 16. Phase 0 working documents
+
+The following documents are the current Phase 0 baseline. Their decisions are proposed until validated by prototypes and device measurements:
+
+- [ADR 0001 — Mobile platform strategy](./decisions/0001-mobile-platform-strategy.md)
+- [ADR 0002 — Local inference runtime strategy](./decisions/0002-local-inference-runtime.md)
+- [ADR 0003 — Mini App packaging and sandbox](./decisions/0003-mini-app-sandbox.md)
+- [ADR 0004 — Model manifest and shared storage](./decisions/0004-model-manifest-and-storage.md)
+- [MVP specification](./mvp-spec.md)
+- [Device and platform compatibility matrix](./device-compatibility-matrix.md)
+
+**Important unresolved risk:** iOS distribution rules constrain downloaded executable/interpreted code and App Store storefront behavior. The Mini App catalog and execution model must be reviewed against current platform rules before implementation is committed.
