@@ -29,3 +29,13 @@ This repository also tracks the design and future development of a **mobile-only
 **Current Phase 0 status:** Initial architecture decisions and feasibility documents have been drafted. Runtime, Mini App distribution and device support remain subject to prototype testing and platform-policy review.
 
 **Status:** Requirements and architecture concept documented; implementation and platform feasibility work remain pending. This is a separate workstream from the existing Python Quant Trading / AI Live Research project.
+
+## Open-source governance and protection
+
+- [Open Source Principles & Community Statement](OPEN_SOURCE_PRINCIPLES.md)
+- [Open Source Protection System — Technical Blueprint](docs/OPEN_SOURCE_PROTECTION_SYSTEM.md)
+- [Third-Party Notices and License Inventory](THIRD_PARTY_NOTICES.md)
+- [Provenance register](PROVENANCE.yml)
+- Automated records check: `.github/workflows/open-source-records.yml`
+
+The provenance and third-party registers are templates until maintainers complete a repository-wide audit. See the root LICENSE and license migration record for the exact legal terms.
