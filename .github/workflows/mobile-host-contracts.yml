@@ -91,6 +91,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/local-task-evidence-binding-v1/binding.py
           python docs/mobile-ai-super-app/prototypes/local-output-stream-v1/stream.py
           python docs/mobile-ai-super-app/prototypes/local-output-sink-v1/sink.py
+          python docs/mobile-ai-super-app/prototypes/local-output-publication-v1/publish.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
