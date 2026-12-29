@@ -165,3 +165,5 @@ Observed actual 52509030520 all42 host scripts, nine budget controls. Qwen metad
 Common source cold-start [LM-COMMON-CORPUS-29-R01 exact map](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0a433f7fa593c65ada43f6f09d9f82108b690d48/research/LM-COMMON-CORPUS-29-R01.md): LM005/006 original finance designs separate from canonical mobile-only/local-only; LM003 reliability design, LM013/016/028 contextual historical inputs not executed. [Disk fs-verity](mobile-ai-super-app/prototypes/model-disk-verity-v1/README.md) staged 43rd host test, no native/device/weights claim.
 
 Observed actual 52509996306 ext4 host fs-verity ENOTSUP; no measure/write proof, candidate blocked, no mutable fallback; next chmod/read-only mmap counterexample and actual native platform capability. Qwen bytes/phone absent; quant independent.
+
+[Read-only mapping control](mobile-ai-super-app/prototypes/model-readonly-mapping-v1/README.md) staged 44th host test; no fallback to mutable file/cloud; actual storage/device still blocked, quant unchanged.

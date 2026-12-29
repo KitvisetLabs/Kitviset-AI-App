@@ -77,6 +77,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/model-sealed-snapshot-v1/snapshot.py
           python docs/mobile-ai-super-app/prototypes/model-snapshot-budget-v1/budget.py
           python docs/mobile-ai-super-app/prototypes/model-disk-verity-v1/probe.py
+          python docs/mobile-ai-super-app/prototypes/model-readonly-mapping-v1/mapping.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

@@ -382,3 +382,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Volatile snapshot memory admission](prototypes/model-snapshot-budget-v1/README.md) actual nine host budget controls; Qwen candidate blocked unknown, all42 host scripts passed.
 
 [Disk-backed fs-verity capability](prototypes/model-disk-verity-v1/README.md) actual Linux host ext4 enable ENOTSUP, disk candidate blocked; all43 host scripts pass, no native/mobile choice.
+
+[Read-only file/mapping counterexample](prototypes/model-readonly-mapping-v1/README.md) staged host mutability checks; no native/device.
