@@ -143,6 +143,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-reference-idempotence-v1/refs.py
           python docs/mobile-ai-super-app/prototypes/gguf-generation-reference-closure-v1/closure.py
           python docs/mobile-ai-super-app/prototypes/gguf-terminal-closure-order-v1/order.py
+          python docs/mobile-ai-super-app/prototypes/gguf-concurrent-terminal-closure-v1/concurrent.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
