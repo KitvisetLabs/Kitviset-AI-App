@@ -1,0 +1,110 @@
+{
+  "evidence_class": "ACTUAL_HOST_TERMINAL_CLOSURE_ORDER",
+  "rows": [
+    {
+      "order": [
+        "terminal",
+        "map",
+        "dup"
+      ],
+      "unknown": false,
+      "supported": true,
+      "ready_after_each": [
+        false,
+        false,
+        true
+      ],
+      "stale_and_duplicate_denied": true,
+      "new_generation_unready": true,
+      "actual_read_bytes": 15360
+    },
+    {
+      "order": [
+        "terminal",
+        "map",
+        "dup"
+      ],
+      "unknown": true,
+      "supported": true,
+      "ready_after_each": [
+        false,
+        false,
+        false
+      ],
+      "stale_and_duplicate_denied": true,
+      "new_generation_unready": true,
+      "actual_read_bytes": 15360
+    },
+    {
+      "order": [
+        "map",
+        "terminal",
+        "dup"
+      ],
+      "unknown": false,
+      "supported": true,
+      "ready_after_each": [
+        false,
+        false,
+        true
+      ],
+      "stale_and_duplicate_denied": true,
+      "new_generation_unready": true,
+      "actual_read_bytes": 15360
+    },
+    {
+      "order": [
+        "map",
+        "terminal",
+        "dup"
+      ],
+      "unknown": true,
+      "supported": true,
+      "ready_after_each": [
+        false,
+        false,
+        false
+      ],
+      "stale_and_duplicate_denied": true,
+      "new_generation_unready": true,
+      "actual_read_bytes": 15360
+    },
+    {
+      "order": [
+        "map",
+        "dup",
+        "terminal"
+      ],
+      "unknown": false,
+      "supported": true,
+      "ready_after_each": [
+        false,
+        false,
+        true
+      ],
+      "stale_and_duplicate_denied": true,
+      "new_generation_unready": true,
+      "actual_read_bytes": 15360
+    },
+    {
+      "order": [
+        "map",
+        "dup",
+        "terminal"
+      ],
+      "unknown": true,
+      "supported": true,
+      "ready_after_each": [
+        false,
+        false,
+        false
+      ],
+      "stale_and_duplicate_denied": true,
+      "new_generation_unready": true,
+      "actual_read_bytes": 15360
+    }
+  ],
+  "unknown_reference_absence_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}

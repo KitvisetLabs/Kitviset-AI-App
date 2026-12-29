@@ -1,0 +1,34 @@
+{
+  "evidence_class": "ACTUAL_HOST_CONCURRENT_TERMINAL_CLOSURE",
+  "rows": [
+    {
+      "unknown": false,
+      "supported": true,
+      "completed_events": [
+        "dup",
+        "map",
+        "terminal"
+      ],
+      "duplicate_and_stale_denied": true,
+      "ready": true,
+      "new_generation_unready": true,
+      "actual_read_bytes": 20480
+    },
+    {
+      "unknown": true,
+      "supported": true,
+      "completed_events": [
+        "dup",
+        "map",
+        "terminal"
+      ],
+      "duplicate_and_stale_denied": true,
+      "ready": false,
+      "new_generation_unready": true,
+      "actual_read_bytes": 20480
+    }
+  ],
+  "unknown_reference_absence_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
