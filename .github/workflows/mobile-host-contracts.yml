@@ -147,6 +147,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-atomic-release-register-v1/atomic.py
           python docs/mobile-ai-super-app/prototypes/gguf-release-permission-transaction-v1/permit.py
           python docs/mobile-ai-super-app/prototypes/gguf-release-receipt-recovery-v1/recovery.py
+          python docs/mobile-ai-super-app/prototypes/gguf-release-retry-reconcile-v1/retry.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
