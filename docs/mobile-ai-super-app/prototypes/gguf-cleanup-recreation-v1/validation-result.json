@@ -1,0 +1,36 @@
+{
+  "evidence_class": "ACTUAL_HOST_CROSS_PROCESS_CLEANUP_RECREATION",
+  "rows": [
+    {
+      "mode": "cooperative",
+      "first_absence": true,
+      "child_result": "blocked-lock",
+      "final_absence": true,
+      "release_candidate": true,
+      "unsafe_absence_only_would_release": true,
+      "published": false
+    },
+    {
+      "mode": "outsider",
+      "first_absence": true,
+      "child_result": "recreated",
+      "final_absence": false,
+      "release_candidate": false,
+      "unsafe_absence_only_would_release": true,
+      "published": false
+    },
+    {
+      "mode": "unguarded",
+      "first_absence": true,
+      "child_result": "recreated",
+      "final_absence": false,
+      "release_candidate": false,
+      "unsafe_absence_only_would_release": true,
+      "published": false
+    }
+  ],
+  "advisory_lock_only": true,
+  "protected_namespace": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
