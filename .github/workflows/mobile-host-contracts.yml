@@ -102,6 +102,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/local-scoped-checkpoint-resume-v1/resume.py
           python docs/mobile-ai-super-app/prototypes/local-resume-publication-sync-v1/sync.py
           python docs/mobile-ai-super-app/prototypes/local-checkpoint-freshness-v1/freshness.py
+          python docs/mobile-ai-super-app/prototypes/local-checkpoint-anchor-v1/anchor.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

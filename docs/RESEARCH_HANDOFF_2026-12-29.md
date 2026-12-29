@@ -259,3 +259,6 @@ Observed actual52528157187 thirteen checkpoint cases all66 host scripts: normal3
 Observed actual52529579241 resumed publication/receipt correction all67 scripts. [Expected checkpoint freshness](mobile-ai-super-app/prototypes/local-checkpoint-freshness-v1/README.md) staged 68th host script, no native/quant.
 
 Observed actual52529888487 eight checkpoint freshness cases, all68 host scripts. Current exact head resumes, old-current-head/unknown/same-index different attempt/digest/bad MAC denied; old expected head+old checkpoint/prefix co-rollback resumes whole output in host fixture; final revoke still denies. No actual secure monotonic head, owner identity, crash/native or quant evidence.
+
+## 20:30 TH
+[Independent checkpoint anchor](mobile-ai-super-app/prototypes/local-checkpoint-anchor-v1/README.md) staged 69th host script, native/quant unchanged.
