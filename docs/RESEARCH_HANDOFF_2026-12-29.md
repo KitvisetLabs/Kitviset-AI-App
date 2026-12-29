@@ -248,3 +248,5 @@ Observed actual52526387314 ten staging cases, all64 host scripts: normal4112-byt
 
 ## 20:10 TH
 [Local manifest provenance](mobile-ai-super-app/prototypes/local-manifest-provenance-v1/README.md) staged 65th host script, synthetic trust only, native/quant unchanged.
+
+Observed actual52527828183 twelve provenance controls all65. [Scoped checkpoint resume](mobile-ai-super-app/prototypes/local-scoped-checkpoint-resume-v1/README.md) staged 66th host script, no native/quant.

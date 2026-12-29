@@ -99,6 +99,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/local-indexed-chunks-v1/chunks.py
           python docs/mobile-ai-super-app/prototypes/local-indexed-chunk-staging-v1/stage.py
           python docs/mobile-ai-super-app/prototypes/local-manifest-provenance-v1/provenance.py
+          python docs/mobile-ai-super-app/prototypes/local-scoped-checkpoint-resume-v1/resume.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
