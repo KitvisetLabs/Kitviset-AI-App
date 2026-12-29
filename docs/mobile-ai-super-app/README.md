@@ -424,3 +424,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Persistent selector ledger](prototypes/local-persistent-selector-v1/README.md) actual6 cases all75; [Independent final permit ledger](prototypes/local-independent-permit-ledger-v1/README.md) actual7 cases all76, selector-only rollback denied but full co-rollback adverse. Research owner: Kanutsanan Pongpanna. No native owner/protected state.
 
 [Protected capability fail-closed](prototypes/local-protected-capability-gate-v1/README.md) actual11 cases all77; [Read-only receipt evidence](prototypes/local-readonly-receipt-v1/README.md) actual7 cases all78, stale+old pin review-only not authority. Research owner: Kanutsanan Pongpanna. No native secured current state or owner authorization.
+
+[Bounded GGUF tensor preflight](prototypes/gguf-bounded-preflight-v1/README.md) actual13 controls all79 host scripts; [bounded GGUF metadata array scan](prototypes/gguf-metadata-array-scan-v1/README.md) actual10 controls all80 scripts. Research owner: Kanutsanan Pongpanna. Restricted synthetic parser, no actual weights, model/phone inference or independent quant scope evidence.

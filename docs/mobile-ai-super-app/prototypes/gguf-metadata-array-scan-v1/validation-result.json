@@ -1,0 +1,57 @@
+{
+  "evidence_class": "ACTUAL_HOST_RESTRICTED_GGUF_ARRAY_SCAN",
+  "good": {
+    "metadata_bytes_read": 214,
+    "largest_read_request_bytes": 21,
+    "key_count": 2,
+    "array_items_scanned": 10,
+    "declared_tensor_count_unvalidated": 0
+  },
+  "fixture_bytes": 214,
+  "rows": [
+    {
+      "case": "normal",
+      "status": "scan-only"
+    },
+    {
+      "case": "short-budget",
+      "status": "header-budget"
+    },
+    {
+      "case": "unknown-budget",
+      "status": "unknown-or-small-cap"
+    },
+    {
+      "case": "truncated",
+      "status": "truncated"
+    },
+    {
+      "case": "oversized-count",
+      "status": "array-count"
+    },
+    {
+      "case": "nested-array",
+      "status": "unsupported-array-type"
+    },
+    {
+      "case": "oversized-string",
+      "status": "string-limit"
+    },
+    {
+      "case": "invalid-utf8",
+      "status": "utf8"
+    },
+    {
+      "case": "duplicate-key",
+      "status": "duplicate-key"
+    },
+    {
+      "case": "invalid-bool",
+      "status": "bool-value"
+    }
+  ],
+  "actual_qwen_bytes_read": 0,
+  "actual_native_runs": 0,
+  "actual_peak_memory": null,
+  "general_loader": false
+}
