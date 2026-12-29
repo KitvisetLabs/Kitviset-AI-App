@@ -395,4 +395,4 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 
 [Persistent deletion anchor](prototypes/history-persistent-anchor-v1/README.md) actual normal restart guards, simultaneous rollback resurrects receipt; all49 host scripts passed; no secure/native proof.
 
-[Authenticated deletion journal freshness](prototypes/history-authenticated-anchor-v1/README.md) staged host HMAC and co-rollback negative, no native keystore proof.
+[Authenticated deletion journal freshness](prototypes/history-authenticated-anchor-v1/README.md) actual ten authentication/freshness controls, old head+old journal accepts despite MAC; all50 host scripts passed, no native proof.

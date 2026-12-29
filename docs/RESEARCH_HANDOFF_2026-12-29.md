@@ -194,3 +194,5 @@ Observed actual 52513770532 stale serialized restore resurrects old receipt; ele
 Observed actual 52514848009 SQLite separate files normal reopen and history-only restore safe within fixture, both old backups rollback resurrects receipt. Missing anchor denies; no durable secure monotonic proof. Next authentic chain vs freshness counterexample and native anchor evidence, quant unchanged.
 
 [Authenticated journal freshness](mobile-ai-super-app/prototypes/history-authenticated-anchor-v1/README.md) staged 50th host script; authenticity separate from protected current head, no native storage/device/quant evidence.
+
+Observed actual 52515365230 host HMAC ten controls; current head rejects stale authentic prefix, unknown head blocks, old head+old journal co-rollback accepted. Secure independent monotonic anchor and native backup/device evidence unknown, no cloud fallback/quant action.

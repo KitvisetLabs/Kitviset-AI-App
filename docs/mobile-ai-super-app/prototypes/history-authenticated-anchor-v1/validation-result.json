@@ -1,0 +1,51 @@
+{
+  "evidence_class": "HOST_AUTHENTICATED_JOURNAL_FRESHNESS_COUNTEREXAMPLE",
+  "rows": [
+    {
+      "mode": "current authentic journal with trusted current head",
+      "result": "authenticated-current-head"
+    },
+    {
+      "mode": "old prefix still authentic with same key",
+      "result": true
+    },
+    {
+      "mode": "old prefix rejected by retained current head",
+      "result": "rejected-stale-or-different-head"
+    },
+    {
+      "mode": "valid journal but unknown fresh head",
+      "result": "blocked-freshness-unknown"
+    },
+    {
+      "mode": "old journal plus old head rolled back",
+      "result": "authenticated-current-head"
+    },
+    {
+      "mode": "modified event",
+      "result": "rejected-authentication"
+    },
+    {
+      "mode": "reordered records",
+      "result": "rejected-authentication"
+    },
+    {
+      "mode": "missing sequence record",
+      "result": "rejected-authentication"
+    },
+    {
+      "mode": "duplicate record",
+      "result": "rejected-authentication"
+    },
+    {
+      "mode": "wrong key cannot authenticate",
+      "result": true
+    }
+  ],
+  "physical_devices": 0,
+  "real_user_data": 0,
+  "native_keystore_used": false,
+  "secure_monotonic_head": false,
+  "production_boundary_enforced": false,
+  "forensic_erasure_claim": false
+}
