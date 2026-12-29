@@ -336,3 +336,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Local session lifecycle fixture](prototypes/local-session-lifecycle-v1/README.md): 4 positive/7 rejected, load, bounded fragments, cancel/revoke, unload/delete; no real inference or devices.
 
 [Mid-call lifecycle regression](prototypes/local-session-lifecycle-v1/MIDCALL_REGRESSION.md) actual two prior defects corrected, 6 negatives/2 positives, no real model/device/thread safety.
+
+[Signed route and local session composition](prototypes/signed-local-session-integration-v1/README.md) 2 accepted/6 denied, actual prior guard modules and mock session; no real app/model/device.

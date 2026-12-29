@@ -83,7 +83,7 @@ class Controller:
                 try:self.retire(p)
                 except Exception as e:failures.append(type(e).__name__)
         return {"pending_retire":sorted(self.pending_retire),"cleanup_failures":failures}
-    def call(self,pkg,ident,model_id,revision,remote=None):
+    def verify_route(self,pkg,ident,model_id,revision,remote=None):
         require(remote is None,"no remote fallback")
         active=self.active.get(pkg)
         require(active is not None and active[0]==ident and active[1] in self.ledger.trusted,"inactive/revoked identity")
@@ -92,6 +92,9 @@ class Controller:
             JOIN model USING(id,revision) JOIN artifact USING(digest)
             WHERE dependency.client=? AND dependency.id=? AND dependency.revision=?""",(ident,model_id,revision)).fetchone()
         require(row is not None and hashlib.sha256(row[0]).hexdigest()==row[1],"stale dependency or digest")
+        return row[0]
+    def call(self,pkg,ident,model_id,revision,remote=None):
+        self.verify_route(pkg,ident,model_id,revision,remote)
         self.calls+=1
         return "LOCAL_FIXTURE_ONLY"
 def packet(mods):

@@ -54,6 +54,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/revocation-checkpoint-anchor-v1/identity_regression.py
           python docs/mobile-ai-super-app/prototypes/local-session-lifecycle-v1/session.py
           python docs/mobile-ai-super-app/prototypes/local-session-lifecycle-v1/midcall_regression.py
+          python docs/mobile-ai-super-app/prototypes/signed-local-session-integration-v1/composition.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

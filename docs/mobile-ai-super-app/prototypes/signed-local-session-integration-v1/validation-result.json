@@ -1,0 +1,20 @@
+{
+  "evidence_class": "HOST_SIGNED_ROUTE_SESSION_COMPOSITION_FIXTURE",
+  "positive": [
+    "current signed revision and model consent reached bounded fixture",
+    "fresh reference after approval permits retry"
+  ],
+  "negative": [
+    "signed activation lacks consent",
+    "upgrade retires prior streaming identity",
+    "old session cannot start",
+    "new revision cannot load without fresh consent",
+    "publisher revocation stops active stream",
+    "model dependency removal stops stream"
+  ],
+  "controller_dispatch_calls": 0,
+  "actual_generated_tokens": 0,
+  "physical_devices": 0,
+  "actual_network_capture": false,
+  "async_thread_safety": false
+}
