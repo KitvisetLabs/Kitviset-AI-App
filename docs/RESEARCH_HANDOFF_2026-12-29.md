@@ -224,3 +224,6 @@ Observed actual 52519839683 nine local synthetic stream cases, all56 host script
 Observed actual52521122643 nine isolated host measurements, all57 scripts. [No-replace publication](mobile-ai-super-app/prototypes/local-output-publication-v1/README.md) staged 58th script, no real data or native/quant evidence.
 
 Observed actual52521446010 five local publication controls, all58 host scripts: normal hard-link and directory fsync, existing destination preserved, incomplete/corrupt/revoked no target, pending removed. No actual crash or native permission. Current prototype broad OSError label is not safe for post-link fsync failure; publication can be visible while durability uncertain, must distinguish and test next, do not retry blindly.
+
+## 19:40 TH
+[Post-link sync uncertainty](mobile-ai-super-app/prototypes/local-output-sync-uncertainty-v1/README.md) staged 59th host script, classification correction, no native or quant evidence.
