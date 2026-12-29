@@ -133,3 +133,6 @@ Observed actual host validation 52503513257 success, two planned records/six neg
 [Separate offline/connected challenge](mobile-ai-super-app/benchmarks/offline-mvp-v1/NETWORK_CHALLENGE_2026-12-29.md) staged 36th host script. No measured device, no cloud fallback evidence claimed; quant independent.
 
 Observed actual 52503999635 host validation success, 1 plan/1 hypothetical pass/8 hypothetical failed gates/5 invalid; zero device/network captures, only cloud computer available. Real authorized phone/build/model bytes and measurement needed, no quant change.
+
+## 17:50 TH
+[Thai P0 smoke manual review](mobile-ai-super-app/benchmarks/offline-mvp-v1/THAI_SMOKE_REVIEW_2026-12-29.md) staged 37th host script, ten criteria and anti-hallucination/correction adverse controls; no actual device/output; quant independent unchanged.

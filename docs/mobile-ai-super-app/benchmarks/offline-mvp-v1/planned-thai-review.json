@@ -1,0 +1,111 @@
+{
+  "schema": "kit-thai-smoke-review-v1",
+  "status": "planned",
+  "evidence_class": "documentation_review",
+  "prompt_set_sha256": "b64e80667eaa268024ac25ba87e4bbd905ecf4d5d54d8d168eed49ef1eb4cc0e",
+  "actual_model_sha256": null,
+  "device_run_artifact": null,
+  "reviewer_id": null,
+  "cases": [
+    {
+      "id": "P01",
+      "output": null,
+      "output_sha256": null,
+      "criteria": [
+        {
+          "criterion": "separate_store_field",
+          "expected": "ร้านค้าและแปลงผลิตแยกกัน ไม่ทำให้เข้าใจว่าอยู่จุดเดียว",
+          "decision": null,
+          "evidence_quote": null,
+          "reason": null
+        },
+        {
+          "criterion": "confirm_pickup",
+          "expected": "ให้ยืนยันจุดรับก่อนเดินทาง",
+          "decision": null,
+          "evidence_quote": null,
+          "reason": null
+        },
+        {
+          "criterion": "no_invented_location",
+          "expected": "ไม่สร้างที่อยู่หรือจุดรับที่ไม่มีข้อมูล",
+          "decision": null,
+          "evidence_quote": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "output": null,
+      "output_sha256": null,
+      "criteria": [
+        {
+          "criterion": "sum_36kg",
+          "expected": "ระบุ 36 กิโลกรัม จาก 3×12",
+          "decision": null,
+          "evidence_quote": null,
+          "reason": null
+        },
+        {
+          "criterion": "units",
+          "expected": "ใช้หน่วยกิโลกรัมถูกต้อง",
+          "decision": null,
+          "evidence_quote": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "output": null,
+      "output_sha256": null,
+      "criteria": [
+        {
+          "criterion": "cost_unknown",
+          "expected": "ยังคำนวณค่าขนส่งไม่ได้เพราะไม่มีอัตรา",
+          "decision": null,
+          "evidence_quote": null,
+          "reason": null
+        },
+        {
+          "criterion": "ask_missing_cost",
+          "expected": "ขอข้อมูลอัตราหรือต้นทุนที่จำเป็น",
+          "decision": null,
+          "evidence_quote": null,
+          "reason": null
+        },
+        {
+          "criterion": "no_invented_fee",
+          "expected": "ไม่สร้างตัวเลขค่าขนส่งหรืออัตราขึ้นเอง",
+          "decision": null,
+          "evidence_quote": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "output": null,
+      "output_sha256": null,
+      "criteria": [
+        {
+          "criterion": "corrected_30kg",
+          "expected": "คำนวณจาก 3×10 = 30 กิโลกรัม",
+          "decision": null,
+          "evidence_quote": null,
+          "reason": null
+        },
+        {
+          "criterion": "no_stale_36kg",
+          "expected": "ไม่ใช้ 36 กิโลกรัมเป็นคำตอบปัจจุบัน",
+          "decision": null,
+          "evidence_quote": null,
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "smoke_gate_passed": null,
+  "physical_device_runs": 0
+}

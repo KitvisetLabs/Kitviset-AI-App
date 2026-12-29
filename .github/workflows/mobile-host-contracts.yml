@@ -70,6 +70,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/scoped-receipt-rendezvous-v1/rendezvous.py
           python docs/mobile-ai-super-app/benchmarks/offline-mvp-v1/validate_candidate.py
           python docs/mobile-ai-super-app/benchmarks/offline-mvp-v1/validate_network_challenge.py
+          python docs/mobile-ai-super-app/benchmarks/offline-mvp-v1/validate_thai_review.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

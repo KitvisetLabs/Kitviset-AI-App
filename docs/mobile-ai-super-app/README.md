@@ -368,3 +368,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Qwen3 P0 candidate](benchmarks/offline-mvp-v1/QWEN3_P0_CANDIDATE_2026-12-29.md): publisher metadata and four synthetic Thai prompts, no physical run.
 
 [Separate offline and connected network challenge](benchmarks/offline-mvp-v1/NETWORK_CHALLENGE_2026-12-29.md): actual synthetic host contract: eight failed conditions/five invalid, all36 host scripts passed, no device/capture.
+
+[Thai P0 smoke manual review](benchmarks/offline-mvp-v1/THAI_SMOKE_REVIEW_2026-12-29.md) staged host evidence contract; no model outputs.
