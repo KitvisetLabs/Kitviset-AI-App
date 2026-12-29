@@ -1,0 +1,66 @@
+{
+  "evidence_class": "HOST_LINUX_SEALED_VOLATILE_SNAPSHOT_ONLY",
+  "kernel": "7.0.0-1024-azure",
+  "snapshot_synthetic_bytes": 24,
+  "seal_mask": 15,
+  "rows": [
+    {
+      "mode": "source changed after snapshot",
+      "original_sealed_digest_preserved": true
+    },
+    {
+      "mode": "direct write",
+      "denied": true,
+      "errno": 1
+    },
+    {
+      "mode": "duplicate descriptor write",
+      "denied": true,
+      "errno": 1
+    },
+    {
+      "mode": "shrink",
+      "denied": true,
+      "errno": 1
+    },
+    {
+      "mode": "grow",
+      "denied": true,
+      "errno": 1
+    },
+    {
+      "mode": "shared writable mmap",
+      "denied": true,
+      "errno": 1
+    },
+    {
+      "mode": "modify seals",
+      "denied": true,
+      "errno": 1
+    },
+    {
+      "mode": "wrong digest",
+      "denied": true
+    },
+    {
+      "mode": "truncated",
+      "denied": true
+    },
+    {
+      "mode": "oversize",
+      "denied": true
+    },
+    {
+      "mode": "existing writable mapping prevents write seal",
+      "denied": true,
+      "errno": 16
+    }
+  ],
+  "real_model_bytes": 0,
+  "physical_devices": 0,
+  "native_runtime_fd_support": false,
+  "ram_backed_snapshot": true,
+  "measured_peak_ram": null,
+  "persistent_storage_claim": false,
+  "mobile_deployment_choice": false
+}
