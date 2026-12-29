@@ -86,6 +86,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/history-authenticated-anchor-v1/journal.py
           python docs/mobile-ai-super-app/prototypes/history-anchor-ordering-v1/ordering.py
           python docs/mobile-ai-super-app/prototypes/history-journal-shape-v1/shape.py
+          python docs/mobile-ai-super-app/prototypes/history-reset-epoch-v1/reset.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
