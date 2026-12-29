@@ -1,0 +1,24 @@
+{
+  "evidence_class": "ACTUAL_HOST_DESCENDANT_FD_LIFETIME",
+  "rows": [
+    {
+      "mode": "unsafe-direct-exit",
+      "supported": true,
+      "direct_child_exit_observed": true,
+      "descendant_read_after_direct_exit": 9216,
+      "unsafe_release_before_descendant_close": true,
+      "known_descendant_close_observed": true
+    },
+    {
+      "mode": "known-descendant-close",
+      "supported": true,
+      "direct_child_exit_observed": true,
+      "descendant_read_after_direct_exit": 9216,
+      "unsafe_release_before_descendant_close": false,
+      "known_descendant_close_observed": true
+    }
+  ],
+  "unknown_reference_absence_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}

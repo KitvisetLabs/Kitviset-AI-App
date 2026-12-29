@@ -1,0 +1,24 @@
+{
+  "evidence_class": "ACTUAL_HOST_INHERITED_FD_LEASE",
+  "rows": [
+    {
+      "mode": "unsafe-parent-close",
+      "supported": true,
+      "child_read_after_parent_close": 14336,
+      "unsafe_release_before_exit": true,
+      "known_exit_observed": true,
+      "retry_reserved": true
+    },
+    {
+      "mode": "known-child-exit",
+      "supported": true,
+      "child_read_after_parent_close": 14336,
+      "unsafe_release_before_exit": false,
+      "known_exit_observed": true,
+      "retry_reserved": true
+    }
+  ],
+  "unknown_descriptor_absence_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
