@@ -169,3 +169,6 @@ Observed actual 52509996306 ext4 host fs-verity ENOTSUP; no measure/write proof,
 [Read-only mapping control](mobile-ai-super-app/prototypes/model-readonly-mapping-v1/README.md) staged 44th host test; no fallback to mutable file/cloud; actual storage/device still blocked, quant unchanged.
 
 Observed actual 52510573431 Linux chmod/read-only shared/private mapping negative; both saw bad same-inode bytes, restored raw SHA passes. Disk fs-verity blocked on host, volatile budget unknown for model. Native storage choice blocked pending actual platform evidence; no mutable/cloud fallback, quant unchanged.
+
+## 18:30 TH
+[Android backup/transfer static policy](mobile-ai-super-app/prototypes/android-local-backup-policy-v1/README.md) staged 45th host test: automatic backup vs D2D distinction, local-only no hidden transfer; native/device/quant unchanged. Shared corpus map retained.

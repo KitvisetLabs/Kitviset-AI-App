@@ -1,0 +1,55 @@
+{
+  "evidence_class": "PLANNED_ANDROID_BACKUP_POLICY_FIXTURE_ONLY",
+  "status": "planned",
+  "sensitive_classes": [
+    {
+      "class": "model_artifacts",
+      "planned_location": "getNoBackupFilesDir",
+      "credential_encrypted_required": true,
+      "external_export": false
+    },
+    {
+      "class": "model_catalog",
+      "planned_location": "getNoBackupFilesDir",
+      "credential_encrypted_required": true,
+      "external_export": false
+    },
+    {
+      "class": "mini_app_payloads",
+      "planned_location": "getNoBackupFilesDir",
+      "credential_encrypted_required": true,
+      "external_export": false
+    },
+    {
+      "class": "consent_ledger",
+      "planned_location": "getNoBackupFilesDir",
+      "credential_encrypted_required": true,
+      "external_export": false
+    },
+    {
+      "class": "history",
+      "planned_location": "getNoBackupFilesDir",
+      "credential_encrypted_required": true,
+      "external_export": false
+    },
+    {
+      "class": "receipt_journal",
+      "planned_location": "getNoBackupFilesDir",
+      "credential_encrypted_required": true,
+      "external_export": false
+    },
+    {
+      "class": "local_prompt_logs",
+      "planned_location": "getNoBackupFilesDir",
+      "credential_encrypted_required": true,
+      "external_export": false
+    }
+  ],
+  "cross_platform_transfer_enrollment": "not_enrolled_no_bundle_or_team_identity",
+  "actual_android_build": null,
+  "actual_backup_restore_artifacts": null,
+  "actual_cross_platform_transfer_test": null,
+  "actual_ios_backup_evidence": null,
+  "local_only_storage_gate": null,
+  "physical_devices": 0
+}

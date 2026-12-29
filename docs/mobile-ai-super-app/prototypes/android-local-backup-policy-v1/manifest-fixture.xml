@@ -1,0 +1,3 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="research.fixture">
+  <application android:allowBackup="false" android:fullBackupContent="@xml/local_only_legacy" android:dataExtractionRules="@xml/local_only_modern"/>
+</manifest>
