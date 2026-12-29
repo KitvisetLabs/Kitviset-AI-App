@@ -70,3 +70,5 @@ The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing
 
 ## 16:10 TH cycle
 [Content monotonicity regression](mobile-ai-super-app/prototypes/revocation-checkpoint-anchor-v1/CONTENT_REGRESSION.md) actual prior higher-epoch stale image authorizes; corrected internal epoch/integrity, known tombstone superset and pending consistency before anchor advance. 3 negative/2 positives, prior test retained and host CI includes new regression. Secure durable anchor/device P0 open, quant clarification pending.
+
+[Supplemental identity continuity](mobile-ai-super-app/prototypes/revocation-checkpoint-anchor-v1/IDENTITY_REGRESSION.md) prior tombstone-preserving client rekey authorized in fixture; corrected known binding persistence, retired IDs and dependency registration, 3 denies/2 positives; original and content regressions re-executed, host CI includes 18th test. Real authenticated/durable storage and mobile P0 pending, quant unchanged.

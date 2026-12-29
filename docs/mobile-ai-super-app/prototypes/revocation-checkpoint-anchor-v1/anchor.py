@@ -21,12 +21,14 @@ def checkpoint(j):
 def restore_unanchored(journal,raw):
     db=sqlite3.connect(":memory:");db.deserialize(raw);return journal.Journal(db)
 class Anchor:
-    def __init__(self,journal):self.latest=None;self.journal=journal;self.revoked=set()
+    def __init__(self,journal):self.latest=None;self.journal=journal;self.revoked=set();self.known_keys={};self.retired=set()
     def accept(self,epoch,raw,approved=False):
         require(approved is True and type(epoch) is int and epoch>0,"checkpoint approval")
         require(self.latest is None or epoch>self.latest[0],"anchor rollback/equivocation")
-        j,revoked=self.inspect(epoch,raw)
+        j,revoked,clients=self.inspect(epoch,raw)
         j.db.close()
+        self.retired.update(set(self.known_keys)-set(clients))
+        self.known_keys.update(clients)
         self.latest=(epoch,hashlib.sha256(raw).hexdigest());self.revoked=revoked
     def inspect(self,epoch,raw):
         # Bounded fixture image only; production needs authenticated storage.
@@ -41,13 +43,22 @@ class Anchor:
             inconsistent=j.db.execute("""SELECT client FROM client_key WHERE key_id IN (SELECT key_id FROM key_revoked)
                 EXCEPT SELECT client FROM pending_retire""").fetchall()
             require(not inconsistent,"revoked client missing retirement")
-            return j,revoked
+            clients=dict(j.db.execute("SELECT client,key_id FROM client_key"))
+            require(not (set(clients)&self.retired),"retired identity reintroduced")
+            require(all(self.known_keys.get(c,k)==k for c,k in clients.items()),"client key rebinding")
+            orphan=j.db.execute("SELECT client FROM dependency EXCEPT SELECT client FROM client_key").fetchall()
+            require(not orphan,"unregistered dependency")
+            invalid_pending=j.db.execute("""SELECT client FROM pending_retire
+                EXCEPT SELECT client FROM client_key WHERE key_id IN (SELECT key_id FROM key_revoked)""").fetchall()
+            require(not invalid_pending,"pending client key not revoked")
+            return j,revoked,clients
         except Exception:
             j.db.close();raise
     def restore(self,epoch,raw):
         require(self.latest==(epoch,hashlib.sha256(raw).hexdigest()),"checkpoint stale or modified")
-        j,revoked=self.inspect(epoch,raw)
+        j,revoked,clients=self.inspect(epoch,raw)
         require(revoked==self.revoked,"checkpoint tombstone mismatch")
+        require(clients=={c:k for c,k in self.known_keys.items() if c not in self.retired},"checkpoint client continuity")
         return j
 def packet(mods):
     journal,manager=mods;m=manager.ModelManager();data=b"synthetic checkpoint";digest=hashlib.sha256(data).hexdigest()

@@ -9,3 +9,5 @@ Actual 2 accepted latest restores (pending revocation and completed cleanup tomb
 [Abhidhamma methods](../../../ABHIDHAMMA_RESEARCH_BRIDGE.md): PT separate internal consistency from external freshness and trust dependency; YA valid image≠latest, demonstrate actual replay; DS revise and fail closed on stale data, don't claim secure release. Doctrine not security proof. Next independently trusted durable OS-backed anchor, monotonic/recovery and concurrent tests, physical P0 priority and original quant scope clarification.
 
 [Monotonic content regression](CONTENT_REGRESSION.md) found higher-epoch stale content can erase known revocation in prior fixture. Corrected anchor pre-validation and tombstone monotonicity, 3 rejects/2 latest restores. No production secure storage.
+
+[Client/key continuity regression](IDENTITY_REGRESSION.md) reproduced prior tombstone-preserving rekey authorization in synthetic anchor. Corrected immutable binding, retired IDs and orphan dependencies; 3 denies/2 positives, no durable secure storage.

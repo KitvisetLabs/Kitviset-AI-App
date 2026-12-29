@@ -330,3 +330,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Checkpoint replay and anchor fixture](prototypes/revocation-checkpoint-anchor-v1/README.md): actual stale restore counterexample, 2 latest restores/5 denied cases, no secure durable anchor or device.
 
 [Anchor content monotonicity regression](prototypes/revocation-checkpoint-anchor-v1/CONTENT_REGRESSION.md) reproduced higher epoch stale authorization; corrected 3 negative/2 positive controls, not real secure storage.
+
+[Anchor identity continuity regression](prototypes/revocation-checkpoint-anchor-v1/IDENTITY_REGRESSION.md) 3 denies/2 positives on actual rebind counterexample; fixture policy, not production auth.
