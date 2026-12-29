@@ -72,6 +72,7 @@ jobs:
           python docs/mobile-ai-super-app/benchmarks/offline-mvp-v1/validate_network_challenge.py
           python docs/mobile-ai-super-app/benchmarks/offline-mvp-v1/validate_thai_review.py
           python docs/mobile-ai-super-app/prototypes/model-file-import-v1/import_file.py
+          python docs/mobile-ai-super-app/prototypes/model-file-catalog-v1/catalog.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

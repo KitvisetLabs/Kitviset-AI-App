@@ -372,3 +372,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Thai P0 smoke manual review](benchmarks/offline-mvp-v1/THAI_SMOKE_REVIEW_2026-12-29.md) actual ten-criterion host contract, 2 synthetic failed cases/9 invalid, all37 host scripts passed; no model outputs.
 
 [Bounded host file import](prototypes/model-file-import-v1/README.md) actual synthetic 2,097,159-byte file, 64KiB source read requests and ten adverse controls; all38 host tests passed; no actual device/model memory.
+
+[File-backed model catalog](prototypes/model-file-catalog-v1/README.md) staged host orphan recovery and verified reuse, no real device/model.
