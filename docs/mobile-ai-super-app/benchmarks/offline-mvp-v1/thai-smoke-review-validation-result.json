@@ -1,0 +1,25 @@
+{
+  "evidence_class": "HOST_THAI_SMOKE_MANUAL_REVIEW_CONTRACT_ONLY",
+  "prompt_set_sha256": "b64e80667eaa268024ac25ba87e4bbd905ecf4d5d54d8d168eed49ef1eb4cc0e",
+  "prompt_cases": 4,
+  "rubric_criteria": 10,
+  "synthetic_positive": 1,
+  "synthetic_failed_cases": [
+    "P03",
+    "P04"
+  ],
+  "invalid_controls": [
+    "planned false pass",
+    "tampered output",
+    "wrong prompt hash",
+    "missing case",
+    "duplicate case",
+    "quote not present",
+    "missing reviewer",
+    "missing device evidence",
+    "false positive decision"
+  ],
+  "physical_device_runs": 0,
+  "actual_model_outputs": 0,
+  "automatic_semantic_scoring": false
+}
