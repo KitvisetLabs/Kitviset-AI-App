@@ -312,3 +312,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Local-only route integration fixture](prototypes/local-route-integration-v1/README.md) combines broker, shared model and digest integrity with sentinel adapter; 2 accepted and 7 denied, zero actual inference/network/device evidence.
 
 [Model Manager rollback fixture](prototypes/model-manager-rollback-v1/README.md): 3 database failure injections and 3 retry checks, in-memory host only.
+
+[Signed Mini App inspection reference](prototypes/signed-mini-app-inspection-v1/README.md): 2 accepted and 11 rejected local signature/manifest checks; no package execution or mobile test.

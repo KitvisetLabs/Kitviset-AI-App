@@ -63,3 +63,5 @@ A working package prototype exists on both platforms and a documented policy rev
 
 ## Host reference 2026-12-29
 [Permission decision prototype](../prototypes/mini-app-policy-v1/README.md) verifies default deny, approved scoped grants, revocation and no remote inference under declared network capability; actual sandbox/host classification/signing/platform policy remain open.
+
+[Signed declarative inspection fixture](../prototypes/signed-mini-app-inspection-v1/README.md) tests Ed25519, explicit trusted publisher key and payload integrity; 2 accepted and 11 rejected; no install/actual sandbox/production keys.

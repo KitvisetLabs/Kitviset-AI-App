@@ -1,0 +1,24 @@
+{
+  "evidence_class": "HOST_ED25519_DECLARATIVE_INSPECTION_FIXTURE_ONLY",
+  "cryptography_version": "50.0.0",
+  "positive": [
+    "trusted signed fixture",
+    "unknown license inspection only"
+  ],
+  "negative_rejected": [
+    "wrong key",
+    "unknown key id",
+    "publisher substitution",
+    "tampered manifest",
+    "tampered payload",
+    "unknown capability",
+    "traversal entrypoint",
+    "native runtime",
+    "signed nondeclarative payload",
+    "missing signature",
+    "noncanonical manifest"
+  ],
+  "physical_devices": 0,
+  "packages_executed": 0,
+  "production_keys_used": 0
+}

@@ -44,3 +44,6 @@ See [canonical scope audit](RESEARCH_SCOPE_AUDIT_2026-12-29.md). The root README
 [Local route integration](mobile-ai-super-app/prototypes/local-route-integration-v1/README.md) prior host modules consumed, 2 permitted and 7 denied with no invocation on denied. No actual network or inference; next real device trusted adapter, OS identity and offline capture. Quant remains independent clarification-blocked.
 
 [Supplemental Model Manager rollback](mobile-ai-super-app/prototypes/model-manager-rollback-v1/README.md) three failures preserve full database state, three retry passes. Next file/DB crash-recovery, restart and real-device implementation after P0. Quant unchanged.
+
+## 15:30 TH research packet
+[Signed declarative manifest inspection](mobile-ai-super-app/prototypes/signed-mini-app-inspection-v1/README.md) actual Ed25519 verification on synthetic public test seed, 2 accepts/11 rejects; no execution, installation, real key or OS device. Next real trust lifecycle and OS enforcement after physical P0. Quant unchanged.
