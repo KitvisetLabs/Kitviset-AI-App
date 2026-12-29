@@ -304,3 +304,5 @@ Observed actual52540655018 ten metadata-array cases, all80 host scripts. Valid21
 
 ## 21:30 TH
 [Combined GGUF preflight](mobile-ai-super-app/prototypes/gguf-combined-preflight-v1/README.md) staged 81st host script, no actual Qwen/native/quant.
+
+Observed actual52542502880 11 combined preflight cases all81. [File-backed preflight](mobile-ai-super-app/prototypes/gguf-file-backed-preflight-v1/README.md) staged 82nd script; actual sparse synthetic extent, no model/native.
