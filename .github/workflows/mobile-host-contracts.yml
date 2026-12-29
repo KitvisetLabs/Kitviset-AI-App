@@ -80,6 +80,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/model-readonly-mapping-v1/mapping.py
           python docs/mobile-ai-super-app/prototypes/android-local-backup-policy-v1/check_policy.py
           python docs/mobile-ai-super-app/prototypes/history-wal-deletion-v1/deletion.py
+          python docs/mobile-ai-super-app/prototypes/history-live-reader-v1/reader.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
