@@ -363,4 +363,4 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 
 [Scoped owner receipt status](prototypes/scoped-history-receipt-v1/README.md) actual rebind misuse and 15 scoped receipt status scenarios; all33 host scripts passed.
 
-[Scoped receipt owner rendezvous](prototypes/scoped-receipt-rendezvous-v1/README.md) staged host controls; CI pending.
+[Scoped receipt owner rendezvous](prototypes/scoped-receipt-rendezvous-v1/README.md) actual nine scoped status controls; all 34 host scripts passed.

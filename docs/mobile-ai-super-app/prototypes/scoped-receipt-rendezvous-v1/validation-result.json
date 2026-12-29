@@ -1,0 +1,47 @@
+{
+  "evidence_class": "HOST_SCOPED_RECEIPT_RENDEZVOUS_FIXTURE",
+  "rows": [
+    {
+      "mode": "channel scope mutation",
+      "status": "denied"
+    },
+    {
+      "mode": "alpha committed lost ack",
+      "status": "unknown"
+    },
+    {
+      "mode": "alpha status without payload replay",
+      "status": "confirmed"
+    },
+    {
+      "mode": "beta same ID independent",
+      "status": "accepted"
+    },
+    {
+      "mode": "beta cross-scope digest",
+      "status": "not-confirmed"
+    },
+    {
+      "mode": "unserviced status query",
+      "status": "unknown"
+    },
+    {
+      "mode": "delayed status epoch invalidation",
+      "status": "unknown"
+    },
+    {
+      "mode": "fresh revoked alpha",
+      "status": "denied"
+    },
+    {
+      "mode": "beta independently confirmed",
+      "status": "confirmed"
+    }
+  ],
+  "physical_devices": 0,
+  "actual_generated_tokens": 0,
+  "durable_storage": false,
+  "native_scope_authentication": false,
+  "receipt_confers_new_authorization": false,
+  "status_returns_payload_or_digest": false
+}
