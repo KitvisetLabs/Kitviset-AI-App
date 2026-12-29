@@ -1,0 +1,32 @@
+{
+  "evidence_class": "HOST_READONLY_MAPPING_NOT_IMMUTABLE_CONTROL",
+  "kernel": "7.0.0-1024-azure",
+  "rows": [
+    {
+      "mode": "write open while 0444",
+      "denied": true
+    },
+    {
+      "mode": "direct read-only map write",
+      "denied": true
+    },
+    {
+      "mode": "owner restores mode and writes same inode",
+      "shared_mapping_read_tampered": true,
+      "private_mapping_read_tampered_observed": true
+    },
+    {
+      "mode": "transient mapped read then restore",
+      "earlier_read_tampered": true,
+      "raw_final_hash_matches": true
+    }
+  ],
+  "prior_fsverity_host_status": "blocked-host-capability-or-policy",
+  "readonly_mode_is_immutable": false,
+  "private_mapping_guarantees_unchanged_backing": false,
+  "mobile_storage_choice": "blocked-native-evidence-required",
+  "automatic_mutable_fallback": false,
+  "real_model_bytes": 0,
+  "physical_devices": 0,
+  "actual_model_outputs": 0
+}

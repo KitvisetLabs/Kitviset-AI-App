@@ -383,4 +383,4 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 
 [Disk-backed fs-verity capability](prototypes/model-disk-verity-v1/README.md) actual Linux host ext4 enable ENOTSUP, disk candidate blocked; all43 host scripts pass, no native/mobile choice.
 
-[Read-only file/mapping counterexample](prototypes/model-readonly-mapping-v1/README.md) staged host mutability checks; no native/device.
+[Read-only file/mapping counterexample](prototypes/model-readonly-mapping-v1/README.md) actual shared/private mappings read tampered bytes after owner chmod, all44 host scripts passed; no native/device.
