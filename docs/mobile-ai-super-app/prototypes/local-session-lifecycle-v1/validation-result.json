@@ -1,0 +1,23 @@
+{
+  "evidence_class": "HOST_LOCAL_SESSION_LIFECYCLE_FIXTURE_ONLY",
+  "positive": [
+    "digest-verified local fixture load",
+    "cancel discards partial",
+    "bounded fixture completion",
+    "delete local history and unload"
+  ],
+  "negative": [
+    "unsupported backend",
+    "remote route",
+    "tampered model",
+    "invalid limit",
+    "unload during generation",
+    "revoked before next fragment",
+    "backend error fails closed"
+  ],
+  "fixture_fragment_attempts": 5,
+  "actual_generated_tokens": 0,
+  "physical_devices": 0,
+  "network_capture": false,
+  "durable_local_history": false
+}
