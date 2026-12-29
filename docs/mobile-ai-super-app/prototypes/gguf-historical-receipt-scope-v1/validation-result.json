@@ -1,0 +1,23 @@
+{
+  "evidence_class": "ACTUAL_HOST_HISTORICAL_RECEIPT_SCOPE",
+  "rows": [
+    {
+      "current_generation": 2,
+      "historical_review": "existing",
+      "current_receipt_candidate": true,
+      "new_generation_unconfirmed": true,
+      "new_release": false
+    },
+    {
+      "current_generation": 3,
+      "historical_review": "existing",
+      "current_receipt_candidate": false,
+      "new_generation_unconfirmed": true,
+      "new_release": false
+    }
+  ],
+  "selector_protected": false,
+  "external_authority": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}

@@ -1,0 +1,28 @@
+{
+  "evidence_class": "ACTUAL_HOST_RECEIPT_ARCHIVE_PIN",
+  "rows": [
+    {
+      "mode": "exact",
+      "result": "existing",
+      "observed_digest_pin": "9e3827f9d57ffac1d7790d9bfcbdd75b53a943f2187958f4d4f17faadf86e982",
+      "new_release": false
+    },
+    {
+      "mode": "different-body",
+      "result": "blocked",
+      "observed_digest_pin": "9e3827f9d57ffac1d7790d9bfcbdd75b53a943f2187958f4d4f17faadf86e982",
+      "new_release": false
+    },
+    {
+      "mode": "different-request",
+      "result": "blocked",
+      "observed_digest_pin": "9e3827f9d57ffac1d7790d9bfcbdd75b53a943f2187958f4d4f17faadf86e982",
+      "new_release": false
+    }
+  ],
+  "git_blob_sha1": "f6624795f7dd84bc658868241ef99faeb6740bbf",
+  "altered_archive_denied": true,
+  "external_authority": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
