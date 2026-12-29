@@ -420,3 +420,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [One-use challenge](prototypes/local-one-use-challenge-v1/README.md) actual8 cases all71 scripts, ledger rollback replay adverse; [sealed anchor capability](prototypes/local-sealed-anchor-capability-v1/README.md) actual4 head cases and six kernel mutation denials, all72 scripts. Research owner: Kanutsanan Pongpanna. No actual protected selector/native proof.
 
 [Local selector IPC](prototypes/local-selector-ipc-v1/README.md) actual8 controls all73 scripts; [corrected selector restart](prototypes/local-selector-restart-v1/README.md) actual6 controls all74 scripts, live revoke versus persisted state counterexample. Research owner: Kanutsanan Pongpanna. No native owner/secure current selector.
+
+[Persistent selector ledger](prototypes/local-persistent-selector-v1/README.md) actual6 cases all75; [Independent final permit ledger](prototypes/local-independent-permit-ledger-v1/README.md) actual7 cases all76, selector-only rollback denied but full co-rollback adverse. Research owner: Kanutsanan Pongpanna. No native owner/protected state.
