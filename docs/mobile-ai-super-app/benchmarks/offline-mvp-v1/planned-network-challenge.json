@@ -1,0 +1,39 @@
+{
+  "schema": "kit-offline-connected-challenge-v1",
+  "status": "planned",
+  "evidence_class": "documentation_review",
+  "identity": {
+    "device_build": null,
+    "app_build_sha256": null,
+    "actual_model_sha256": null,
+    "prompt_set_sha256": null
+  },
+  "offline": {
+    "airplane_mode": null,
+    "wifi_off": null,
+    "mobile_data_off": null,
+    "bluetooth_off": null,
+    "tethering_off": null,
+    "usb_ethernet_off": null,
+    "route_unreachable": null,
+    "generated_text": null,
+    "radio_evidence": null,
+    "capture": null
+  },
+  "connected": {
+    "route_reachable": null,
+    "monitor_positive_control": null,
+    "app_uid_attribution": null,
+    "generated_text": null,
+    "app_egress_attempts": null,
+    "remote_inference_attempts": null,
+    "cloud_fallback_observed": null,
+    "capture": null,
+    "positive_control_artifact": null
+  },
+  "network_gate_passed": null,
+  "physical_device_runs": 0,
+  "limitations": [
+    "No device, model bytes or captures; planned companion, never replaces v1/v2 device gate."
+  ]
+}

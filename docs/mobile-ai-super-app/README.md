@@ -366,3 +366,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Scoped receipt owner rendezvous](prototypes/scoped-receipt-rendezvous-v1/README.md) actual nine scoped status controls; all 34 host scripts passed.
 
 [Qwen3 P0 candidate](benchmarks/offline-mvp-v1/QWEN3_P0_CANDIDATE_2026-12-29.md): publisher metadata and four synthetic Thai prompts, no physical run.
+
+[Separate offline and connected network challenge](benchmarks/offline-mvp-v1/NETWORK_CHALLENGE_2026-12-29.md): planned companion and synthetic host controls; CI pending.

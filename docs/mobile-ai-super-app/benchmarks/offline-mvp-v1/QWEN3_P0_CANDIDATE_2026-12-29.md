@@ -13,3 +13,5 @@ Publisher Qwen [exact candidate](https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/blo
 ## Actual host planning validation
 
 [Run 52503513257](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52503513257), job 162431132682, SUCCESS on exact [eddf40831137a993ee8f33f88f7e71acb00d32d6](https://github.com/KitvisetLabs/Kitviset-AI-App/commit/eddf40831137a993ee8f33f88f7e71acb00d32d6); 35 host scripts passed. [Raw JSON](qwen3-candidate-validation-result.json): two valid planned records, six false-promotion controls rejected, four synthetic Thai prompts. Actual prompt file SHA256 b64e80667eaa268024ac25ba87e4bbd905ecf4d5d54d8d168eed49ef1eb4cc0e now bound in both plans. Publisher file SHA distinct, actual model byte hash remains unverified, physical runs zero. Next separate offline/connected no-fallback challenge validation.
+
+Companion [separate network challenge contract](NETWORK_CHALLENGE_2026-12-29.md) staged; no physical test.
