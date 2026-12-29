@@ -93,6 +93,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/local-output-sink-v1/sink.py
           python docs/mobile-ai-super-app/prototypes/local-output-publication-v1/publish.py
           python docs/mobile-ai-super-app/prototypes/local-output-sync-uncertainty-v1/uncertainty.py
+          python docs/mobile-ai-super-app/prototypes/local-output-reconciliation-v1/reconcile.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

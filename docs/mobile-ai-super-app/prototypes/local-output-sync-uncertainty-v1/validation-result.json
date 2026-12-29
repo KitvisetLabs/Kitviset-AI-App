@@ -1,0 +1,34 @@
+{
+  "evidence_class": "ACTUAL_HOST_LOCAL_PUBLICATION_SYNC_UNCERTAINTY_CONTROL",
+  "rows": [
+    {
+      "case": "normal",
+      "status": "published-and-dir-fsync-host",
+      "visible": true,
+      "sha256": "88cf342838b70054ec2da1d1a128a0173684b8d2fe8edab8ae880a4c0b4c74f8",
+      "retry_status": null,
+      "accepted": true
+    },
+    {
+      "case": "pre-link-fault",
+      "status": "pre-publication-failure",
+      "visible": false,
+      "sha256": null,
+      "retry_status": null,
+      "accepted": false
+    },
+    {
+      "case": "post-link-fsync-fault",
+      "status": "visible-durability-unconfirmed",
+      "visible": true,
+      "sha256": "88cf342838b70054ec2da1d1a128a0173684b8d2fe8edab8ae880a4c0b4c74f8",
+      "retry_status": "existing-target-unresolved",
+      "accepted": false
+    }
+  ],
+  "fault_injected": true,
+  "actual_power_loss": false,
+  "native_devices": 0,
+  "production_permission_enforced": false,
+  "real_user_data": 0
+}
