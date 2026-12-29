@@ -153,6 +153,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-revoke-retry-order-v1/revoke.py
           python docs/mobile-ai-super-app/prototypes/gguf-release-receipt-content-binding-v1/binding.py
           python docs/mobile-ai-super-app/prototypes/gguf-receipt-archive-pin-v1/pin.py
+          python docs/mobile-ai-super-app/prototypes/gguf-historical-receipt-scope-v1/history.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

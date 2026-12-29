@@ -1,0 +1,3 @@
+# Historical receipt versus current generation scope — 2026-12-30 ICT
+
+Research owner: Kanutsanan Pongpanna. Actual ordinary SQLite historical exact receipt remains reviewable after selector advances generation, but current candidate denied; current generation lacks new receipt. No release, protected selector or production authority. [Prior archive pin](../gguf-receipt-archive-pin-v1/README.md), CPython/PSF3.12.16 [sqlite3](https://docs.python.org/3.12/library/sqlite3.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](../../../ABHIDHAMMA_RESEARCH_BRIDGE.md): PT historical evidence vs current permission, YA generation advance, DS review only. [Runner](history.py). Actual CI pending.
