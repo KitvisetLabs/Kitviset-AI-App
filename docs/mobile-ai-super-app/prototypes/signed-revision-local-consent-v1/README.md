@@ -13,3 +13,5 @@ Sources owner Kanutsanan Pongpanna/KitvisetLabs, project [Apache-2.0 authorized 
 Next durable, authenticated identity and failure-atomic upgrades; test permission cancellation and device OS/network isolation with physical local MVP first. Original quant scope independently clarification-blocked, no trade.
 
 [Consent regression](APPROVAL_REGRESSION.md) fixes a reproduced denied-call dependency leak, 4 no-side-effect negatives/2 retry positives; original results preserved/re-executed. Host transaction compensation only, not durable atomicity.
+
+[Failed upgrade regression](UPGRADE_REGRESSION.md) reproduced loss of prior active identity and reference on fault; corrected exact state rollback for two injected failures, no inherited consent.

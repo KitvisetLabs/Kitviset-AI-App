@@ -1,0 +1,67 @@
+{
+  "baseline": {
+    "baseline_state_changed": true,
+    "old_active_lost": true,
+    "old_reference_count_after": 0
+  },
+  "correction": {
+    "evidence_class": "HOST_UPGRADE_SIDE_EFFECT_ROLLBACK_REGRESSION",
+    "negative": [
+      "registration fault after mutation",
+      "dependency retirement SQL fault",
+      "retired prior identity",
+      "replacement has no inherited consent"
+    ],
+    "positive": [
+      "old access after failed upgrade",
+      "new explicit consent after successful retry"
+    ],
+    "fixture_calls": 2,
+    "physical_devices": 0,
+    "durable_atomicity": false
+  },
+  "original_controls_reexecuted": {
+    "evidence_class": "HOST_SIGNED_REVISION_LOCAL_CONSENT_INTEGRATION_FIXTURE",
+    "positive": [
+      "approved current identity",
+      "idempotent same manifest",
+      "new explicit consent",
+      "rotated key fresh consent"
+    ],
+    "negative_rejected": [
+      "unapproved activation",
+      "review does not grant local consent",
+      "old identity after upgrade",
+      "upgrade must reacquire consent",
+      "remote route despite consent",
+      "wrong model revision",
+      "revoked active key",
+      "revoked key new signed version",
+      "rotated key no inherited consent"
+    ],
+    "fixture_calls": 4,
+    "old_references_retired": true,
+    "physical_devices": 0,
+    "actual_packages_installed": 0,
+    "actual_generated_tokens": 0,
+    "production_keys_used": 0,
+    "actual_network_capture": false
+  },
+  "approval_regression_reexecuted": {
+    "evidence_class": "HOST_CONSENT_SIDE_EFFECT_ROLLBACK_REGRESSION",
+    "negative_no_side_effect": [
+      "undeclared local capability leaves no reference",
+      "missing model revision leaves no grant",
+      "broker fault after mutation compensates new grant and ref",
+      "failed additional ref preserves existing grant/ref"
+    ],
+    "positive": [
+      "retry succeeded",
+      "existing access survives failed additional ref"
+    ],
+    "fixture_calls": 2,
+    "physical_devices": 0,
+    "durable_atomicity": false,
+    "concurrent_processes": false
+  }
+}

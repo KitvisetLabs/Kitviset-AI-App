@@ -57,3 +57,6 @@ The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing
 [Signed revision fresh local consent](mobile-ai-super-app/prototypes/signed-revision-local-consent-v1/README.md): 4 accepted fixture calls/9 denied, upgrade/revocation retire refs, signature≠consent and no remote route. Host CI includes new script. Actual durable atomicity and mobile P0 remain open, independent quant unchanged.
 
 [Supplemental consent side-effect regression](mobile-ai-super-app/prototypes/signed-revision-local-consent-v1/APPROVAL_REGRESSION.md): reproduced original no-capability denial leaked reference; corrected transaction/precheck restores exact prior grant entry; 4 no-side-effect negatives, 2 accepted retries, original 4/9 re-executed. CI includes regression. Durable process/concurrency/mobile P0 not tested.
+
+## 15:50 TH round
+[Upgrade side-effect regression](mobile-ai-super-app/prototypes/signed-revision-local-consent-v1/UPGRADE_REGRESSION.md) actual prior identity/reference loss on failed registration; restored exact ledger/broker/identity/SQL state under two injected faults. Four negative/two positive, prior suites unchanged; added host CI. Durable and concurrency/revocation-failure tests pending; physical P0 first, quant scope unchanged.

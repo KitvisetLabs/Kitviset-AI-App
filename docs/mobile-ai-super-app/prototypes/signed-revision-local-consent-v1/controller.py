@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Synthetic approved review -> consent -> local fixture; no real install."""
 import hashlib
+import copy
 import importlib.util
 import io
 import json
@@ -27,15 +28,27 @@ class Controller:
         self.broker.uninstall(ident);self.models.uninstall_client(ident)
     def activate(self,raw,sig,payload,approved=False):
         require(approved is True,"no fixture activation approval")
-        d=self.ledger.review(raw,sig,payload)
-        require(d["decision"]=="INSPECT_ONLY_NOT_INSTALL","review")
-        m=json.loads(raw);pkg=m["package_id"];ident=pkg+":"+hashlib.sha256(raw).hexdigest()
-        current=self.active.get(pkg)
-        if current is not None and current[0]==ident:return ident
-        self.retire(pkg)
-        self.broker.register(ident,m["capabilities"])
-        self.active[pkg]=(ident,m["key_id"],m["version"])
-        return ident
+        before_latest=dict(self.ledger.latest);before_active=dict(self.active)
+        before_declared=copy.deepcopy(self.broker.declared);before_grants=copy.deepcopy(self.broker.grants)
+        try:
+            d=self.ledger.review(raw,sig,payload)
+            require(d["decision"]=="INSPECT_ONLY_NOT_INSTALL","review")
+            m=json.loads(raw);pkg=m["package_id"];ident=pkg+":"+hashlib.sha256(raw).hexdigest()
+            current=self.active.get(pkg)
+            if current is not None and current[0]==ident:return ident
+            # One host SQL transaction plus exact in-memory compensation.
+            # Avoid nested retire()/uninstall_client() transaction commits.
+            with self.models.db:
+                if current is not None:
+                    self.broker.uninstall(current[0])
+                    self.models.db.execute("DELETE FROM dependency WHERE client=?",(current[0],))
+                self.broker.register(ident,m["capabilities"])
+                self.active[pkg]=(ident,m["key_id"],m["version"])
+            return ident
+        except Exception:
+            self.ledger.latest=before_latest;self.active=before_active
+            self.broker.declared=before_declared;self.broker.grants=before_grants
+            raise
     def approve_local(self,pkg,ident,model_id,revision,approved=False):
         require(approved is True and self.active.get(pkg,("",None,None))[0]==ident,"stale or no consent")
         cap="model.inference.local"
