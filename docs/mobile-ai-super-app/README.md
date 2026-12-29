@@ -414,3 +414,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Independent manifest provenance](prototypes/local-manifest-provenance-v1/README.md) actual12 cases all65 scripts, co-rollback adverse; [scoped checkpoint resume](prototypes/local-scoped-checkpoint-resume-v1/README.md) actual13 host cases all66 scripts; preserved prefix, late revoke denies. Research owner: Kanutsanan Pongpanna. No native/actual authority or power-loss proof.
 
 [Resumed publication sync](prototypes/local-resume-publication-sync-v1/README.md) actual four states and scoped reconcile all67 scripts; [checkpoint freshness](prototypes/local-checkpoint-freshness-v1/README.md) actual eight cases all68 scripts, co-rollback adverse. Research owner: Kanutsanan Pongpanna. No actual secure head/owner/device or crash proof.
+
+[Separate SQLite checkpoint anchor](prototypes/local-checkpoint-anchor-v1/README.md) actual rollback adverse all69 scripts; [Fail-closed fresh attempt](prototypes/local-checkpoint-fresh-attempt-v1/README.md) actual10 cases all70 scripts, preserved old prefix. Research owner: Kanutsanan Pongpanna. No real deletion/owner/native secure head.
