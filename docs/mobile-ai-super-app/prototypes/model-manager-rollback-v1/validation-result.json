@@ -1,0 +1,18 @@
+{
+  "evidence_class": "HOST_SQLITE_TRANSACTION_FAULT_FIXTURE_ONLY",
+  "sqlite_version": "3.55.0",
+  "faults_rolled_back": [
+    "model metadata insert abort after artifact insertion",
+    "dependency uninstall abort after delete",
+    "artifact cleanup abort after model delete"
+  ],
+  "successful_retries": [
+    "retry after insert fault",
+    "retry after dependency fault",
+    "retry after cleanup fault"
+  ],
+  "physical_devices": 0,
+  "filesystem_transaction": false,
+  "process_restart": false,
+  "concurrent_processes": false
+}

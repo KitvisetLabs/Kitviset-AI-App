@@ -42,3 +42,5 @@ See [canonical scope audit](RESEARCH_SCOPE_AUDIT_2026-12-29.md). The root README
 
 ## 15:20 TH cycle
 [Local route integration](mobile-ai-super-app/prototypes/local-route-integration-v1/README.md) prior host modules consumed, 2 permitted and 7 denied with no invocation on denied. No actual network or inference; next real device trusted adapter, OS identity and offline capture. Quant remains independent clarification-blocked.
+
+[Supplemental Model Manager rollback](mobile-ai-super-app/prototypes/model-manager-rollback-v1/README.md) three failures preserve full database state, three retry passes. Next file/DB crash-recovery, restart and real-device implementation after P0. Quant unchanged.

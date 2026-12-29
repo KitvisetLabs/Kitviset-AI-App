@@ -310,3 +310,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Streamed model import integrity fixture](prototypes/model-stream-integrity-v1/README.md): 3 valid and 7 rejected synthetic input streams, no real model/device/persistent file.
 
 [Local-only route integration fixture](prototypes/local-route-integration-v1/README.md) combines broker, shared model and digest integrity with sentinel adapter; 2 accepted and 7 denied, zero actual inference/network/device evidence.
+
+[Model Manager rollback fixture](prototypes/model-manager-rollback-v1/README.md): 3 database failure injections and 3 retry checks, in-memory host only.

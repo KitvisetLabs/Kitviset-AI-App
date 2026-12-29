@@ -70,3 +70,5 @@ The first Model Manager prototype demonstrates whether content-addressed storage
 [Host-side lifecycle semantics](../prototypes/model-manager-lifecycle-v1/README.md) exercise 8 positive and 7 rejected negative controls. Mobile filesystem, crash recovery, concurrency and consent UI remain untested; ADR status stays proposed.
 
 [Stream integrity host fixture](../prototypes/model-stream-integrity-v1/README.md) 3 chunk controls and 7 rejection controls; actual file staging, restart, consent remain pending.
+
+[Injected SQLite rollback fixture](../prototypes/model-manager-rollback-v1/README.md) three synthetic statement failures rolled back, three successful retries, no process restart or file atomicity proof.
