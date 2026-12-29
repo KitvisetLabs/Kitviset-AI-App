@@ -229,3 +229,5 @@ Observed actual52521446010 five local publication controls, all58 host scripts: 
 [Post-link sync uncertainty](mobile-ai-super-app/prototypes/local-output-sync-uncertainty-v1/README.md) staged 59th host script, classification correction, no native or quant evidence.
 
 Observed actual52522814793 three states all59 host scripts. [Scoped output reconciliation](mobile-ai-super-app/prototypes/local-output-reconciliation-v1/README.md) staged 60th script, no native real approval/quant.
+
+Observed actual52523065019 eight scoped local cases, all60 host scripts: matching task/epoch/scope/digest plus explicit owner fixture accepts host sync, no owner/record, wrong scope/epoch, missing/corrupt and repeated sync failure held. No real owner authentication, native, crash guarantee or quant claim.

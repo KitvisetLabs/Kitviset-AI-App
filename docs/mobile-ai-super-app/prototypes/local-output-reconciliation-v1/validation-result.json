@@ -1,0 +1,58 @@
+{
+  "evidence_class": "ACTUAL_HOST_LOCAL_SCOPED_OUTPUT_RECONCILIATION",
+  "rows": [
+    {
+      "case": "approved",
+      "status": "reconciled-host-sync",
+      "visible": true,
+      "accepted": true
+    },
+    {
+      "case": "no-owner-confirmation",
+      "status": "blocked-owner-confirmation",
+      "visible": true,
+      "accepted": false
+    },
+    {
+      "case": "unknown-record",
+      "status": "blocked-unknown-receipt",
+      "visible": true,
+      "accepted": false
+    },
+    {
+      "case": "wrong-scope",
+      "status": "blocked-scope-mismatch",
+      "visible": true,
+      "accepted": false
+    },
+    {
+      "case": "wrong-epoch",
+      "status": "blocked-scope-mismatch",
+      "visible": true,
+      "accepted": false
+    },
+    {
+      "case": "corrupt",
+      "status": "blocked-digest-mismatch",
+      "visible": true,
+      "accepted": false
+    },
+    {
+      "case": "missing",
+      "status": "missing-output",
+      "visible": false,
+      "accepted": false
+    },
+    {
+      "case": "repeat-sync-failure",
+      "status": "visible-durability-unconfirmed",
+      "visible": true,
+      "accepted": false
+    }
+  ],
+  "owner_approval_fixture_only": true,
+  "concurrent_hostile_path_test": false,
+  "actual_crash_durability": false,
+  "native_devices": 0,
+  "real_user_data": 0
+}

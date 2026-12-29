@@ -404,3 +404,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Task and probe binding](prototypes/local-task-evidence-binding-v1/README.md) actual ten cases all55 host scripts; [local streamed output](prototypes/local-output-stream-v1/README.md) actual nine cases, all56 scripts, reciprocal UQPU output evidence; no actual native/model/peak or production consent proof.
 
 [Actual host local sink](prototypes/local-output-sink-v1/README.md) nine subprocess resource observations all57; [no-replace publication](prototypes/local-output-publication-v1/README.md) five controls all58 scripts. Post-link fsync uncertainty remains open; no crash/native permission or model proof.
+
+[Post-link sync uncertainty](prototypes/local-output-sync-uncertainty-v1/README.md) actual three states all59 scripts, visible but unconfirmed; [scope-bound local reconciliation](prototypes/local-output-reconciliation-v1/README.md) actual eight cases all60 scripts. Research owner: Kanutsanan Pongpanna. No native owner or power-loss proof.
