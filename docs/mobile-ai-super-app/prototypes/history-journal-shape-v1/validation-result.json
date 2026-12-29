@@ -1,0 +1,57 @@
+{
+  "evidence_class": "ACTUAL_HOST_UNTRUSTED_JOURNAL_SHAPE_CONTROLS",
+  "rows": [
+    {
+      "case": "valid",
+      "status": "authenticated-current-head"
+    },
+    {
+      "case": "missing head",
+      "status": "blocked-freshness-unknown"
+    },
+    {
+      "case": "nonlist",
+      "status": "invalid-shape"
+    },
+    {
+      "case": "record null",
+      "status": "invalid-shape"
+    },
+    {
+      "case": "body list",
+      "status": "invalid-shape"
+    },
+    {
+      "case": "valid MAC but boolean sequence",
+      "status": "invalid-shape"
+    },
+    {
+      "case": "valid MAC but empty scope",
+      "status": "invalid-shape"
+    },
+    {
+      "case": "boolean head sequence",
+      "status": "invalid-head"
+    },
+    {
+      "case": "integer digest",
+      "status": "invalid-head"
+    },
+    {
+      "case": "short digest",
+      "status": "invalid-head"
+    },
+    {
+      "case": "negative head sequence",
+      "status": "invalid-head"
+    },
+    {
+      "case": "valid alternate event",
+      "status": "rejected-stale-or-different-head"
+    }
+  ],
+  "prior_authentication_accepted_boolean_sequence": true,
+  "native_secure_head": false,
+  "physical_devices": 0,
+  "real_user_data": 0
+}

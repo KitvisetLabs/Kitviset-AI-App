@@ -201,3 +201,5 @@ Observed actual 52515365230 host HMAC ten controls; current head rejects stale a
 [Journal/head order controls](mobile-ai-super-app/prototypes/history-anchor-ordering-v1/README.md) staged 51st host script, no actual storage crash, native or quant evidence.
 
 Observed 52516435087 six order states and three recovery controls, all51 scripts. [Journal shape gate](mobile-ai-super-app/prototypes/history-journal-shape-v1/README.md) staged 52nd host script, actual CI pending; secure native/quant still unknown.
+
+Observed actual 52516763619 strict shape: 12 host cases, prior authentication accepted valid MAC with Boolean sequence; strict wrapper rejects Boolean sequence/head, empty scope, malformed body/record/digest and negative head; legitimate alternate event stale. All52 host scripts passed, native secure independent freshness and physical P0 unknown, quant unchanged.
