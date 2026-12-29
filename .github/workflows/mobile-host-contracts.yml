@@ -60,6 +60,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/cooperative-worker-session-v1/cleanup_regression.py
           python docs/mobile-ai-super-app/prototypes/owner-thread-route-gate-v1/rendezvous.py
           python docs/mobile-ai-super-app/prototypes/owner-thread-route-gate-v1/epoch_regression.py
+          python docs/mobile-ai-super-app/prototypes/owner-mutation-epoch-v1/coordinator.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

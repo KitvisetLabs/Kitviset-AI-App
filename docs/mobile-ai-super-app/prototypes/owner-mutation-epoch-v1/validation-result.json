@@ -1,0 +1,19 @@
+{
+  "evidence_class": "HOST_OWNER_MUTATION_EPOCH_COORDINATOR_FIXTURE",
+  "baseline": {
+    "direct_mutation_without_invalidation_stale_true": true
+  },
+  "positive": [
+    "fresh verification after failed mutation"
+  ],
+  "negative": [
+    "upgrade invalidates delayed reply",
+    "dependency removal invalidates delayed reply",
+    "revocation invalidates delayed reply",
+    "failed mutation invalidates delayed reply"
+  ],
+  "physical_devices": 0,
+  "actual_generated_tokens": 0,
+  "atomic_native_dispatch": false,
+  "all_production_mutations_covered": false
+}
