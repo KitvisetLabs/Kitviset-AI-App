@@ -378,3 +378,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [File descriptor/path mutation control](prototypes/model-file-descriptor-v1/README.md) actual seven host descriptor controls; transient mutation defeats pre/post hash, all40 host scripts passed; no native/device.
 
 [Linux sealed snapshot](prototypes/model-sealed-snapshot-v1/README.md) actual Linux host seals, 11 controls and all41 host scripts; volatile RAM-backed not device choice.
+
+[Volatile snapshot memory admission](prototypes/model-snapshot-budget-v1/README.md) staged host budget controls; Qwen candidate remains blocked unknown device budget.
