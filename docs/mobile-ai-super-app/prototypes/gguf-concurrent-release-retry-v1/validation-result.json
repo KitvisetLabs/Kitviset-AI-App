@@ -1,0 +1,29 @@
+{
+  "evidence_class": "ACTUAL_HOST_CONCURRENT_RELEASE_RETRY",
+  "rows": [
+    {
+      "revoked": false,
+      "precommit_exit": 17,
+      "concurrent_results": [
+        "existing",
+        "new"
+      ],
+      "receipt_count": 1,
+      "stale_retry": "blocked"
+    },
+    {
+      "revoked": true,
+      "precommit_exit": 17,
+      "concurrent_results": [
+        "blocked",
+        "blocked"
+      ],
+      "receipt_count": 0,
+      "stale_retry": "blocked"
+    }
+  ],
+  "power_loss_tested": false,
+  "production_permission": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}

@@ -1,0 +1,20 @@
+{
+  "evidence_class": "ACTUAL_HOST_REVOKE_RETRY_ORDER",
+  "rows": [
+    {
+      "first": "retry",
+      "retry": "new",
+      "revoke": "already-consumed",
+      "subsequent_retry": "existing"
+    },
+    {
+      "first": "revoke",
+      "retry": "blocked",
+      "revoke": "revoked",
+      "subsequent_retry": "blocked"
+    }
+  ],
+  "production_permission": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
