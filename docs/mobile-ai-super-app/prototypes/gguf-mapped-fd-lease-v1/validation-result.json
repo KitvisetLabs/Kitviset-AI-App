@@ -1,0 +1,20 @@
+{
+  "evidence_class": "ACTUAL_HOST_MAPPED_FD_LEASE",
+  "rows": [
+    {
+      "mode": "unsafe-fd-close",
+      "supported": true,
+      "actual_read_after_fd_close": 13312,
+      "unsafe_release_while_mapped": true
+    },
+    {
+      "mode": "known-map-close",
+      "supported": true,
+      "actual_read_after_fd_close": 13312,
+      "unsafe_release_while_mapped": false
+    }
+  ],
+  "unknown_reference_absence_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}

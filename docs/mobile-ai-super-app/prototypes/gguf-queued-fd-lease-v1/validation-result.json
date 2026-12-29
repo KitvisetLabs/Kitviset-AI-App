@@ -1,0 +1,24 @@
+{
+  "evidence_class": "ACTUAL_HOST_QUEUED_FD_LEASE",
+  "rows": [
+    {
+      "mode": "unsafe-known-close",
+      "supported": true,
+      "all_known_file_handles_closed_before_receive": true,
+      "actual_queued_read_bytes": 9216,
+      "unsafe_release_while_queued": true,
+      "retry_reserved": true
+    },
+    {
+      "mode": "conservative-queue-hold",
+      "supported": true,
+      "all_known_file_handles_closed_before_receive": true,
+      "actual_queued_read_bytes": 9216,
+      "unsafe_release_while_queued": false,
+      "retry_reserved": true
+    }
+  ],
+  "unknown_reference_absence_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
