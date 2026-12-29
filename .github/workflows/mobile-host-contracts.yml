@@ -105,6 +105,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/local-checkpoint-anchor-v1/anchor.py
           python docs/mobile-ai-super-app/prototypes/local-checkpoint-fresh-attempt-v1/fresh.py
           python docs/mobile-ai-super-app/prototypes/local-one-use-challenge-v1/challenge.py
+          python docs/mobile-ai-super-app/prototypes/local-sealed-anchor-capability-v1/sealed.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
