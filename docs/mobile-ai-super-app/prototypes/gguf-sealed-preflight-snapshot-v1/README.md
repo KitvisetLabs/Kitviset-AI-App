@@ -1,0 +1,3 @@
+# Sealed synthetic GGUF preflight — 2026-12-30 ICT
+
+Research owner: Kanutsanan Pongpanna. Actual small synthetic wire bytes copied into sealed memfd, exact same descriptor restricted preflight and digest, attempted write/truncate denied if capability supported. No actual loader/model/native capability or protected current selector. [Prior transient preflight](../gguf-transient-preflight-binding-v1/README.md), CPython/PSF3.12.16 [fcntl](https://docs.python.org/3.12/library/fcntl.html) [os](https://docs.python.org/3.12/library/os.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](../../../ABHIDHAMMA_RESEARCH_BRIDGE.md): PT seal capability, YA mutation, DS no authority promotion. [Runner](sealed.py). Actual CI pending.
