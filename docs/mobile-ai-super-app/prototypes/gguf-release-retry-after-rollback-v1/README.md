@@ -1,0 +1,3 @@
+# Release retry after rollback — 2026-12-30 ICT
+
+Research owner: Kanutsanan Pongpanna. Actual isolated precommit subprocess exit, reopened rollback verified; current generation permission retries exactly once and subsequent repeat returns existing, revoked-after-exit/wrong/stale block. Ordinary SQLite synthetic transaction, not power-loss or actual owner/native authority. [Prior retry](../gguf-release-retry-reconcile-v1/README.md), CPython/PSF3.12.16 [sqlite3](https://docs.python.org/3.12/library/sqlite3.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](../../../ABHIDHAMMA_RESEARCH_BRIDGE.md): PT fresh permission after rollback, YA revoke, DS no blind retry. [Runner](rollback.py). Actual CI pending.
