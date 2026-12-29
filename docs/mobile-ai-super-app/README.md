@@ -360,3 +360,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Owner transaction queue acknowledgement](prototypes/owner-transaction-queue-v1/README.md): actual bounded owner queue, 11 cases; lost reply vs unserviced timeout distinguished, 31 host scripts passed.
 
 [Worker + owner transaction composition](prototypes/worker-owner-transaction-v1/README.md) actual seven-case composed host fixture, all 32 host tests passed.
+
+[Scoped owner receipt status](prototypes/scoped-history-receipt-v1/README.md) staged; actual CI pending.
