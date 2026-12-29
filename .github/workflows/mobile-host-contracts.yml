@@ -158,6 +158,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-compressed-transport-quota-v1/transport.py
           python docs/mobile-ai-super-app/prototypes/gguf-bounded-transport-stage-v1/stage.py
           python docs/mobile-ai-super-app/prototypes/gguf-staged-consumed-digest-v1/consume.py
+          python docs/mobile-ai-super-app/prototypes/gguf-staged-preflight-identity-v1/preflight_stage.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
