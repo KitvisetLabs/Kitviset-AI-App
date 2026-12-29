@@ -1,0 +1,47 @@
+{
+  "evidence_class": "ACTUAL_HOST_TERMINAL_REFERENCE_GATE",
+  "rows": [
+    {
+      "mode": "unsafe-terminal-only",
+      "supported": true,
+      "terminal_receipt": {
+        "task": "synthetic-validation",
+        "status": "complete",
+        "sha256": "93080b13266254f44eff4e8ed2104d2077e51105d26ee90490066194f2567461"
+      },
+      "mapped_read_after_terminal": true,
+      "queued_read_after_map_close": 18432,
+      "lease_released": true,
+      "unsafe_release_before_refs_close": true
+    },
+    {
+      "mode": "tracked-refs-complete",
+      "supported": true,
+      "terminal_receipt": {
+        "task": "synthetic-validation",
+        "status": "complete",
+        "sha256": "93080b13266254f44eff4e8ed2104d2077e51105d26ee90490066194f2567461"
+      },
+      "mapped_read_after_terminal": true,
+      "queued_read_after_map_close": 18432,
+      "lease_released": true,
+      "unsafe_release_before_refs_close": false
+    },
+    {
+      "mode": "unknown-ref-scope",
+      "supported": true,
+      "terminal_receipt": {
+        "task": "synthetic-validation",
+        "status": "complete",
+        "sha256": "93080b13266254f44eff4e8ed2104d2077e51105d26ee90490066194f2567461"
+      },
+      "mapped_read_after_terminal": true,
+      "queued_read_after_map_close": 18432,
+      "lease_released": false,
+      "unsafe_release_before_refs_close": false
+    }
+  ],
+  "unknown_reference_absence_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
