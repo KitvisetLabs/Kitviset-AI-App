@@ -304,3 +304,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [ADR 0004 lifecycle reference](prototypes/model-manager-lifecycle-v1/README.md): 8 positive, 7 rejected negative host-side SQLite checks, zero real model or devices. P0 physical feasibility remains prior.
 
 [Mini App permission decision reference](prototypes/mini-app-policy-v1/README.md): 3 positive, 13 denied synthetic requests; no real sandbox/network/mobile execution.
+
+[Abhidhamma-informed methods](../ABHIDHAMMA_RESEARCH_BRIDGE.md) applied to every mobile workstream with [executed snapshot dependency audit](prototypes/evidence-dependency-v1/README.md). Separate technical evidence and philosophical analogy; all 9 physical MVP tests remain open.

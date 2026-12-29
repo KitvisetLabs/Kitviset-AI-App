@@ -34,3 +34,6 @@ See [canonical scope audit](RESEARCH_SCOPE_AUDIT_2026-12-29.md). The root README
 [Lifecycle reference](mobile-ai-super-app/prototypes/model-manager-lifecycle-v1/README.md) actual host tests: 8 positive / 7 negative, SHA check, identity/digest separation, ref-preserving uninstall + explicit last cleanup. Prior P0 actual device/model blocked; next streamed atomic install + crash/concurrency tests in mobile sandbox. No quant source or live trading.
 
 [Mini App permission prototype](mobile-ai-super-app/prototypes/mini-app-policy-v1/README.md) 3 positive, 13 denied synthetic host decisions; no actual OS sandbox, network or inference. Next trusted host classification + signed package + device bypass test after P0. Quant scope unchanged.
+
+## 15:10 TH — พระอภิธรรม methodology
+[Source-pinned bridge](ABHIDHAMMA_RESEARCH_BRIDGE.md) applies Pāli Dhammasaṅgaṇī/Paṭṭhāna/Yamaka to research ethics, explicit conditions and converse tests in mobile and independent quant workstreams, not empirical evidence. [Executed snapshot audit](mobile-ai-super-app/prototypes/evidence-dependency-v1/README.md): 20 prior positive/41 negative controls, all 9 physical gates NOT_TESTED; 8 new false promotion controls rejected. P0 physical proof remains first. Quant scope clarification-blocked, no trading.

@@ -1,0 +1,94 @@
+{
+  "evidence_class": "SNAPSHOT_MVP_EVIDENCE_DEPENDENCY_TEST",
+  "source_sha256": {
+    "docs/mobile-ai-super-app/benchmarks/offline-mvp-v1/validation-result.json": "a0de9483dedbe6bb9cf89d0b2b7d4e5af824752b02be522b8c2cc58898cd028d",
+    "docs/mobile-ai-super-app/benchmarks/offline-mvp-lifecycle-v2/validation-result.json": "9c665d815b1fdd095655c2c7ec3b91df83ba6f2fb6cd856fa24add6ccc58eec6",
+    "docs/mobile-ai-super-app/prototypes/model-manager-lifecycle-v1/validation-result.json": "9666876cdf229fc6952dbbe3c55c657ec6f4a1c93fc5d2cef1b6e086e36c791d",
+    "docs/mobile-ai-super-app/prototypes/mini-app-policy-v1/validation-result.json": "e6d8688b0c405cb1a54313f2fb8ed3f9aa45d91fdffe60c8b717de61f75d7c2f",
+    "docs/mobile-ai-super-app/benchmarks/offline-mvp-lifecycle-v2/planned-lifecycle-record.json": "d409dad23739ea5fbcf8901ff18f7e8ccb7a7ae65abed7e37336598e288ef2e4"
+  },
+  "software_positive_controls_total": 20,
+  "software_negative_controls_total": 41,
+  "physical_device_runs": 0,
+  "criteria": {
+    "1_install_named_device": {
+      "status": "NOT_TESTED",
+      "missing": [
+        "device.device_model",
+        "operations.app_install"
+      ]
+    },
+    "2_import_model": {
+      "status": "NOT_TESTED",
+      "missing": [
+        "model.artifact_id",
+        "operations.model_import_to_app_storage"
+      ]
+    },
+    "3_verify_artifact": {
+      "status": "NOT_TESTED",
+      "missing": [
+        "model.sha256",
+        "model.verified_hash"
+      ]
+    },
+    "4_offline_generation": {
+      "status": "NOT_TESTED",
+      "missing": [
+        "test.offline_generated_text",
+        "test.network_mode"
+      ]
+    },
+    "5_no_remote_inference": {
+      "status": "NOT_TESTED",
+      "missing": [
+        "test.capture_artifact",
+        "test.remote_inference_requests"
+      ]
+    },
+    "6_cancel_unload": {
+      "status": "NOT_TESTED",
+      "missing": [
+        "test.cancellation_test_passed",
+        "operations.model_unload_without_corruption"
+      ]
+    },
+    "7_delete_history": {
+      "status": "NOT_TESTED",
+      "missing": [
+        "test.history_delete_passed"
+      ]
+    },
+    "8_unsupported_clear_no_cloud": {
+      "status": "NOT_TESTED",
+      "missing": [
+        "operations.unsupported_combo_fails_clearly",
+        "test.cloud_fallback_observed"
+      ]
+    },
+    "9_exact_environment": {
+      "status": "NOT_TESTED",
+      "missing": [
+        "device.platform",
+        "device.os_version",
+        "runtime.backend",
+        "runtime.build_reference",
+        "model.revision"
+      ]
+    }
+  },
+  "physical_mvp_ready": false,
+  "ios_physical_feasibility_demonstrated": false,
+  "actual_sandbox": false,
+  "trading_scope": "CLARIFICATION_BLOCKED",
+  "negative_controls_rejected": [
+    "v1 device claimed",
+    "model production claimed",
+    "sandbox claimed",
+    "network I/O claimed",
+    "planned MVP marked passed",
+    "unknown remote calls altered to zero",
+    "install marked passed without artifact",
+    "unknown artifact hash falsified"
+  ]
+}
