@@ -1,0 +1,26 @@
+{
+  "evidence_class": "ACTUAL_HOST_ATOMIC_RELEASE_REGISTER",
+  "rows": [
+    {
+      "first": "release",
+      "release": "released",
+      "register": "blocked-state",
+      "stale_generation_denied": true
+    },
+    {
+      "first": "register",
+      "release": "blocked-live-or-unknown",
+      "register": "registered",
+      "stale_generation_denied": true
+    },
+    {
+      "first": "unknown",
+      "release": "blocked-live-or-unknown",
+      "register": "registered",
+      "stale_generation_denied": true
+    }
+  ],
+  "physical_reference_completeness_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}

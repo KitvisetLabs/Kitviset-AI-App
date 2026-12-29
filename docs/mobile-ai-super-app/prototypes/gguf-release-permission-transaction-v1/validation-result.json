@@ -1,0 +1,45 @@
+{
+  "evidence_class": "ACTUAL_HOST_RELEASE_PERMISSION_TRANSACTION",
+  "rows": [
+    {
+      "mode": "good",
+      "released": true,
+      "token_consumed": true,
+      "replay_denied": true
+    },
+    {
+      "mode": "revoked",
+      "released": false,
+      "token_consumed": false,
+      "replay_denied": true
+    },
+    {
+      "mode": "wrong-token",
+      "released": false,
+      "token_consumed": false,
+      "replay_denied": true
+    },
+    {
+      "mode": "unknown",
+      "released": false,
+      "token_consumed": false,
+      "replay_denied": true
+    },
+    {
+      "mode": "live",
+      "released": false,
+      "token_consumed": false,
+      "replay_denied": true
+    },
+    {
+      "mode": "stale",
+      "released": false,
+      "token_consumed": false,
+      "replay_denied": true
+    }
+  ],
+  "production_permission": false,
+  "physical_reference_completeness_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
