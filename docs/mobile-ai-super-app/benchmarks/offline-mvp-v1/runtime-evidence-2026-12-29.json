@@ -1,0 +1,73 @@
+{
+  "snapshot_date": "2026-12-29",
+  "evidence_class": "upstream_documentation_review",
+  "candidates": [
+    {
+      "id": "LLAMA_CPP",
+      "creator": "The ggml authors and contributors",
+      "repository": "https://github.com/ggml-org/llama.cpp",
+      "commit": "e7cf044795a45a80a7882f2399a462ab7135e521",
+      "commit_date": "2026-12-29T07:05:21Z",
+      "license": "MIT",
+      "license_url": "https://github.com/ggml-org/llama.cpp/blob/e7cf044795a45a80a7882f2399a462ab7135e521/LICENSE",
+      "references": [
+        {
+          "claim": "Android binding documents GGUF model input and local inference API.",
+          "url": "https://github.com/ggml-org/llama.cpp/blob/e7cf044795a45a80a7882f2399a462ab7135e521/docs/android.md"
+        },
+        {
+          "claim": "iPhone sample documents local inference and XCFramework build.",
+          "url": "https://github.com/ggml-org/llama.cpp/blob/e7cf044795a45a80a7882f2399a462ab7135e521/examples/llama.swiftui/README.md"
+        },
+        {
+          "claim": "llama-bench reports repetitions and generation metrics; excludes tokenization and sampling time.",
+          "url": "https://github.com/ggml-org/llama.cpp/blob/e7cf044795a45a80a7882f2399a462ab7135e521/tools/llama-bench/README.md"
+        }
+      ],
+      "project_tested": false,
+      "decision": "first paired-platform feasibility spike, not performance winner"
+    },
+    {
+      "id": "LITERT_LM",
+      "creator": "Google AI Edge and contributors",
+      "repository": "https://github.com/google-ai-edge/LiteRT-LM",
+      "commit": "fc17a81321127fa4c75e377980af1991c6f475a2",
+      "commit_date": "2026-12-21T23:08:50Z",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google-ai-edge/LiteRT-LM/blob/fc17a81321127fa4c75e377980af1991c6f475a2/LICENSE",
+      "references": [
+        {
+          "claim": "README reports cross-platform LLM-oriented orchestration.",
+          "url": "https://github.com/google-ai-edge/LiteRT-LM/blob/fc17a81321127fa4c75e377980af1991c6f475a2/README.md"
+        },
+        {
+          "claim": "Pinned Kotlin guide documents Android engine loading a litertlm model and CPU/GPU/NPU choices.",
+          "url": "https://github.com/google-ai-edge/LiteRT-LM/blob/fc17a81321127fa4c75e377980af1991c6f475a2/docs/api/kotlin/getting_started.md"
+        }
+      ],
+      "project_tested": false,
+      "decision": "candidate alternative Android runtime; obtain and verify specific iOS LLM integration/build guide before considering paired comparison"
+    },
+    {
+      "id": "LITERT_CORE",
+      "creator": "Google AI Edge and contributors",
+      "repository": "https://github.com/google-ai-edge/LiteRT",
+      "commit": "e9281ea8d2b42b95e1463f6ea8e24fed46563734",
+      "commit_date": "2026-12-28T21:33:21Z",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google-ai-edge/LiteRT/blob/e9281ea8d2b42b95e1463f6ea8e24fed46563734/LICENSE",
+      "references": [
+        {
+          "claim": "Swift wrapper documents Apple-platform model loading and hardware selection; not evidence that a specific LLM works.",
+          "url": "https://github.com/google-ai-edge/LiteRT/blob/e9281ea8d2b42b95e1463f6ea8e24fed46563734/litert/swift/README.md"
+        }
+      ],
+      "project_tested": false,
+      "decision": "supporting lower-level API evidence only"
+    }
+  ],
+  "limitations": [
+    "Documentation does not certify actual device compatibility, network isolation, model license, app store eligibility, speed or memory.",
+    "No upstream code/model vendored or copied; linked source rights retained."
+  ]
+}

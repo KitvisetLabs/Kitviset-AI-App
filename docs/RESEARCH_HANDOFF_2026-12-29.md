@@ -17,3 +17,7 @@
 
 ## Continuation instructions
 A new contributor/AI agent should fetch current main, read README and linked canonical entrypoints, inspect CI and prior work, choose the bounded next task, record the actual method and result with provenance and limits, then publish a small traceable commit with explicit next action. Do not treat unexecuted protocols, synthetic examples or passing policy CI as empirical findings.
+
+
+## 2026-12-29 research result
+[Offline MVP contract](mobile-ai-super-app/benchmarks/offline-mvp-v1/README.md) now provides source-backed paired-platform candidate decision, machine-readable planned record and validator. Actual software test: 3 valid/10 invalid records; 0 device runs. Continue with authorized physical device inventory and a rights-verified model, then end-to-end offline test. No model/app deployment claimed.

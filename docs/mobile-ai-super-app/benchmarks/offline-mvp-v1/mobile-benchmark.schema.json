@@ -1,0 +1,403 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kitviset mobile offline inference benchmark report v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "record_id",
+    "status",
+    "evidence_class",
+    "device",
+    "runtime",
+    "model",
+    "test",
+    "metrics",
+    "offline_gate_passed",
+    "blockers",
+    "source_snapshot"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "planned",
+        "measured",
+        "blocked"
+      ]
+    },
+    "evidence_class": {
+      "enum": [
+        "documentation_review",
+        "device_measurement"
+      ]
+    },
+    "device": {
+      "type": "object",
+      "required": [
+        "platform",
+        "device_model",
+        "soc",
+        "os_version",
+        "ram_bytes",
+        "available_storage_before_bytes",
+        "available_storage_after_bytes"
+      ],
+      "properties": {
+        "platform": {
+          "enum": [
+            "Android",
+            "iOS",
+            null
+          ]
+        },
+        "device_model": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "soc": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "os_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "ram_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "available_storage_before_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "available_storage_after_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "runtime": {
+      "type": "object",
+      "required": [
+        "name",
+        "revision",
+        "backend",
+        "build_reference",
+        "license_url"
+      ],
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "revision": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "backend": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "build_reference": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "license_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "model": {
+      "type": "object",
+      "required": [
+        "artifact_id",
+        "revision",
+        "sha256",
+        "format",
+        "quantization",
+        "license_url",
+        "size_bytes",
+        "verified_hash"
+      ],
+      "properties": {
+        "artifact_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "revision": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "format": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "quantization": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "license_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "size_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "verified_hash": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "test": {
+      "type": "object",
+      "required": [
+        "prompt_set_sha256",
+        "generation_settings",
+        "repetitions",
+        "network_mode",
+        "capture_method",
+        "capture_artifact",
+        "remote_inference_requests",
+        "offline_generated_text",
+        "cloud_fallback_observed",
+        "cancellation_test_passed",
+        "history_delete_passed"
+      ],
+      "properties": {
+        "prompt_set_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "generation_settings": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "repetitions": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "network_mode": {
+          "enum": [
+            "offline_verified",
+            "online",
+            "unknown",
+            null
+          ]
+        },
+        "capture_method": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "capture_artifact": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "remote_inference_requests": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "offline_generated_text": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "cloud_fallback_observed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "cancellation_test_passed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "history_delete_passed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "metrics": {
+      "type": "object",
+      "required": [
+        "load_ms",
+        "time_to_first_token_ms",
+        "tokens_per_second",
+        "peak_ram_bytes",
+        "cancellation_latency_ms",
+        "battery_change_pct",
+        "peak_temperature_celsius",
+        "end_to_end_latency_ms"
+      ],
+      "properties": {
+        "load_ms": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "time_to_first_token_ms": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "tokens_per_second": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "peak_ram_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cancellation_latency_ms": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "battery_change_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "peak_temperature_celsius": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "end_to_end_latency_ms": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "offline_gate_passed": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_snapshot": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": false
+}

@@ -79,3 +79,7 @@ Do not compare performance across devices unless model revision, prompt, generat
 The MVP is complete only when the offline text conversation is reproducible on at least one named device, the iOS path has been tested and documented, and no-cloud-inference behavior is verified by network inspection.
 
 A successful prototype does not establish that all models, modalities or mobile devices are supported.
+
+
+## Benchmark record contract (2026-12-29)
+Use the [offline MVP benchmark contract](benchmarks/offline-mvp-v1/README.md) for reproducible device/runtime/model/network evidence; software contract tests pass, but no physical mobile device run or MVP acceptance is claimed.

@@ -287,3 +287,7 @@ Before implementing a feature:
 ---
 
 **Current status:** Requirements captured; implementation, runtime selection and platform feasibility work remain to be done.
+
+
+## Research increment — 2026-12-29
+- [Offline MVP source review and benchmark contract](benchmarks/offline-mvp-v1/README.md) — pinned open-source candidate evidence and actual contract-validation tests. Mobile implementation/device testing still pending.

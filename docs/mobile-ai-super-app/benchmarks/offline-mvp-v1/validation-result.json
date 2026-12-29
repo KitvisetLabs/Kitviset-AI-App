@@ -1,0 +1,9 @@
+{
+  "valid_records": 3,
+  "invalid_records_rejected": 10,
+  "physical_device_runs": 0,
+  "python": "3.12.16",
+  "jsonschema": "4.26.0",
+  "evidence_class": "software_contract_test",
+  "physical_measurement_claim": false
+}
