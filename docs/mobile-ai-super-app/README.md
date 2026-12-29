@@ -410,3 +410,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Local path identity](prototypes/local-output-path-identity-v1/README.md) actual six interposition cases all61 scripts; [bounded consumer-private bytes](prototypes/local-consumed-bytes-v1/README.md) actual nine cases all62 scripts, no native capacity/permission proof. Research owner: Kanutsanan Pongpanna.
 
 [Indexed chunk commitment](prototypes/local-indexed-chunks-v1/README.md) actual13 cases all63 scripts; [private indexed staging](prototypes/local-indexed-chunk-staging-v1/README.md) actual10 cases all64 scripts, late failures not accepted. Research owner: Kanutsanan Pongpanna. Native P0/permission/capacity still unknown.
+
+[Independent manifest provenance](prototypes/local-manifest-provenance-v1/README.md) actual12 cases all65 scripts, co-rollback adverse; [scoped checkpoint resume](prototypes/local-scoped-checkpoint-resume-v1/README.md) actual13 host cases all66 scripts; preserved prefix, late revoke denies. Research owner: Kanutsanan Pongpanna. No native/actual authority or power-loss proof.
