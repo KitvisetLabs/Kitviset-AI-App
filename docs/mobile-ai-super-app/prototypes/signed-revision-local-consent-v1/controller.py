@@ -38,8 +38,22 @@ class Controller:
         return ident
     def approve_local(self,pkg,ident,model_id,revision,approved=False):
         require(approved is True and self.active.get(pkg,("",None,None))[0]==ident,"stale or no consent")
-        self.models.add_reference(ident,model_id,revision)
-        self.broker.grant(ident,"model.inference.local",None,True)
+        cap="model.inference.local"
+        require(cap in self.broker.declared.get(ident,set()),"local capability undeclared")
+        grant_key=(ident,cap)
+        old_scopes=self.broker.grants.get(grant_key)
+        prior_scopes=None if old_scopes is None else set(old_scopes)
+        # Reference and grant are separate stores. Roll back the SQL reference
+        # and restore the exact prior grant entry if this host operation fails.
+        try:
+            with self.models.db:
+                self.models.db.execute("INSERT OR IGNORE INTO dependency VALUES(?,?,?)",
+                                       (ident,model_id,revision))
+                self.broker.grant(ident,cap,None,True)
+        except Exception:
+            if prior_scopes is None:self.broker.grants.pop(grant_key,None)
+            else:self.broker.grants[grant_key]=prior_scopes
+            raise
     def revoke_key(self,kid,approved=False):
         self.ledger.revoke(kid,approved)
         for p,(_,key,_) in list(self.active.items()):

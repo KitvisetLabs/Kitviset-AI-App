@@ -318,3 +318,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Signed review trust fixture](prototypes/signed-review-trust-v1/README.md) 4 valid and 10 rejected controls; no actual trust service, package install or device.
 
 [Signed revision fresh-consent local integration](prototypes/signed-revision-local-consent-v1/README.md): 4 fixture calls/9 denied; no inherited consent, no actual mobile or inference.
+
+[Consent rollback regression](prototypes/signed-revision-local-consent-v1/APPROVAL_REGRESSION.md): actual prior denied dependency leak corrected; exact before/after four failure controls + two positive retries; no mobile evidence.

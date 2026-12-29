@@ -45,6 +45,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/signed-mini-app-inspection-v1/inspect_fixture.py
           python docs/mobile-ai-super-app/prototypes/signed-review-trust-v1/review_ledger.py
           python docs/mobile-ai-super-app/prototypes/signed-revision-local-consent-v1/controller.py
+          python docs/mobile-ai-super-app/prototypes/signed-revision-local-consent-v1/approval_regression.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

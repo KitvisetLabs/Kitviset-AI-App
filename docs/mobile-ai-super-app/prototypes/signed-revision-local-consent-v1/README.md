@@ -11,3 +11,5 @@ Sources owner Kanutsanan Pongpanna/KitvisetLabs, project [Apache-2.0 authorized 
 [Primary-text DS/PT/YA bridge](../../../ABHIDHAMMA_RESEARCH_BRIDGE.md): PT dependency sequence verified separately (signature and publisher → explicit activation → fresh user consent + exact current app/model → local route); YA test opposite inference (signed/previously granted does NOT imply current authorization), reject stale/revoked and remote cases. DS/non-harm operationally prevent hidden fallback or inherited consent; revise unsafe assumption that consent survives update. This is user-controlled, neutral method, not religious proof, AI mind claim or moral judgment.
 
 Next durable, authenticated identity and failure-atomic upgrades; test permission cancellation and device OS/network isolation with physical local MVP first. Original quant scope independently clarification-blocked, no trade.
+
+[Consent regression](APPROVAL_REGRESSION.md) fixes a reproduced denied-call dependency leak, 4 no-side-effect negatives/2 retry positives; original results preserved/re-executed. Host transaction compensation only, not durable atomicity.
