@@ -392,3 +392,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [WAL live reader deletion control](prototypes/history-live-reader-v1/README.md) actual old-reader snapshot/busy checkpoint, all47 host scripts passed; no native erasure proof.
 
 [Scoped deletion restore tombstone](prototypes/history-deletion-restore-v1/README.md) actual stale snapshot resurrected deletion, eleven volatile guard controls; all48 host scripts passed; no secure durable/native proof.
+
+[Persistent deletion anchor](prototypes/history-persistent-anchor-v1/README.md) staged normal restart and simultaneous rollback counterexample, no secure/native proof.

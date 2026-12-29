@@ -187,3 +187,6 @@ Observed actual 52513168653 WAL old reader sees deleted history+receipt, checkpo
 [Deletion restore tombstone](mobile-ai-super-app/prototypes/history-deletion-restore-v1/README.md) staged 48th host script, stale history resurrection vs volatile external-to-snapshot guard; actual secure native/quant remain open.
 
 Observed actual 52513770532 stale serialized restore resurrects old receipt; eleven guard controls including pending rollback deny, cleanup/recovery purge, beta retained, old ID deny/new ID allowed. Volatile set only, no secure durable/native/quant claim; next actual persistent anti-replay design and device gate.
+
+## 18:50 TH
+[Persistent host deletion anchor](mobile-ai-super-app/prototypes/history-persistent-anchor-v1/README.md) staged 49th host script, anchor persistence vs simultaneous rollback. Native/secure anti-rollback/physical P0 unknown, quant unchanged; common map retained.
