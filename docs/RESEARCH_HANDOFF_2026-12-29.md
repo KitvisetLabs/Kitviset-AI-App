@@ -160,3 +160,6 @@ Observed actual 52508347765 host seal success, 11 scenarios, volatile RAM-backed
 [Snapshot budget preflight](mobile-ai-super-app/prototypes/model-snapshot-budget-v1/README.md) staged 42nd host test; candidate published size not verified, available memory unknown, no mutable/cloud fallback; native P0/quant unchanged.
 
 Observed actual 52509030520 all42 host scripts, nine budget controls. Qwen metadata only blocked unknown before reads; no automatic mutable or cloud fallback. Need verified actual weights/physical app memory and native storage evidence, quant independent unchanged.
+
+## 18:20 TH
+Common source cold-start [LM-COMMON-CORPUS-29-R01 exact map](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0a433f7fa593c65ada43f6f09d9f82108b690d48/research/LM-COMMON-CORPUS-29-R01.md): LM005/006 original finance designs separate from canonical mobile-only/local-only; LM003 reliability design, LM013/016/028 contextual historical inputs not executed. [Disk fs-verity](mobile-ai-super-app/prototypes/model-disk-verity-v1/README.md) staged 43rd host test, no native/device/weights claim.
