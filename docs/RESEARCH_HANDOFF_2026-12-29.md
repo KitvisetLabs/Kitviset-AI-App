@@ -62,3 +62,6 @@ The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing
 [Upgrade side-effect regression](mobile-ai-super-app/prototypes/signed-revision-local-consent-v1/UPGRADE_REGRESSION.md) actual prior identity/reference loss on failed registration; restored exact ledger/broker/identity/SQL state under two injected faults. Four negative/two positive, prior suites unchanged; added host CI. Durable and concurrency/revocation-failure tests pending; physical P0 first, quant scope unchanged.
 
 [Supplemental revocation cleanup](mobile-ai-super-app/prototypes/signed-revision-local-consent-v1/REVOCATION_REGRESSION.md) observed prior first cleanup abort left references untracked. Corrected deny-first, explicit pending, retry all apps, 4 negative/2 positive; prior suites pass. Persist tombstone/pending and test actual restart/concurrency after P0; quant unchanged.
+
+## 16:00 TH round
+[Revocation journal image restore](mobile-ai-super-app/prototypes/revocation-journal-restore-v1/README.md) 3 positive/4 negative, tombstone and pending cleanup persist across new in-memory connection from serialized DB; actual durable file/process, trusted antirollback and concurrency remain open. Host CI includes 15th script. Physical local P0 and quant clarification separately blocked.

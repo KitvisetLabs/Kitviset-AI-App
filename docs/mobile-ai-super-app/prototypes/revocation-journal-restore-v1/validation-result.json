@@ -1,0 +1,18 @@
+{
+  "evidence_class": "HOST_SQLITE_SERIALIZED_IMAGE_REVOCATION_JOURNAL_FIXTURE",
+  "sqlite_version": "3.55.0",
+  "positive": [
+    "key tombstone and all pending committed together",
+    "serialized image restore preserves denial and pending",
+    "restored completed cleanup retains shared artifact and unrelated client"
+  ],
+  "negative": [
+    "unapproved revocation",
+    "aborted cleanup one",
+    "aborted cleanup two",
+    "revoked key cannot register after restore"
+  ],
+  "physical_devices": 0,
+  "actual_filesystem_restart": false,
+  "concurrent_processes": false
+}
