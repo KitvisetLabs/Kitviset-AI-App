@@ -52,3 +52,6 @@ See [LICENSE-ENFORCEMENT-AND-RECIPROCITY.md](LICENSE-ENFORCEMENT-AND-RECIPROCITY
 Original project materials that the relevant rights holder is authorized to license are provided under the **Apache License 2.0** (SPDX: `Apache-2.0`). This permits use, modification, redistribution, sublicensing and commercial use, subject to the license terms. There is no exclusion for Anthropic/Claude or any other AI provider.
 
 Third-party code, datasets, model weights, images, fonts, quotations, dependencies and other materials are not automatically relicensed; their original licenses and notices remain applicable. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The repository's third-party inventory and provenance records must be checked before redistribution. Apache-2.0 does not grant rights to project trademarks.
+
+
+- [Mobile lifecycle evidence and upstream adapter review (2026-12-29)](docs/mobile-ai-super-app/benchmarks/offline-mvp-lifecycle-v2/README.md) — software contract only, no physical device run; original quant workstream still requires owner-grounded scope.

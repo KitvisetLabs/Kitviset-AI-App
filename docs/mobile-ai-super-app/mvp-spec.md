@@ -83,3 +83,7 @@ A successful prototype does not establish that all models, modalities or mobile 
 
 ## Benchmark record contract (2026-12-29)
 Use the [offline MVP benchmark contract](benchmarks/offline-mvp-v1/README.md) for reproducible device/runtime/model/network evidence; software contract tests pass, but no physical mobile device run or MVP acceptance is claimed.
+
+
+## Lifecycle evidence extension (2026-12-29)
+[Lifecycle v2](benchmarks/offline-mvp-lifecycle-v2/README.md) augments v1 benchmark with install, import, unload and unsupported-combination evidence; paired Android/iOS readiness is a review contract, not device or release certification. Actual project device tests remain pending.

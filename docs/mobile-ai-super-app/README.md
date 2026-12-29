@@ -295,3 +295,7 @@ Before implementing a feature:
 
 ## Research scope correction — 2026-12-29
 This is the separate mobile-platform workstream, not a replacement for the original Python Quant Trading + AI/LLM Live Research. See [repository scope and independent next tasks](../RESEARCH_SCOPE_AUDIT_2026-12-29.md). Current evidence remains Phase 0 documentation/contract tests, not implementation or actual device pass.
+
+
+## Lifecycle evidence increment — 2026-12-29
+- [MVP lifecycle v2 and candidate adapter sources](benchmarks/offline-mvp-lifecycle-v2/README.md) — actual 4 valid record + 2 valid pair / 11 negative software controls, explicit install/import/unload/unsupported-device gates; still zero physical runs. ONNX Runtime and MLC LLM documentation reviewed, no runtime ranking.

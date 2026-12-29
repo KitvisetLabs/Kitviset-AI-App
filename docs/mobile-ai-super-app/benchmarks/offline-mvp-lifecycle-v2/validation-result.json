@@ -1,0 +1,10 @@
+{
+  "valid_record_controls": 4,
+  "valid_pair_controls": 2,
+  "invalid_controls_rejected": 11,
+  "physical_device_runs": 0,
+  "python": "3.12.16",
+  "jsonschema": "4.26.0",
+  "evidence_class": "SOFTWARE_CONTRACT_TEST",
+  "source_main": "7272a086b7990bb083790920b80ab2b82ee743a6"
+}

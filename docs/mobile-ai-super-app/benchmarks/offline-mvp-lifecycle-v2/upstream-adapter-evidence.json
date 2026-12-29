@@ -1,0 +1,48 @@
+{
+  "review_date": "2026-12-29",
+  "evidence_class": "upstream_documentation_not_device_validation",
+  "candidates": [
+    {
+      "name": "ONNX Runtime",
+      "creator": "Microsoft Corporation and contributors",
+      "commit": "a1dc7edf71bd4bf80c0d8f04b23cb3085ad7568d",
+      "commit_date": "2026-12-29T07:35:19Z",
+      "license": "MIT",
+      "license_url": "https://github.com/microsoft/onnxruntime/blob/a1dc7edf71bd4bf80c0d8f04b23cb3085ad7568d/LICENSE",
+      "references": [
+        {
+          "url": "https://github.com/microsoft/onnxruntime/blob/a1dc7edf71bd4bf80c0d8f04b23cb3085ad7568d/tools/android_custom_build/readme.md",
+          "observation": "Android custom package build helper documented; Python/Docker prerequisites."
+        },
+        {
+          "url": "https://github.com/microsoft/onnxruntime/blob/a1dc7edf71bd4bf80c0d8f04b23cb3085ad7568d/tools/ci_build/github/apple/use_ios_pods_with_custom_build.md",
+          "observation": "iOS custom framework/Pods packaging documented; kernel config and CocoaPods dependencies."
+        }
+      ],
+      "project_device_tested": false
+    },
+    {
+      "name": "MLC LLM",
+      "creator": "MLC AI contributors",
+      "commit": "f84d991c7da97a210af740e670f451b01662f5e1",
+      "commit_date": "2026-12-12T07:49:31Z",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/mlc-ai/mlc-llm/blob/f84d991c7da97a210af740e670f451b01662f5e1/LICENSE",
+      "references": [
+        {
+          "url": "https://github.com/mlc-ai/mlc-llm/blob/f84d991c7da97a210af740e670f451b01662f5e1/docs/deploy/android.rst",
+          "observation": "Android SDK source-build path with NDK/CMake/JDK/Rust/TVM prerequisites; documented demo targets specified Samsung hardware not all Android phones."
+        },
+        {
+          "url": "https://github.com/mlc-ai/mlc-llm/blob/f84d991c7da97a210af740e670f451b01662f5e1/docs/deploy/ios.rst",
+          "observation": "Swift SDK source build with runtime/tokenizer and compiled model libraries; model weights may bundle or download."
+        }
+      ],
+      "project_device_tested": false
+    }
+  ],
+  "limitations": [
+    "Upstream build guides, not actual app install, network, inference, lifecycle or compatibility evidence; no code or model copied.",
+    "Separate exact model/release/compiled artifact and dependency licenses must be checked before distribution."
+  ]
+}
