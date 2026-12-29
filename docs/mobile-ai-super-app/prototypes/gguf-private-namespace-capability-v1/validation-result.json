@@ -1,0 +1,27 @@
+{
+  "evidence_class": "ACTUAL_HOST_PRIVATE_NAMESPACE_CAPABILITY",
+  "rows": [
+    {
+      "case": "mode0700-same-uid",
+      "mode": "0o700",
+      "child_succeeded": true,
+      "namespace_protected": false,
+      "release_candidate": false,
+      "preserved_both": true
+    },
+    {
+      "case": "anonymous-temp",
+      "supported": true,
+      "actual_bytes": 15360,
+      "link_count": 0,
+      "named_paths_before_close": [
+        "old-owned",
+        "stage"
+      ],
+      "release_candidate": false
+    }
+  ],
+  "protected_namespace": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}

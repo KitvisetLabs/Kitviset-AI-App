@@ -1,0 +1,25 @@
+{
+  "evidence_class": "ACTUAL_HOST_ANONYMOUS_FD_LIFETIME",
+  "rows": [
+    {
+      "mode": "close-one-unsafe",
+      "supported": true,
+      "duplicate_still_readable": true,
+      "lease_released": true,
+      "retry": "reserved",
+      "unsafe_live_descriptor": true
+    },
+    {
+      "mode": "close-both-known",
+      "supported": true,
+      "duplicate_still_readable": true,
+      "lease_released": true,
+      "retry": "reserved",
+      "unsafe_live_descriptor": false
+    }
+  ],
+  "protected_namespace": false,
+  "known_descriptors_only": true,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
