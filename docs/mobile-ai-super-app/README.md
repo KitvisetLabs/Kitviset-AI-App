@@ -416,3 +416,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Resumed publication sync](prototypes/local-resume-publication-sync-v1/README.md) actual four states and scoped reconcile all67 scripts; [checkpoint freshness](prototypes/local-checkpoint-freshness-v1/README.md) actual eight cases all68 scripts, co-rollback adverse. Research owner: Kanutsanan Pongpanna. No actual secure head/owner/device or crash proof.
 
 [Separate SQLite checkpoint anchor](prototypes/local-checkpoint-anchor-v1/README.md) actual rollback adverse all69 scripts; [Fail-closed fresh attempt](prototypes/local-checkpoint-fresh-attempt-v1/README.md) actual10 cases all70 scripts, preserved old prefix. Research owner: Kanutsanan Pongpanna. No real deletion/owner/native secure head.
+
+[One-use challenge](prototypes/local-one-use-challenge-v1/README.md) actual8 cases all71 scripts, ledger rollback replay adverse; [sealed anchor capability](prototypes/local-sealed-anchor-capability-v1/README.md) actual4 head cases and six kernel mutation denials, all72 scripts. Research owner: Kanutsanan Pongpanna. No actual protected selector/native proof.
