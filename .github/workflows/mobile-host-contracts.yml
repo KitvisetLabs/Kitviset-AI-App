@@ -139,6 +139,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-mapped-fd-lease-v1/mapped.py
           python docs/mobile-ai-super-app/prototypes/gguf-receiver-fd-lease-v1/receiver.py
           python docs/mobile-ai-super-app/prototypes/gguf-terminal-reference-gate-v1/terminal.py
+          python docs/mobile-ai-super-app/prototypes/gguf-terminal-generation-gate-v1/generation.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
