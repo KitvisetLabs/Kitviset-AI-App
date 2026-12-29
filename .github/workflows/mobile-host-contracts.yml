@@ -149,6 +149,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-release-receipt-recovery-v1/recovery.py
           python docs/mobile-ai-super-app/prototypes/gguf-release-retry-reconcile-v1/retry.py
           python docs/mobile-ai-super-app/prototypes/gguf-release-retry-after-rollback-v1/rollback.py
+          python docs/mobile-ai-super-app/prototypes/gguf-concurrent-release-retry-v1/retry_threads.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
