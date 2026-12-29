@@ -1,0 +1,71 @@
+{
+  "evidence_class": "HOST_SNAPSHOT_BUDGET_PREFLIGHT_ONLY",
+  "rows": [
+    {
+      "mode": "published Qwen metadata only",
+      "status": "blocked-unknown",
+      "publisher_size_bytes": 396704416,
+      "source_reads": 0
+    },
+    {
+      "mode": "synthetic exact cap",
+      "status": "admitted-host-budget",
+      "minimum_estimate_bytes": 80,
+      "source_reads": 4,
+      "sealed_snapshot": true
+    },
+    {
+      "mode": "one byte short",
+      "status": "denied-insufficient-budget",
+      "minimum_estimate_bytes": 80,
+      "source_reads": 0,
+      "sealed_snapshot": false
+    },
+    {
+      "mode": "unknown runtime reserve",
+      "status": "blocked-unknown",
+      "minimum_estimate_bytes": null,
+      "source_reads": 0,
+      "sealed_snapshot": false
+    },
+    {
+      "mode": "missing verified size",
+      "status": "blocked-unknown",
+      "minimum_estimate_bytes": null,
+      "source_reads": 0,
+      "sealed_snapshot": false
+    },
+    {
+      "mode": "bool is not bytes",
+      "status": "invalid",
+      "minimum_estimate_bytes": null,
+      "source_reads": 0,
+      "sealed_snapshot": false
+    },
+    {
+      "mode": "size mismatch",
+      "status": "denied-size-mismatch",
+      "minimum_estimate_bytes": null,
+      "source_reads": 0,
+      "sealed_snapshot": false
+    },
+    {
+      "mode": "bad digest admitted budget",
+      "status": "denied-sealed-verification",
+      "minimum_estimate_bytes": 80,
+      "source_reads": 4,
+      "sealed_snapshot": false
+    },
+    {
+      "mode": "large integer one-byte boundary no allocation",
+      "status": "denied-insufficient-budget",
+      "minimum_estimate_bytes": "18014398509482040"
+    }
+  ],
+  "real_model_bytes": 0,
+  "physical_devices": 0,
+  "measured_peak_ram": null,
+  "mobile_ram_available": null,
+  "native_runtime_fd_support": false,
+  "automatically_fallback_to_unsealed": false
+}
