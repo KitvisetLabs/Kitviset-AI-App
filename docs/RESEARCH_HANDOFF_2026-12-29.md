@@ -39,3 +39,6 @@ See [canonical scope audit](RESEARCH_SCOPE_AUDIT_2026-12-29.md). The root README
 [Source-pinned bridge](ABHIDHAMMA_RESEARCH_BRIDGE.md) applies Pāli Dhammasaṅgaṇī/Paṭṭhāna/Yamaka to research ethics, explicit conditions and converse tests in mobile and independent quant workstreams, not empirical evidence. [Executed snapshot audit](mobile-ai-super-app/prototypes/evidence-dependency-v1/README.md): 20 prior positive/41 negative controls, all 9 physical gates NOT_TESTED; 8 new false promotion controls rejected. P0 physical proof remains first. Quant scope clarification-blocked, no trading.
 
 [Stream integrity fixture](mobile-ai-super-app/prototypes/model-stream-integrity-v1/README.md) 3 positive/7 negative; next app-private staged files with atomic rename, restart/recovery after P0 physical proof. Quant unchanged.
+
+## 15:20 TH cycle
+[Local route integration](mobile-ai-super-app/prototypes/local-route-integration-v1/README.md) prior host modules consumed, 2 permitted and 7 denied with no invocation on denied. No actual network or inference; next real device trusted adapter, OS identity and offline capture. Quant remains independent clarification-blocked.

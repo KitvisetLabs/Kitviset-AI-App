@@ -308,3 +308,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Abhidhamma-informed methods](../ABHIDHAMMA_RESEARCH_BRIDGE.md) applied to every mobile workstream with [executed snapshot dependency audit](prototypes/evidence-dependency-v1/README.md). Separate technical evidence and philosophical analogy; all 9 physical MVP tests remain open.
 
 [Streamed model import integrity fixture](prototypes/model-stream-integrity-v1/README.md): 3 valid and 7 rejected synthetic input streams, no real model/device/persistent file.
+
+[Local-only route integration fixture](prototypes/local-route-integration-v1/README.md) combines broker, shared model and digest integrity with sentinel adapter; 2 accepted and 7 denied, zero actual inference/network/device evidence.

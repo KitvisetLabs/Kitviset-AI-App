@@ -87,3 +87,5 @@ Use the [offline MVP benchmark contract](benchmarks/offline-mvp-v1/README.md) fo
 
 ## Lifecycle evidence extension (2026-12-29)
 [Lifecycle v2](benchmarks/offline-mvp-lifecycle-v2/README.md) augments v1 benchmark with install, import, unload and unsupported-combination evidence; paired Android/iOS readiness is a review contract, not device or release certification. Actual project device tests remain pending.
+
+[Local-only route fixture](prototypes/local-route-integration-v1/README.md) verifies host consent/dependency/no fallback at decision level; physical MVP gates remain untested.

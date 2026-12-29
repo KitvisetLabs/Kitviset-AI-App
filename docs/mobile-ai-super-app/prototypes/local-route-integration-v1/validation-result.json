@@ -1,0 +1,21 @@
+{
+  "evidence_class": "HOST_LOCAL_ROUTE_INTEGRATION_FIXTURE_ONLY",
+  "positive": [
+    "grant plus model reference",
+    "fresh consent after revocation"
+  ],
+  "negative": [
+    "no grant",
+    "remote endpoint even with grant",
+    "unsupported adapter no fallback",
+    "wrong immutable revision",
+    "other app has no model reference",
+    "revoked grant before dispatch",
+    "client model reference removed"
+  ],
+  "fixture_adapter_calls": 2,
+  "actual_generated_tokens": 0,
+  "real_model_artifacts": 0,
+  "physical_devices": 0,
+  "actual_network_capture": false
+}
