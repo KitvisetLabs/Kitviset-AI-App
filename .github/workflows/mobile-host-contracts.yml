@@ -127,6 +127,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-staging-release-guard-v1/release_guard.py
           python docs/mobile-ai-super-app/prototypes/gguf-cleanup-reconcile-v1/reconcile.py
           python docs/mobile-ai-super-app/prototypes/gguf-cleanup-recreation-v1/race.py
+          python docs/mobile-ai-super-app/prototypes/gguf-post-check-recreation-v1/postcheck.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
