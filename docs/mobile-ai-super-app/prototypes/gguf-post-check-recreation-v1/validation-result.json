@@ -1,0 +1,35 @@
+{
+  "evidence_class": "ACTUAL_HOST_POST_CHECK_RECREATION",
+  "rows": [
+    {
+      "mode": "cooperative",
+      "last_recheck_absent": true,
+      "child": "blocked",
+      "path_present_after": false,
+      "lease_retained": false,
+      "retry": "reserved",
+      "published": false
+    },
+    {
+      "mode": "outsider-unguarded-release",
+      "last_recheck_absent": true,
+      "child": "recreated",
+      "path_present_after": true,
+      "lease_retained": false,
+      "retry": "reserved",
+      "published": false
+    },
+    {
+      "mode": "outsider-retain",
+      "last_recheck_absent": true,
+      "child": "recreated",
+      "path_present_after": true,
+      "lease_retained": true,
+      "retry": "blocked-aggregate",
+      "published": false
+    }
+  ],
+  "protected_namespace": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}

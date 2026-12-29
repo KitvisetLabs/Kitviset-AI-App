@@ -1,0 +1,26 @@
+{
+  "evidence_class": "ACTUAL_HOST_PRIVATE_DIRFD_CLEANUP",
+  "rows": [
+    {
+      "case": "normal",
+      "original_descriptor_cleanup": true,
+      "path_identity_same": true,
+      "owned_absent": true,
+      "replacement_preserved": false,
+      "release_candidate": true,
+      "published": false
+    },
+    {
+      "case": "substituted",
+      "original_descriptor_cleanup": true,
+      "path_identity_same": false,
+      "owned_absent": true,
+      "replacement_preserved": true,
+      "release_candidate": false,
+      "published": false
+    }
+  ],
+  "protected_namespace": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
