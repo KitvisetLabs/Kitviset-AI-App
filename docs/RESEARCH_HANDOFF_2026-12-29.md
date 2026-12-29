@@ -313,3 +313,5 @@ Initial file-backed CI52542846170 failed from file-size variable shadowing, corr
 Observed corrected52543150756 all82 file-backed preflight success, prior shadowing failure preserved. [File extent identity](mobile-ai-super-app/prototypes/gguf-file-extent-identity-v1/README.md) staged 83rd script, late truncation/path swap; no actual Qwen/native/quant.
 
 Observed actual52543899882 3 extent identity controls all83. [Sparse copy budget](mobile-ai-super-app/prototypes/gguf-sparse-copy-budget-v1/README.md) staged 84th script, actual allocation vs logical copy bytes no native/quant.
+
+Observed actual52544254794 sparse copy all84 host scripts: source and destination each logical16,777,648 bytes, source allocated4096 vs copied allocated16,781,312 bytes (host st_blocks*512), retained logical33,555,296, actual verified copy read16,777,648 bytes in115.977ms incl fsync/readback;64KiB request not actual RAM, unknown/short cap zero reads. No actual Qwen bytes/native/quant.

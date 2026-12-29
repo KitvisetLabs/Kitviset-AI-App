@@ -1,0 +1,30 @@
+{
+  "evidence_class": "ACTUAL_HOST_SYNTHETIC_SPARSE_GGUF_COPY_BUDGET",
+  "source": {
+    "logical_bytes": 16777648,
+    "allocated_bytes_reported": 4096
+  },
+  "destination": {
+    "logical_bytes": 16777648,
+    "allocated_bytes_reported": 16781312
+  },
+  "retained_logical_bytes": 33555296,
+  "copy": {
+    "status": "host-copy-verified",
+    "bytes_read": 16777648,
+    "sha256": "dfcbe2f51f2d0e4467ccee7599d7d79250643c281d5cdd3693de4b49317bd0ae",
+    "elapsed_ns": 115977129
+  },
+  "short_cap": {
+    "status": "blocked-cap",
+    "bytes_read": 0
+  },
+  "unknown_cap": {
+    "status": "blocked-cap",
+    "bytes_read": 0
+  },
+  "copy_chunk_requested_bytes": 65536,
+  "actual_peak_memory": null,
+  "actual_qwen_model_bytes": 0,
+  "native_devices": 0
+}
