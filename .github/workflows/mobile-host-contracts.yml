@@ -130,6 +130,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-post-check-recreation-v1/postcheck.py
           python docs/mobile-ai-super-app/prototypes/gguf-private-dirfd-cleanup-v1/dirfd.py
           python docs/mobile-ai-super-app/prototypes/gguf-dirfd-child-lease-v1/child.py
+          python docs/mobile-ai-super-app/prototypes/gguf-child-check-unlink-race-v1/race.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

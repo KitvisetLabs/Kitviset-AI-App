@@ -1,0 +1,3 @@
+# Child identity check-to-unlink race — 2026-12-29
+
+Research owner: Kanutsanan Pongpanna. Actual subprocess swaps child after correct dirfd inode check; intentionally unsafe comparator unlinks synthetic unowned file and releases lease while original remains, fail-closed branch preserves both and keeps actual SQLite lease. No production protected namespace or authorization. [Prior child identity](../gguf-dirfd-child-lease-v1/README.md); CPython/PSF3.12.16 [os](https://docs.python.org/3.12/library/os.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](../../../ABHIDHAMMA_RESEARCH_BRIDGE.md): PT check/use separate, YA unsafe stale identity; DS preserve synthetic unowned and no native claims. [Runner](race.py). Actual CI pending.
