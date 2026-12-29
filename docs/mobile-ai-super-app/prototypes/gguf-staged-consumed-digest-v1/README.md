@@ -1,0 +1,3 @@
+# Staged synthetic consumed-byte digest — 2026-12-30 ICT
+
+Research owner: Kanutsanan Pongpanna. Actual prior bounded compressed stage, separate bounded consumed read against expected expanded digest and length. Short/unknown cap zero reads; modified/truncated stage denies; exact bytes accepts read-only candidate, no publication or real model/native claim. [Prior bounded stage](../gguf-bounded-transport-stage-v1/README.md), CPython/PSF3.12.16 [hashlib](https://docs.python.org/3.12/library/hashlib.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](../../../ABHIDHAMMA_RESEARCH_BRIDGE.md): PT staged vs consumed, YA mutation, DS no native authority. [Runner](consume.py). Actual CI pending.
