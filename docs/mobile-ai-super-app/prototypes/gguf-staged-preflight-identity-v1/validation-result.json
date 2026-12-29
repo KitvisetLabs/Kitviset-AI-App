@@ -1,0 +1,40 @@
+{
+  "evidence_class": "ACTUAL_HOST_GGUF_STAGED_PREFLIGHT_IDENTITY",
+  "rows": [
+    {
+      "mode": "normal",
+      "preflight": {
+        "tensor_count": 2,
+        "header_read_bytes": 268,
+        "aligned_data_offset": 288,
+        "tensor_payload_bytes": 160,
+        "alignment": 32,
+        "array_items": 6
+      },
+      "actual_consumed_bytes": 1049008,
+      "digest_matches": true,
+      "path_identity_same": true,
+      "candidate": true,
+      "published": false
+    },
+    {
+      "mode": "replacement",
+      "preflight": {
+        "tensor_count": 2,
+        "header_read_bytes": 268,
+        "aligned_data_offset": 288,
+        "tensor_payload_bytes": 160,
+        "alignment": 32,
+        "array_items": 6
+      },
+      "actual_consumed_bytes": 1049008,
+      "digest_matches": true,
+      "path_identity_same": false,
+      "candidate": false,
+      "published": false
+    }
+  ],
+  "native_devices": 0,
+  "actual_qwen_bytes": 0,
+  "protected_namespace": false
+}

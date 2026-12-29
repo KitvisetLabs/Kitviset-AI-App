@@ -1,0 +1,48 @@
+{
+  "evidence_class": "ACTUAL_HOST_GGUF_STAGED_CONSUMED_DIGEST",
+  "rows": [
+    {
+      "mode": "exact",
+      "expected_bytes": 1049008,
+      "actual_read_bytes": 1049008,
+      "largest_read": 65536,
+      "accepted": true,
+      "published": false
+    },
+    {
+      "mode": "short",
+      "expected_bytes": 1049008,
+      "actual_read_bytes": 0,
+      "largest_read": 0,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "mode": "unknown",
+      "expected_bytes": 1049008,
+      "actual_read_bytes": 0,
+      "largest_read": 0,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "mode": "modified",
+      "expected_bytes": 1049008,
+      "actual_read_bytes": 1049008,
+      "largest_read": 65536,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "mode": "truncated",
+      "expected_bytes": 1049008,
+      "actual_read_bytes": 1049007,
+      "largest_read": 65536,
+      "accepted": false,
+      "published": false
+    }
+  ],
+  "native_devices": 0,
+  "actual_qwen_bytes": 0,
+  "protected_namespace": false
+}
