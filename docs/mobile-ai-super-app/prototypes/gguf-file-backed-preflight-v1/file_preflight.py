@@ -9,9 +9,9 @@ class Reject(ValueError):pass
 def require(ok,why):
     if not ok:raise Reject(why)
 def inspect_file(f,cap):
-    size=os.fstat(f.fileno()).st_size
+    file_size=os.fstat(f.fileno()).st_size
     require(type(cap) is int and cap>=24,"unknown-or-small-cap")
-    require(size<=cap,"file-over-cap")
+    require(file_size<=cap,"file-over-cap")
     def take(n):
         require(type(n) is int and 0<=n and f.tell()+n<=MAX_HEADER,"header-limit")
         b=f.read(n);require(len(b)==n,"truncated-header");return b
@@ -49,10 +49,10 @@ def inspect_file(f,cap):
         require(offset%align==0 and nbytes<=cap,"tensor-size-or-alignment")
         tensors.append((name,offset,nbytes))
     start=(f.tell()+align-1)//align*align
-    require(start<=size,"truncated-padding")
+    require(start<=file_size,"truncated-padding")
     ends=[]
     for name,off,nbytes in sorted(tensors,key=lambda t:t[1]):
-        require(start+off+nbytes<=size,"tensor-outside-file")
+        require(start+off+nbytes<=file_size,"tensor-outside-file")
         require(not ends or off>=ends[-1],"tensor-overlap");ends.append(off+nbytes)
     return {"tensor_count":nt,"header_read_bytes":f.tell(),"aligned_data_offset":start,"tensor_payload_bytes":sum(x[2] for x in tensors),"alignment":align,"array_items":array_items}
 
