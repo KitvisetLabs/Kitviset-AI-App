@@ -1,0 +1,18 @@
+{
+  "evidence_class": "HOST_EXTERNAL_ANCHOR_REPLAY_COUNTEREXAMPLE_AND_FIXTURE",
+  "baseline_unanchored_stale_image_authorized": true,
+  "positive": [
+    "latest checkpoint preserves revocation and pending",
+    "latest cleanup checkpoint preserves tombstone"
+  ],
+  "negative": [
+    "stale pre-revocation image",
+    "tampered latest image",
+    "unapproved anchor update",
+    "same epoch substitution",
+    "previous revoked but stale pending image"
+  ],
+  "actual_trusted_storage": false,
+  "physical_devices": 0,
+  "actual_process_restart": false
+}

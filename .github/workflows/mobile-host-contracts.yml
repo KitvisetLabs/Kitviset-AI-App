@@ -49,6 +49,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/signed-revision-local-consent-v1/upgrade_regression.py
           python docs/mobile-ai-super-app/prototypes/signed-revision-local-consent-v1/revocation_regression.py
           python docs/mobile-ai-super-app/prototypes/revocation-journal-restore-v1/journal.py
+          python docs/mobile-ai-super-app/prototypes/revocation-checkpoint-anchor-v1/anchor.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

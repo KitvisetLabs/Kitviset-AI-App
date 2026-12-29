@@ -326,3 +326,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Fail-closed revocation cleanup](prototypes/signed-revision-local-consent-v1/REVOCATION_REGRESSION.md): 4 negative/2 cleanup retry controls; pending cleanup host fixture only.
 
 [Serialized revocation journal restore fixture](prototypes/revocation-journal-restore-v1/README.md): 3 positive/4 negative controls, in-memory SQLite serialized restore only, no process/filesystem/mobile restart.
+
+[Checkpoint replay and anchor fixture](prototypes/revocation-checkpoint-anchor-v1/README.md): actual stale restore counterexample, 2 latest restores/5 denied cases, no secure durable anchor or device.

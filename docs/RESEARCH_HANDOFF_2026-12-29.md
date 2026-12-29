@@ -65,3 +65,5 @@ The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing
 
 ## 16:00 TH round
 [Revocation journal image restore](mobile-ai-super-app/prototypes/revocation-journal-restore-v1/README.md) 3 positive/4 negative, tombstone and pending cleanup persist across new in-memory connection from serialized DB; actual durable file/process, trusted antirollback and concurrency remain open. Host CI includes 15th script. Physical local P0 and quant clarification separately blocked.
+
+[Supplemental checkpoint anti-replay fixture](mobile-ai-super-app/prototypes/revocation-checkpoint-anchor-v1/README.md) actual stale pre-revocation image authorizes without anchor; external synthetic epoch+digest gate 2 accepted/5 rejects. Host CI includes 16th script. Secure durable anchor, actual process/device and concurrent recovery unresolved; quant unchanged.
