@@ -422,3 +422,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Local selector IPC](prototypes/local-selector-ipc-v1/README.md) actual8 controls all73 scripts; [corrected selector restart](prototypes/local-selector-restart-v1/README.md) actual6 controls all74 scripts, live revoke versus persisted state counterexample. Research owner: Kanutsanan Pongpanna. No native owner/secure current selector.
 
 [Persistent selector ledger](prototypes/local-persistent-selector-v1/README.md) actual6 cases all75; [Independent final permit ledger](prototypes/local-independent-permit-ledger-v1/README.md) actual7 cases all76, selector-only rollback denied but full co-rollback adverse. Research owner: Kanutsanan Pongpanna. No native owner/protected state.
+
+[Protected capability fail-closed](prototypes/local-protected-capability-gate-v1/README.md) actual11 cases all77; [Read-only receipt evidence](prototypes/local-readonly-receipt-v1/README.md) actual7 cases all78, stale+old pin review-only not authority. Research owner: Kanutsanan Pongpanna. No native secured current state or owner authorization.
