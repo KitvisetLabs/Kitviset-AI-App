@@ -49,3 +49,6 @@ See [canonical scope audit](RESEARCH_SCOPE_AUDIT_2026-12-29.md). The root README
 [Signed declarative manifest inspection](mobile-ai-super-app/prototypes/signed-mini-app-inspection-v1/README.md) actual Ed25519 verification on synthetic public test seed, 2 accepts/11 rejects; no execution, installation, real key or OS device. Next real trust lifecycle and OS enforcement after physical P0. Quant unchanged.
 
 [Supplemental signed review trust lifecycle](mobile-ai-super-app/prototypes/signed-review-trust-v1/README.md) 4 valid/10 rejected, downgrade, revoked key and signature≠consent; next persistent trust recovery, actual user consent and device sandbox after P0. Quant unchanged.
+
+## Host prototype CI
+The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing host scripts (including both benchmark validators with `--self-test`) on immutable event SHA, read-only repository permissions, Python 3.12.16 and pinned direct dependencies; prints resolved dependency versions, verifies clean checkout. Transitive resolution is logged, not fully hash-locked. CI results are host checks only; no Android/iOS, real model, network or sandbox evidence. Existing policy CI unchanged. Add future prototypes to this workflow and verify exact commit runs.

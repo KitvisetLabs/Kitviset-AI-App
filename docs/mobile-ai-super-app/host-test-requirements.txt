@@ -1,0 +1,6 @@
+# Direct dependencies used by host-only tests, not mobile runtime dependencies.
+# jsonschema validation API: https://github.com/python-jsonschema/jsonschema (MIT)
+jsonschema==4.26.0
+# PyCA cryptography 50.0.0 release: https://github.com/pyca/cryptography/commit/dcb7050b807b00392fa9fe2eac7cb362fcf355cc
+# Original terms: https://github.com/pyca/cryptography/blob/dcb7050b807b00392fa9fe2eac7cb362fcf355cc/LICENSE
+cryptography==50.0.0
