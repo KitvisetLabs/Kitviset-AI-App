@@ -418,3 +418,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Separate SQLite checkpoint anchor](prototypes/local-checkpoint-anchor-v1/README.md) actual rollback adverse all69 scripts; [Fail-closed fresh attempt](prototypes/local-checkpoint-fresh-attempt-v1/README.md) actual10 cases all70 scripts, preserved old prefix. Research owner: Kanutsanan Pongpanna. No real deletion/owner/native secure head.
 
 [One-use challenge](prototypes/local-one-use-challenge-v1/README.md) actual8 cases all71 scripts, ledger rollback replay adverse; [sealed anchor capability](prototypes/local-sealed-anchor-capability-v1/README.md) actual4 head cases and six kernel mutation denials, all72 scripts. Research owner: Kanutsanan Pongpanna. No actual protected selector/native proof.
+
+[Local selector IPC](prototypes/local-selector-ipc-v1/README.md) actual8 controls all73 scripts; [corrected selector restart](prototypes/local-selector-restart-v1/README.md) actual6 controls all74 scripts, live revoke versus persisted state counterexample. Research owner: Kanutsanan Pongpanna. No native owner/secure current selector.
