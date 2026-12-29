@@ -1,0 +1,49 @@
+{
+  "evidence_class": "ACTUAL_HOST_LOCAL_TASK_PROBE_BINDING_CONTROL",
+  "rows": [
+    {
+      "case": "valid host identity",
+      "status": "host-only-no-native-proof"
+    },
+    {
+      "case": "same output renamed task",
+      "status": "wrong-task"
+    },
+    {
+      "case": "same task different runtime",
+      "status": "wrong-runtime"
+    },
+    {
+      "case": "different output",
+      "status": "wrong-output"
+    },
+    {
+      "case": "peak copied from another probe",
+      "status": "wrong-probe"
+    },
+    {
+      "case": "remote rebound",
+      "status": "deny-remote-route"
+    },
+    {
+      "case": "quality failure rebound",
+      "status": "blocked-quality"
+    },
+    {
+      "case": "unknown peak rebound",
+      "status": "blocked-peak"
+    },
+    {
+      "case": "one byte over cap rebound",
+      "status": "over-cap"
+    },
+    {
+      "case": "self-labeled native rebound",
+      "status": "host-only-no-native-proof"
+    }
+  ],
+  "native_devices": 0,
+  "actual_model_runs": 0,
+  "authenticated_external_receipt": false,
+  "native_admitted": false
+}
