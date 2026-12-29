@@ -183,3 +183,5 @@ Observed actual 52512433716 SQLite 3.46.1: logical deletion leaves raw markers; 
 [WAL live reader deletion](mobile-ai-super-app/prototypes/history-live-reader-v1/README.md) staged 47th host script; old read snapshot and busy checkpoint after scoped delete. Native/device/backup/quant evidence unchanged, common corpus map retained.
 
 Observed actual 52513168653 WAL old reader sees deleted history+receipt, checkpoint busy [1,4,0], after close retry scanned markers clear and unrelated beta retained. Need revoke/drain readers independent of SQL success; next stale restore tombstone. Native/device/quant unchanged.
+
+[Deletion restore tombstone](mobile-ai-super-app/prototypes/history-deletion-restore-v1/README.md) staged 48th host script, stale history resurrection vs volatile external-to-snapshot guard; actual secure native/quant remain open.

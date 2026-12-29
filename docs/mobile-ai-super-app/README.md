@@ -390,3 +390,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Scoped history DB/WAL deletion remanence](prototypes/history-wal-deletion-v1/README.md) actual SQLite named-file markers survive logical delete, ON+checkpoint clears scanned markers only; all46 host scripts passed.
 
 [WAL live reader deletion control](prototypes/history-live-reader-v1/README.md) actual old-reader snapshot/busy checkpoint, all47 host scripts passed; no native erasure proof.
+
+[Scoped deletion restore tombstone](prototypes/history-deletion-restore-v1/README.md) staged host stale snapshot and volatile guard controls; no secure durable/native proof.
