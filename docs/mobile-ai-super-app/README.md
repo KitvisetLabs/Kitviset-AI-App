@@ -430,3 +430,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [File-backed GGUF corrected preflight](prototypes/gguf-file-backed-preflight-v1/README.md) actual3 cases all82; [extent identity](prototypes/gguf-file-extent-identity-v1/README.md) actual3 cases all83; [sparse copy budget](prototypes/gguf-sparse-copy-budget-v1/README.md) actual verified copy and quota all84. Research owner: Kanutsanan Pongpanna. Synthetic host only, no Qwen weights/native model or quant scope.
 
 [Retained install quota](prototypes/gguf-install-retained-quota-v1/README.md) actual5 cases all85; [Install inode accounting](prototypes/gguf-install-inode-accounting-v1/README.md) actual alias/copy allocation all86 scripts. Research owner: Kanutsanan Pongpanna. Host storage accounting only, no native phone/model or quant evidence.
+
+[Same-partition retained quota](prototypes/gguf-same-partition-quota-v1/README.md) actual5 cases all87; [Aggregate staging quota](prototypes/gguf-aggregate-staging-quota-v1/README.md) actual4 cases all88, two-stage aggregate accounting no publication. Research owner: Kanutsanan Pongpanna. No native/actual model or quant evidence.

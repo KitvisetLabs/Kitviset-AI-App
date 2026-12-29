@@ -1,0 +1,63 @@
+{
+  "evidence_class": "ACTUAL_HOST_GGUF_AGGREGATE_STAGING_QUOTA",
+  "rows": [
+    {
+      "case": "exact-aggregate",
+      "status": "staged-complete-fixture",
+      "retained_before_logical": 6292752,
+      "required_aggregate_logical": 11536496,
+      "copied_bytes": 5243744,
+      "staged_reported": [
+        {
+          "logical": 2097584,
+          "allocated": 2101248
+        },
+        {
+          "logical": 3146160,
+          "allocated": 3149824
+        }
+      ],
+      "published": false
+    },
+    {
+      "case": "one-stage-only",
+      "status": "blocked-aggregate-quota",
+      "retained_before_logical": 6292752,
+      "required_aggregate_logical": 11536496,
+      "copied_bytes": 0,
+      "staged_reported": [],
+      "published": false
+    },
+    {
+      "case": "unknown",
+      "status": "blocked-aggregate-quota",
+      "retained_before_logical": 6292752,
+      "required_aggregate_logical": 11536496,
+      "copied_bytes": 0,
+      "staged_reported": [],
+      "published": false
+    },
+    {
+      "case": "late-revoked",
+      "status": "blocked-final-permit",
+      "retained_before_logical": 6292752,
+      "required_aggregate_logical": 11536496,
+      "copied_bytes": 5243744,
+      "staged_reported": [
+        {
+          "logical": 2097584,
+          "allocated": 2101248
+        },
+        {
+          "logical": 3146160,
+          "allocated": 3149824
+        }
+      ],
+      "published": false
+    }
+  ],
+  "same_filesystem_fixture": true,
+  "actual_native_capacity": null,
+  "actual_qwen_bytes": 0,
+  "native_devices": 0
+}

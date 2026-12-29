@@ -327,3 +327,5 @@ Observed actual52545952797 inode accounting all86 host scripts. Base old+new uni
 [Same-partition retained quota](mobile-ai-super-app/prototypes/gguf-same-partition-quota-v1/README.md) staged 87th host script, source+old+stage, no native/quant.
 
 Observed actual52547917389 5 same-partition quota controls all87. [Aggregate staging](mobile-ai-super-app/prototypes/gguf-aggregate-staging-quota-v1/README.md) staged 88th host script, no native/quant.
+
+Observed actual52548318878 four aggregate staging controls all88 host scripts. Old+sources retained6,292,752B, required with both new pending11,536,496B, actual two copies5,243,744B (allocated2,101,248 and3,149,824). Exact quota stages both, one-stage-only and unknown zero copies, late revoke cleans both; no publication in any case. Original files preserved, no native cap/model.
