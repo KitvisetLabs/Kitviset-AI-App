@@ -1,0 +1,36 @@
+{
+  "evidence_class": "ACTUAL_HOST_HISTORICAL_SELECTOR_ROLLBACK",
+  "rows": [
+    {
+      "mode": "current3",
+      "selector": 3,
+      "independent_expected_fixture": 3,
+      "historical_review": "existing",
+      "naive_current_candidate": false,
+      "guarded_candidate": false,
+      "new_release": false
+    },
+    {
+      "mode": "selector-rollback",
+      "selector": 2,
+      "independent_expected_fixture": 3,
+      "historical_review": "existing",
+      "naive_current_candidate": true,
+      "guarded_candidate": false,
+      "new_release": false
+    },
+    {
+      "mode": "co-rollback",
+      "selector": 2,
+      "independent_expected_fixture": 2,
+      "historical_review": "existing",
+      "naive_current_candidate": true,
+      "guarded_candidate": true,
+      "new_release": false
+    }
+  ],
+  "selector_protected": false,
+  "external_authority": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}

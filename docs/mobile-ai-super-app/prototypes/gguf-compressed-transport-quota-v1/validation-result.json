@@ -1,0 +1,48 @@
+{
+  "evidence_class": "ACTUAL_HOST_GGUF_COMPRESSED_TRANSPORT_QUOTA",
+  "rows": [
+    {
+      "mode": "exact",
+      "old_bytes": 524720,
+      "compressed_source_bytes": 1199,
+      "expanded_bytes": 1049008,
+      "required_logical": 1574927,
+      "created_bytes": 1049008,
+      "status": "staged",
+      "published": false
+    },
+    {
+      "mode": "short",
+      "old_bytes": 524720,
+      "compressed_source_bytes": 1199,
+      "expanded_bytes": 1049008,
+      "required_logical": 1574927,
+      "created_bytes": 0,
+      "status": "blocked-cap",
+      "published": false
+    },
+    {
+      "mode": "unknown",
+      "old_bytes": 524720,
+      "compressed_source_bytes": 1199,
+      "expanded_bytes": 1049008,
+      "required_logical": 1574927,
+      "created_bytes": 0,
+      "status": "blocked-cap",
+      "published": false
+    },
+    {
+      "mode": "trailing",
+      "old_bytes": 524720,
+      "compressed_source_bytes": 1200,
+      "expanded_bytes": 1049008,
+      "required_logical": 1574928,
+      "created_bytes": 0,
+      "status": "blocked-codec",
+      "published": false
+    }
+  ],
+  "native_devices": 0,
+  "actual_qwen_bytes": 0,
+  "physical_capacity_authoritative": false
+}
