@@ -80,3 +80,5 @@ The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing
 
 ## 16:30 TH round
 [Signed-route local session](mobile-ai-super-app/prototypes/signed-local-session-integration-v1/README.md) actual read-only route verifier, each consent check covers signed identity/model digest/ref; 2 fixture calls/6 denies, prior controller suite unchanged. CI 21st script. Actual OS/async/device/network P0 and quant scope remain pending.
+
+[Supplemental digest-only guard](mobile-ai-super-app/prototypes/signed-local-session-integration-v1/DIGEST_GUARD_REGRESSION.md) baseline duplicate hash and byte return corrected, two corruption negatives before/during fragment and two positives, old composition/controller pass; CI 22nd script. Actual immutable storage and real device runtime evidence remain pending, quant unchanged.

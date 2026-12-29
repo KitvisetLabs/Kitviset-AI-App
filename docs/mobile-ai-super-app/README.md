@@ -338,3 +338,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Mid-call lifecycle regression](prototypes/local-session-lifecycle-v1/MIDCALL_REGRESSION.md) actual two prior defects corrected, 6 negatives/2 positives, no real model/device/thread safety.
 
 [Signed route and local session composition](prototypes/signed-local-session-integration-v1/README.md) 2 accepted/6 denied, actual prior guard modules and mock session; no real app/model/device.
+
+[Digest-only route guard](prototypes/signed-local-session-integration-v1/DIGEST_GUARD_REGRESSION.md) two accepted/two corruption denies, guard direct fixture measured duplicate hash removed; no actual mobile resource result.

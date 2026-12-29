@@ -30,7 +30,7 @@ def packet(controller,session,mods):
     def grant(ident):c.approve_local(pkg,ident,"fixture","r1",True)
     def create(ident):
         def permit():
-            try:return hashlib.sha256(c.verify_route(pkg,ident,"fixture","r1")).hexdigest()==digest
+            try:return c.verify_route(pkg,ident,"fixture","r1")==digest
             except ValueError:return False
         return session.Session(session.AdapterFixture(),permit)
     def load(s):s.load(data,digest,"fixture-local")

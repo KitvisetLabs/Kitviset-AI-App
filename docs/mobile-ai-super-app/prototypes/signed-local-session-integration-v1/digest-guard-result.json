@@ -1,0 +1,75 @@
+{
+  "baseline": {
+    "baseline": {
+      "return_type": "bytes",
+      "artifact_hash_calls": 2,
+      "artifact_bytes_hashed": 48
+    }
+  },
+  "corrected": {
+    "evidence_class": "HOST_DIGEST_ONLY_GUARD_CORRUPTION_FIXTURE",
+    "positive": [
+      "verified digest exposed instead of model bytes",
+      "restored synthetic bytes allow explicit fixture retry"
+    ],
+    "negative": [
+      "corrupt stored artifact before next fragment",
+      "corruption during fragment before history commit"
+    ],
+    "direct_guard_measurement": {
+      "return_type": "str",
+      "artifact_hash_calls": 1,
+      "artifact_bytes_hashed": 24
+    },
+    "physical_devices": 0,
+    "actual_generated_tokens": 0,
+    "async_thread_safety": false
+  },
+  "composition_reexecuted": {
+    "evidence_class": "HOST_SIGNED_ROUTE_SESSION_COMPOSITION_FIXTURE",
+    "positive": [
+      "current signed revision and model consent reached bounded fixture",
+      "fresh reference after approval permits retry"
+    ],
+    "negative": [
+      "signed activation lacks consent",
+      "upgrade retires prior streaming identity",
+      "old session cannot start",
+      "new revision cannot load without fresh consent",
+      "publisher revocation stops active stream",
+      "model dependency removal stops stream"
+    ],
+    "controller_dispatch_calls": 0,
+    "actual_generated_tokens": 0,
+    "physical_devices": 0,
+    "actual_network_capture": false,
+    "async_thread_safety": false
+  },
+  "controller_reexecuted": {
+    "evidence_class": "HOST_SIGNED_REVISION_LOCAL_CONSENT_INTEGRATION_FIXTURE",
+    "positive": [
+      "approved current identity",
+      "idempotent same manifest",
+      "new explicit consent",
+      "rotated key fresh consent"
+    ],
+    "negative_rejected": [
+      "unapproved activation",
+      "review does not grant local consent",
+      "old identity after upgrade",
+      "upgrade must reacquire consent",
+      "remote route despite consent",
+      "wrong model revision",
+      "revoked active key",
+      "revoked key new signed version",
+      "rotated key no inherited consent"
+    ],
+    "fixture_calls": 4,
+    "old_references_retired": true,
+    "physical_devices": 0,
+    "actual_packages_installed": 0,
+    "actual_generated_tokens": 0,
+    "production_keys_used": 0,
+    "actual_network_capture": false
+  }
+}

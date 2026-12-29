@@ -92,7 +92,7 @@ class Controller:
             JOIN model USING(id,revision) JOIN artifact USING(digest)
             WHERE dependency.client=? AND dependency.id=? AND dependency.revision=?""",(ident,model_id,revision)).fetchone()
         require(row is not None and hashlib.sha256(row[0]).hexdigest()==row[1],"stale dependency or digest")
-        return row[0]
+        return row[1]  # verified digest, never expose artifact bytes to the guard
     def call(self,pkg,ident,model_id,revision,remote=None):
         self.verify_route(pkg,ident,model_id,revision,remote)
         self.calls+=1
