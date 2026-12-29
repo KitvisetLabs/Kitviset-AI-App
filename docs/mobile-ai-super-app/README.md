@@ -306,3 +306,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Mini App permission decision reference](prototypes/mini-app-policy-v1/README.md): 3 positive, 13 denied synthetic requests; no real sandbox/network/mobile execution.
 
 [Abhidhamma-informed methods](../ABHIDHAMMA_RESEARCH_BRIDGE.md) applied to every mobile workstream with [executed snapshot dependency audit](prototypes/evidence-dependency-v1/README.md). Separate technical evidence and philosophical analogy; all 9 physical MVP tests remain open.
+
+[Streamed model import integrity fixture](prototypes/model-stream-integrity-v1/README.md): 3 valid and 7 rejected synthetic input streams, no real model/device/persistent file.
