@@ -1,0 +1,60 @@
+{
+  "evidence_class": "ACTUAL_HOST_GENERATION_REFERENCE_CLOSURE",
+  "rows": [
+    {
+      "unknown": false,
+      "supported": true,
+      "closure_order": [
+        "map",
+        "dup"
+      ],
+      "duplicate_and_wrong_generation_denied": true,
+      "new_generation_untouched": true,
+      "known_refs_closed": true,
+      "release_candidate": true,
+      "actual_read_bytes": 17408
+    },
+    {
+      "unknown": false,
+      "supported": true,
+      "closure_order": [
+        "dup",
+        "map"
+      ],
+      "duplicate_and_wrong_generation_denied": true,
+      "new_generation_untouched": true,
+      "known_refs_closed": true,
+      "release_candidate": true,
+      "actual_read_bytes": 17408
+    },
+    {
+      "unknown": true,
+      "supported": true,
+      "closure_order": [
+        "map",
+        "dup"
+      ],
+      "duplicate_and_wrong_generation_denied": true,
+      "new_generation_untouched": true,
+      "known_refs_closed": true,
+      "release_candidate": false,
+      "actual_read_bytes": 17408
+    },
+    {
+      "unknown": true,
+      "supported": true,
+      "closure_order": [
+        "dup",
+        "map"
+      ],
+      "duplicate_and_wrong_generation_denied": true,
+      "new_generation_untouched": true,
+      "known_refs_closed": true,
+      "release_candidate": false,
+      "actual_read_bytes": 17408
+    }
+  ],
+  "unknown_reference_absence_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
