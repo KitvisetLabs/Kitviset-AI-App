@@ -1,0 +1,26 @@
+{
+  "evidence_class": "ACTUAL_HOST_DIRFD_CHILD_LEASE",
+  "rows": [
+    {
+      "case": "normal",
+      "parent_identity_same": true,
+      "child_identity_same": true,
+      "lease_retained": false,
+      "retry": "reserved",
+      "replacement_preserved": false,
+      "published": false
+    },
+    {
+      "case": "same-directory-child-replaced",
+      "parent_identity_same": true,
+      "child_identity_same": false,
+      "lease_retained": true,
+      "retry": "blocked-aggregate",
+      "replacement_preserved": true,
+      "published": false
+    }
+  ],
+  "protected_namespace": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}

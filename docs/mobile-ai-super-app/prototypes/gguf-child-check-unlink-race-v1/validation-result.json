@@ -1,0 +1,26 @@
+{
+  "evidence_class": "ACTUAL_HOST_CHILD_CHECK_UNLINK_RACE",
+  "rows": [
+    {
+      "mode": "unsafe-check-unlink",
+      "first_child_identity_match": true,
+      "owned_original_remains": true,
+      "replacement_preserved": false,
+      "lease_retained": false,
+      "retry": "reserved",
+      "published": false
+    },
+    {
+      "mode": "fail-closed-no-authority",
+      "first_child_identity_match": true,
+      "owned_original_remains": true,
+      "replacement_preserved": true,
+      "lease_retained": true,
+      "retry": "blocked-aggregate",
+      "published": false
+    }
+  ],
+  "protected_namespace": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
