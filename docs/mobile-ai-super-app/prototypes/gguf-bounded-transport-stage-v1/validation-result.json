@@ -1,0 +1,62 @@
+{
+  "evidence_class": "ACTUAL_HOST_GGUF_BOUNDED_TRANSPORT_STAGE",
+  "rows": [
+    {
+      "mode": "exact",
+      "status": "staged",
+      "retained_bytes": 525919,
+      "required_logical": 1574927,
+      "temporary_written": 1049008,
+      "largest_expanded_chunk": 65536,
+      "published": false
+    },
+    {
+      "mode": "short",
+      "status": "cap",
+      "retained_bytes": 525919,
+      "required_logical": 1574927,
+      "temporary_written": 0,
+      "largest_expanded_chunk": 0,
+      "published": false
+    },
+    {
+      "mode": "unknown",
+      "status": "cap",
+      "retained_bytes": 525919,
+      "required_logical": 1574927,
+      "temporary_written": 0,
+      "largest_expanded_chunk": 0,
+      "published": false
+    },
+    {
+      "mode": "trailing",
+      "status": "codec",
+      "retained_bytes": 525920,
+      "required_logical": 1574928,
+      "temporary_written": 1006472,
+      "largest_expanded_chunk": 65536,
+      "published": false
+    },
+    {
+      "mode": "wrong-digest",
+      "status": "codec",
+      "retained_bytes": 525919,
+      "required_logical": 1574927,
+      "temporary_written": 1049008,
+      "largest_expanded_chunk": 65536,
+      "published": false
+    },
+    {
+      "mode": "collision",
+      "status": "codec",
+      "retained_bytes": 525919,
+      "required_logical": 1574927,
+      "temporary_written": 0,
+      "largest_expanded_chunk": 0,
+      "published": false
+    }
+  ],
+  "native_devices": 0,
+  "actual_qwen_bytes": 0,
+  "physical_capacity_authoritative": false
+}
