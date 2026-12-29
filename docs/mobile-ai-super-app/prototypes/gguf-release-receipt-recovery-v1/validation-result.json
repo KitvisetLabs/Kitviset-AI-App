@@ -1,0 +1,27 @@
+{
+  "evidence_class": "ACTUAL_HOST_RELEASE_RECEIPT_RECOVERY",
+  "rows": [
+    {
+      "mode": "before-commit",
+      "child_exit": 17,
+      "ack_received": false,
+      "release_visible": false,
+      "permit_consumed": false,
+      "receipt_visible": false,
+      "reconciliation": "rolled-back"
+    },
+    {
+      "mode": "after-commit",
+      "child_exit": 17,
+      "ack_received": false,
+      "release_visible": true,
+      "permit_consumed": true,
+      "receipt_visible": true,
+      "reconciliation": "committed"
+    }
+  ],
+  "production_permission": false,
+  "power_loss_tested": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
