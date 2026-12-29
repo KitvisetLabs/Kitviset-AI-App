@@ -1,0 +1,57 @@
+{
+  "evidence_class": "ACTUAL_HOST_SQLITE_ATOMIC_STAGING_RESERVATION",
+  "rows": [
+    {
+      "case": "one-aggregate",
+      "retained": 100,
+      "aggregate": 160,
+      "per_item": 60,
+      "results": [
+        "blocked-aggregate",
+        "reserved"
+      ],
+      "reserved_bytes": 60,
+      "release_and_retry_verified": true
+    },
+    {
+      "case": "both",
+      "retained": 100,
+      "aggregate": 220,
+      "per_item": 60,
+      "results": [
+        "reserved",
+        "reserved"
+      ],
+      "reserved_bytes": 120,
+      "release_and_retry_verified": true
+    },
+    {
+      "case": "per-item",
+      "retained": 100,
+      "aggregate": 220,
+      "per_item": 50,
+      "results": [
+        "blocked-item-or-unknown",
+        "blocked-item-or-unknown"
+      ],
+      "reserved_bytes": 0,
+      "release_and_retry_verified": false
+    },
+    {
+      "case": "unknown",
+      "retained": 100,
+      "aggregate": null,
+      "per_item": 60,
+      "results": [
+        "blocked-item-or-unknown",
+        "blocked-item-or-unknown"
+      ],
+      "reserved_bytes": 0,
+      "release_and_retry_verified": false
+    }
+  ],
+  "split_check_counterexample": true,
+  "physical_capacity_authoritative": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}

@@ -1,0 +1,57 @@
+{
+  "evidence_class": "ACTUAL_HOST_GGUF_PARTIAL_STAGING_CLEANUP",
+  "rows": [
+    {
+      "fault": "none",
+      "status": "staged",
+      "actual_copied": 3146592,
+      "owned_paths_cleaned": 2,
+      "unowned_paths_preserved": [],
+      "published": false
+    },
+    {
+      "fault": "write",
+      "status": "blocked-write",
+      "actual_copied": 1114544,
+      "owned_paths_cleaned": 2,
+      "unowned_paths_preserved": [],
+      "published": false
+    },
+    {
+      "fault": "sync",
+      "status": "blocked-sync",
+      "actual_copied": 3146592,
+      "owned_paths_cleaned": 2,
+      "unowned_paths_preserved": [],
+      "published": false
+    },
+    {
+      "fault": "digest",
+      "status": "blocked-digest",
+      "actual_copied": 3146592,
+      "owned_paths_cleaned": 2,
+      "unowned_paths_preserved": [],
+      "published": false
+    },
+    {
+      "fault": "quota",
+      "status": "quota",
+      "actual_copied": 0,
+      "owned_paths_cleaned": 0,
+      "unowned_paths_preserved": [],
+      "published": false
+    },
+    {
+      "fault": "collision",
+      "status": "blocked-collision",
+      "actual_copied": 1049008,
+      "owned_paths_cleaned": 1,
+      "unowned_paths_preserved": [
+        "stage-1"
+      ],
+      "published": false
+    }
+  ],
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
