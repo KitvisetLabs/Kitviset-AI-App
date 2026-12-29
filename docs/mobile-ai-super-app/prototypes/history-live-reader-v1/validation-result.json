@@ -1,0 +1,46 @@
+{
+  "evidence_class": "HOST_WAL_READER_PINNED_DELETION_CONTROL",
+  "sqlite_version": "3.46.1",
+  "writer_alpha_rows_deleted": true,
+  "reader_old_history_visible_after_delete": true,
+  "reader_old_receipt_visible_after_delete": true,
+  "blocked_checkpoint_tuple": [
+    1,
+    4,
+    0
+  ],
+  "while_reader_active": {
+    "database": {
+      "bytes": 20480,
+      "alpha_history_marker": true,
+      "alpha_receipt_marker": true,
+      "beta_marker": true
+    },
+    "wal": {
+      "bytes": 16512,
+      "alpha_history_marker": false,
+      "alpha_receipt_marker": false,
+      "beta_marker": true
+    }
+  },
+  "after_reader_close_and_retry_checkpoint": {
+    "database": {
+      "bytes": 20480,
+      "alpha_history_marker": false,
+      "alpha_receipt_marker": false,
+      "beta_marker": true
+    },
+    "wal": {
+      "bytes": 0,
+      "alpha_history_marker": false,
+      "alpha_receipt_marker": false,
+      "beta_marker": false
+    }
+  },
+  "beta_retained": true,
+  "physical_devices": 0,
+  "real_user_data": 0,
+  "native_history_deletion_gate_passed": null,
+  "forensic_erasure_claim": false,
+  "old_reader_copied_memory_erased": false
+}
