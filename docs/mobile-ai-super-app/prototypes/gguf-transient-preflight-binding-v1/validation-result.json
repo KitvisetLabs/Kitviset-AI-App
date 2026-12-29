@@ -1,0 +1,24 @@
+{
+  "evidence_class": "ACTUAL_HOST_GGUF_TRANSIENT_PREFLIGHT_BINDING",
+  "rows": [
+    {
+      "mode": "transient-file",
+      "endpoint_digest_match": true,
+      "preflight_payload_bytes": 176,
+      "expected_payload_bytes": 160,
+      "semantic_match": false,
+      "published": false
+    },
+    {
+      "mode": "verified-private-bytes",
+      "endpoint_digest_match": true,
+      "preflight_payload_bytes": 160,
+      "expected_payload_bytes": 160,
+      "semantic_match": true,
+      "published": false
+    }
+  ],
+  "native_devices": 0,
+  "actual_qwen_bytes": 0,
+  "protected_namespace": false
+}

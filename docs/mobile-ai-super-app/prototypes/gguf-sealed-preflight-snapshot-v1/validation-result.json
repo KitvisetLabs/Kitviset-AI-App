@@ -1,0 +1,26 @@
+{
+  "evidence_class": "ACTUAL_HOST_GGUF_SEALED_PREFLIGHT_SNAPSHOT",
+  "rows": [
+    {
+      "supported": true,
+      "seal_mask": 15,
+      "synthetic_bytes": 464,
+      "preflight": {
+        "tensor_count": 2,
+        "header_read_bytes": 268,
+        "aligned_data_offset": 288,
+        "tensor_payload_bytes": 160,
+        "alignment": 32,
+        "array_items": 6
+      },
+      "digest_matches": true,
+      "mutation_rejects": [
+        "write",
+        "truncate"
+      ]
+    }
+  ],
+  "native_devices": 0,
+  "actual_qwen_bytes": 0,
+  "selector_authority": false
+}
