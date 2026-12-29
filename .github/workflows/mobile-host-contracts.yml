@@ -123,6 +123,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-same-partition-quota-v1/quota.py
           python docs/mobile-ai-super-app/prototypes/gguf-aggregate-staging-quota-v1/batch.py
           python docs/mobile-ai-super-app/prototypes/gguf-staging-partial-failure-v1/staging.py
+          python docs/mobile-ai-super-app/prototypes/gguf-atomic-staging-reservation-v1/reserve.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
