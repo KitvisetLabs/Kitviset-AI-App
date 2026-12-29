@@ -1,0 +1,84 @@
+{
+  "evidence_class": "HOST_OWNER_SQLITE_ATOMIC_HISTORY_RECEIPT_FIXTURE",
+  "sqlite_version": "3.46.1",
+  "rows": [
+    {
+      "mode": "normal",
+      "accepted": true,
+      "history_receipts": [
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "identical retry",
+      "accepted": true,
+      "history_receipts": [
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "same ID changed payload",
+      "accepted": false,
+      "history_receipts": [
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "fault after history insert",
+      "accepted": false,
+      "history_receipts": [
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "retry after rollback",
+      "accepted": true,
+      "history_receipts": [
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "serialized in-memory restore retry",
+      "accepted": true,
+      "history_receipts": [
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "nonowner direct write",
+      "accepted": false,
+      "history_receipts": [
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "revoked retry (no new receipt)",
+      "accepted": false,
+      "history_receipts": [
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "revoked new ID",
+      "accepted": false,
+      "history_receipts": [
+        2,
+        2
+      ]
+    }
+  ],
+  "physical_devices": 0,
+  "actual_generated_tokens": 0,
+  "durable_filesystem": false,
+  "secure_restore": false,
+  "existing_history_erased_on_revocation": false,
+  "worker_queue_integrated": false
+}

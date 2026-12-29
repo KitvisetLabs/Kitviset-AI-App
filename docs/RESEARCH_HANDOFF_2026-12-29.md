@@ -104,3 +104,5 @@ The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing
 Observed actual run 52498317350 successful; [raw JSON](mobile-ai-super-app/prototypes/owner-worker-history-v1/validation-result.json) retained, 1 allowed/3 denied. Next durable owner transaction and rollback/recovery, physical P0 and quant clarification still pending.
 
 [Owner SQLite transaction](mobile-ai-super-app/prototypes/owner-history-transaction-v1/README.md) staged 30th script; await actual CI; queue/secure durable storage, P0 and quant open.
+
+Observed actual run 52498655859 success, 4 positive/5 denied; raw JSON retained. Next integrate actual queue with transactional acceptance; no durable/native/P0 result, quant scope unchanged.
