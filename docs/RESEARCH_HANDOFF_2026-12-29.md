@@ -301,3 +301,6 @@ Observed actual52538829095 seven read-only receipt cases all78 host scripts, SQL
 Observed actual52540291684 restricted GGUF 13 cases all79. [Metadata array scan](mobile-ai-super-app/prototypes/gguf-metadata-array-scan-v1/README.md) staged 80th host script, no model/native/quant.
 
 Observed actual52540655018 ten metadata-array cases, all80 host scripts. Valid214-byte synthetic metadata with two keys,10 array items (synthetic Thai strings and scores), largest input read request21 bytes (not peak), nine adverse cases reject short/unknown budget, truncation, oversized count/string, nested type, invalid UTF8/Bool and duplicate. No actual Qwen bytes/model/native, not general loader; independent quant scope unknown.
+
+## 21:30 TH
+[Combined GGUF preflight](mobile-ai-super-app/prototypes/gguf-combined-preflight-v1/README.md) staged 81st host script, no actual Qwen/native/quant.
