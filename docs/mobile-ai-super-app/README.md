@@ -386,3 +386,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Read-only file/mapping counterexample](prototypes/model-readonly-mapping-v1/README.md) actual shared/private mappings read tampered bytes after owner chmod, all44 host scripts passed; no native/device.
 
 [Android backup/transfer policy fixture](prototypes/android-local-backup-policy-v1/README.md) actual static backup policy nine negative controls, all45 host scripts; no Android build/device proof.
+
+[Scoped history DB/WAL deletion remanence](prototypes/history-wal-deletion-v1/README.md) staged host synthetic controls, no physical erasure/native proof.
