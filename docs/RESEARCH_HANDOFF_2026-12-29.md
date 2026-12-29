@@ -318,3 +318,5 @@ Observed actual52544254794 sparse copy all84 host scripts: source and destinatio
 
 ## 21:50 TH
 [Retained install quota](mobile-ai-super-app/prototypes/gguf-install-retained-quota-v1/README.md) staged 85th host script old+new, no native/quant.
+
+Observed actual52545611115 5 retained quota cases all85. [Inode accounting](mobile-ai-super-app/prototypes/gguf-install-inode-accounting-v1/README.md) staged 86th script, alias vs independent copy, no native/quant.

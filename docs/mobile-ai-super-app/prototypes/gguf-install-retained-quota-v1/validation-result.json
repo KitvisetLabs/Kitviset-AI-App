@@ -1,0 +1,73 @@
+{
+  "evidence_class": "ACTUAL_HOST_GGUF_RETAINED_INSTALL_QUOTA",
+  "rows": [
+    {
+      "case": "exact-budget",
+      "status": "host-installed-fixture",
+      "required_install_logical": 25166688,
+      "source_external_logical": 16777648,
+      "old_retained": {
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      "new_installed": {
+        "logical": 16777648,
+        "allocated": 16781312
+      },
+      "copy_bytes_read": 16777648
+    },
+    {
+      "case": "one-byte-short",
+      "status": "blocked-retained-quota",
+      "required_install_logical": 25166688,
+      "source_external_logical": 16777648,
+      "old_retained": {
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      "new_installed": null,
+      "copy_bytes_read": 0
+    },
+    {
+      "case": "unknown-quota",
+      "status": "blocked-retained-quota",
+      "required_install_logical": 25166688,
+      "source_external_logical": 16777648,
+      "old_retained": {
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      "new_installed": null,
+      "copy_bytes_read": 0
+    },
+    {
+      "case": "new-only-quota",
+      "status": "blocked-retained-quota",
+      "required_install_logical": 25166688,
+      "source_external_logical": 16777648,
+      "old_retained": {
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      "new_installed": null,
+      "copy_bytes_read": 0
+    },
+    {
+      "case": "late-revoke",
+      "status": "blocked-final-permit",
+      "required_install_logical": 25166688,
+      "source_external_logical": 16777648,
+      "old_retained": {
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      "new_installed": null,
+      "copy_bytes_read": 16777648
+    }
+  ],
+  "external_source_excluded_from_install_partition_budget": true,
+  "actual_qwen_bytes": 0,
+  "native_devices": 0,
+  "actual_native_storage_capacity": null,
+  "actual_model_runs": 0
+}
