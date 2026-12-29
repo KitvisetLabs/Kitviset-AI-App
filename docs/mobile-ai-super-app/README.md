@@ -376,3 +376,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [File-backed model catalog](prototypes/model-file-catalog-v1/README.md) actual host nine file catalog controls, orphan re-open/reconcile and corruption denies; all39 host scripts passed, no native/model.
 
 [File descriptor/path mutation control](prototypes/model-file-descriptor-v1/README.md) actual seven host descriptor controls; transient mutation defeats pre/post hash, all40 host scripts passed; no native/device.
+
+[Linux sealed snapshot](prototypes/model-sealed-snapshot-v1/README.md) staged host enforcement controls, volatile RAM-backed not device choice.

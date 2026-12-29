@@ -74,6 +74,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/model-file-import-v1/import_file.py
           python docs/mobile-ai-super-app/prototypes/model-file-catalog-v1/catalog.py
           python docs/mobile-ai-super-app/prototypes/model-file-descriptor-v1/descriptor.py
+          python docs/mobile-ai-super-app/prototypes/model-sealed-snapshot-v1/snapshot.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
