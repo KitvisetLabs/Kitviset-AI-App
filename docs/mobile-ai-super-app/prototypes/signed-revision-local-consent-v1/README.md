@@ -15,3 +15,5 @@ Next durable, authenticated identity and failure-atomic upgrades; test permissio
 [Consent regression](APPROVAL_REGRESSION.md) fixes a reproduced denied-call dependency leak, 4 no-side-effect negatives/2 retry positives; original results preserved/re-executed. Host transaction compensation only, not durable atomicity.
 
 [Failed upgrade regression](UPGRADE_REGRESSION.md) reproduced loss of prior active identity and reference on fault; corrected exact state rollback for two injected failures, no inherited consent.
+
+[Revocation cleanup regression](REVOCATION_REGRESSION.md): actual prior first cleanup fault left untracked references; corrected deny-first and explicit pending retry across apps, never restore revoked trust. No durable pending state.

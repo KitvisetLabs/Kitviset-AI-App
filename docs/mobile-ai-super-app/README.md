@@ -322,3 +322,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Consent rollback regression](prototypes/signed-revision-local-consent-v1/APPROVAL_REGRESSION.md): actual prior denied dependency leak corrected; exact before/after four failure controls + two positive retries; no mobile evidence.
 
 [Upgrade failure regression](prototypes/signed-revision-local-consent-v1/UPGRADE_REGRESSION.md): actual prior state-loss defect fixed for synchronous host fixture, 4 negative/2 positive controls; no durable or device proof.
+
+[Fail-closed revocation cleanup](prototypes/signed-revision-local-consent-v1/REVOCATION_REGRESSION.md): 4 negative/2 cleanup retry controls; pending cleanup host fixture only.

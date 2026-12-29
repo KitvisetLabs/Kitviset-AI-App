@@ -21,11 +21,17 @@ class Controller:
     def __init__(self,mods):
         self.insp,self.review,self.broker_mod,self.model_mod,self.stream=mods
         self.ledger=self.review.ReviewLedger(self.insp);self.broker=self.broker_mod.Broker()
-        self.models=self.model_mod.ModelManager();self.active={};self.calls=0
+        self.models=self.model_mod.ModelManager();self.active={};self.calls=0;self.pending_retire=set()
     def retire(self,package):
         if package not in self.active:return
         ident,_,_=self.active.pop(package)
-        self.broker.uninstall(ident);self.models.uninstall_client(ident)
+        self.pending_retire.add(ident)
+        self.retry_retire(ident)
+    def retry_retire(self,ident):
+        require(ident in self.pending_retire,"no pending retirement")
+        self.broker.uninstall(ident)
+        self.models.uninstall_client(ident)
+        self.pending_retire.remove(ident)
     def activate(self,raw,sig,payload,approved=False):
         require(approved is True,"no fixture activation approval")
         before_latest=dict(self.ledger.latest);before_active=dict(self.active)
@@ -69,8 +75,14 @@ class Controller:
             raise
     def revoke_key(self,kid,approved=False):
         self.ledger.revoke(kid,approved)
+        failures=[]
+        # Revocation takes effect first. A cleanup error must never restore trust
+        # or stop retirement of other affected identities.
         for p,(_,key,_) in list(self.active.items()):
-            if key==kid:self.retire(p)
+            if key==kid:
+                try:self.retire(p)
+                except Exception as e:failures.append(type(e).__name__)
+        return {"pending_retire":sorted(self.pending_retire),"cleanup_failures":failures}
     def call(self,pkg,ident,model_id,revision,remote=None):
         require(remote is None,"no remote fallback")
         active=self.active.get(pkg)
