@@ -1,0 +1,69 @@
+{
+  "evidence_class": "ACTUAL_HOST_RESTRICTED_GGUF_V3_PREFLIGHT",
+  "good": {
+    "tensor_count": 2,
+    "header_read_bytes": 174,
+    "aligned_data_offset": 192,
+    "tensor_payload_bytes": 160,
+    "alignment": 32
+  },
+  "fixture_bytes": 368,
+  "rows": [
+    {
+      "case": "normal",
+      "status": "preflight-only"
+    },
+    {
+      "case": "magic",
+      "status": "magic"
+    },
+    {
+      "case": "unsupported-version",
+      "status": "unsupported-version"
+    },
+    {
+      "case": "truncated",
+      "status": "truncated-header"
+    },
+    {
+      "case": "unknown-cap",
+      "status": "unknown-or-small-cap"
+    },
+    {
+      "case": "short-cap",
+      "status": "file-over-cap"
+    },
+    {
+      "case": "bad-alignment",
+      "status": "invalid-alignment"
+    },
+    {
+      "case": "overlap",
+      "status": "tensor-overlap"
+    },
+    {
+      "case": "unaligned",
+      "status": "tensor-size-or-alignment"
+    },
+    {
+      "case": "outside-file",
+      "status": "tensor-outside-file"
+    },
+    {
+      "case": "bad-block",
+      "status": "row-block-divisibility"
+    },
+    {
+      "case": "unsupported-type",
+      "status": "unsupported-tensor-type"
+    },
+    {
+      "case": "duplicate-tensor",
+      "status": "duplicate-tensor"
+    }
+  ],
+  "actual_qwen_model_bytes_read": 0,
+  "actual_model_runs": 0,
+  "native_devices": 0,
+  "general_gguf_loader": false
+}
