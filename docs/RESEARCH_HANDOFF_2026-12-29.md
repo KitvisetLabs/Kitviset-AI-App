@@ -185,3 +185,5 @@ Observed actual 52512433716 SQLite 3.46.1: logical deletion leaves raw markers; 
 Observed actual 52513168653 WAL old reader sees deleted history+receipt, checkpoint busy [1,4,0], after close retry scanned markers clear and unrelated beta retained. Need revoke/drain readers independent of SQL success; next stale restore tombstone. Native/device/quant unchanged.
 
 [Deletion restore tombstone](mobile-ai-super-app/prototypes/history-deletion-restore-v1/README.md) staged 48th host script, stale history resurrection vs volatile external-to-snapshot guard; actual secure native/quant remain open.
+
+Observed actual 52513770532 stale serialized restore resurrects old receipt; eleven guard controls including pending rollback deny, cleanup/recovery purge, beta retained, old ID deny/new ID allowed. Volatile set only, no secure durable/native/quant claim; next actual persistent anti-replay design and device gate.

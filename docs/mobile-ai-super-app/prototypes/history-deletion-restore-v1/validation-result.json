@@ -1,0 +1,58 @@
+{
+  "evidence_class": "HOST_VOLATILE_DELETION_TOMBSTONE_RESTORE_CONTROL",
+  "baseline": {
+    "prior_serialized_restore_resurrects_deleted_receipt": true
+  },
+  "rows": [
+    {
+      "mode": "unconfirmed deletion",
+      "result": "denied"
+    },
+    {
+      "mode": "unconfirmed old receipt remains",
+      "result": "confirmed"
+    },
+    {
+      "mode": "confirmed deletion injected cleanup fault",
+      "result": "cleanup-pending"
+    },
+    {
+      "mode": "guard denies pending deleted receipt",
+      "result": "not-confirmed"
+    },
+    {
+      "mode": "guard denies pending deleted ID retry",
+      "result": false
+    },
+    {
+      "mode": "cleanup retry",
+      "result": "logical-cleanup-complete"
+    },
+    {
+      "mode": "restore old serialized snapshot guarded",
+      "result": true
+    },
+    {
+      "mode": "old receipt purged after restore",
+      "result": "not-confirmed"
+    },
+    {
+      "mode": "unrelated beta same ID remains",
+      "result": "confirmed"
+    },
+    {
+      "mode": "deleted ID cannot be resurrected by retry",
+      "result": false
+    },
+    {
+      "mode": "new alpha request ID allowed",
+      "result": true
+    }
+  ],
+  "physical_devices": 0,
+  "real_user_data": 0,
+  "durable_anchor": false,
+  "complete_monotonic_restore_claim": false,
+  "forensic_erasure_claim": false,
+  "production_boundary_enforced": false
+}
