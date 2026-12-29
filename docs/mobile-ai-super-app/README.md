@@ -340,3 +340,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Signed route and local session composition](prototypes/signed-local-session-integration-v1/README.md) 2 accepted/6 denied, actual prior guard modules and mock session; no real app/model/device.
 
 [Digest-only route guard](prototypes/signed-local-session-integration-v1/DIGEST_GUARD_REGRESSION.md) two accepted/two corruption denies, guard direct fixture measured duplicate hash removed; no actual mobile resource result.
+
+[Cooperative worker cancellation fixture](prototypes/cooperative-worker-session-v1/README.md) reproduced concurrent old Session close fault; 2 positive/3 negative deterministic thread controls, no native stop/device proof.

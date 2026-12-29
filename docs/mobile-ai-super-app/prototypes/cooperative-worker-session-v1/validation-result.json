@@ -1,0 +1,24 @@
+{
+  "evidence_class": "HOST_DETERMINISTIC_THREAD_CANCELLATION_FIXTURE_ONLY",
+  "baseline": {
+    "concurrent_close_errors": [
+      "ValueError",
+      "ValueError"
+    ],
+    "state_after": "faulted",
+    "partial_after": 1,
+    "history_after": 0
+  },
+  "positive": [
+    "worker owns cleanup and discards late fragment",
+    "normal worker bounded completion"
+  ],
+  "negative": [
+    "restart while cancel pending",
+    "unload while cancel pending",
+    "revocation during blocked next rejects late history"
+  ],
+  "actual_generated_tokens": 0,
+  "physical_devices": 0,
+  "native_runtime_cancel_guarantee": false
+}
