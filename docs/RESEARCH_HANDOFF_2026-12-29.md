@@ -1,0 +1,19 @@
+# Research continuity handoff — 2026-12-29
+
+- Scope: Kitviset-AI-App; maintenance task CI-APACHE-20261229; repository operations.
+- Status: documentation and deterministic CI guard repair, not scientific/engineering validation; next research task open.
+- Input: [prior canonical main](https://github.com/KitvisetLabs/Kitviset-AI-App/commit/25af4eb1451b56c053fe5d2eff9f9c48b77208c2), existing [Apache-2.0 adoption](https://github.com/KitvisetLabs/Kitviset-AI-App/commit/27daae08591aee8b34622d426481c6477cc598d0), [prior MITNC-1.1](https://github.com/KitvisetLabs/Kitviset-AI-App/commit/f69b07b3675588b3679e038d96c9a363b964e46f); no private source or paid action. Root LICENSE unchanged.
+- Changed: `scripts/open_source_guard.py`, `.github/workflows/open-source-records.yml`, `LICENSE-MIGRATION-PROPOSAL.md`, `OPEN_SOURCE_PRINCIPLES.md`, `NOTICE`, `docs/OPEN_SOURCE_PROTECTION_SYSTEM.md`, README pointer and this handoff. The provenance and third-party inventory remain templates, not audited.
+- Baseline: obsolete guard required MITNC-1.1 in the root LICENSE, despite Apache adoption. Corrected current/historical distinctions, project NOTICE heading, workflow reference and record checks; preserve historical links and existing grants.
+- Reproduce: from repository root, run `python scripts/open_source_guard.py --self-test`; expected positive baseline plus deliberate missing-record/marker, tampered-license and wrong-NOTICE tests. Review GitHub Actions for this particular commit. The guard is only a documentation-integrity gate; passing does not certify ownership, legal compliance, or full provenance. Historical records are linked by SHA; this handoff's own main SHA is obtained with `git log -1 --format=%H -- docs/RESEARCH_HANDOFF_2026-12-29.md`.
+- Open blocker: complete component/source inventory and rights review before any release claims; preserve unknown values and third-party terms.
+
+## Next independent research task (offline mobile MVP feasibility)
+- Start at [MVP spec](mobile-ai-super-app/mvp-spec.md), [device compatibility matrix](mobile-ai-super-app/device-compatibility-matrix.md), and [development plan](mobile-ai-super-app/development-plan.md).
+- Hypothesis: an installable local text-runtime adapter on one named Android device can return useful text without any network inference request. Verify iOS feasibility early without claiming platform equivalence.
+- Next action: inventory actual test devices and identify a model artifact with pinned revision/hash, verified license, format and quantization; use the documented runtime candidates as research inputs, not an endorsement. Write an offline protocol with fixed public/synthetic prompt, settings, airplane-mode/network inspection, load time, first token, throughput, peak memory and cancellation; verify generation and local history deletion without data disclosure.
+- Deliverable: device/runtime/model manifest, exact build/run instructions, anonymized benchmark and network evidence, explicit failures and unsupported combos; gate on all applicable [MVP acceptance criteria](mobile-ai-super-app/mvp-spec.md#4-user-acceptance-criteria). No mobile runtime/device has been tested in this maintenance change.
+- Blockers: physical device availability, model/runtime licensing and OS compatibility. No purchases, cloud fallback, public store release or deployment until authorized and verified.
+
+## Continuation instructions
+A new contributor/AI agent should fetch current main, read README and linked canonical entrypoints, inspect CI and prior work, choose the bounded next task, record the actual method and result with provenance and limits, then publish a small traceable commit with explicit next action. Do not treat unexecuted protocols, synthetic examples or passing policy CI as empirical findings.
