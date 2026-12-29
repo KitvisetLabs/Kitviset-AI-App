@@ -1,0 +1,98 @@
+{
+  "evidence_class": "HOST_OWNER_TRANSACTION_QUEUE_ACK_RECONCILIATION",
+  "rows": [
+    {
+      "mode": "normal",
+      "worker_status": "accepted",
+      "history_receipts": [
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "committed but reply lost",
+      "worker_status": "unknown",
+      "history_receipts": [
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "idempotent reconciliation",
+      "worker_status": "accepted",
+      "history_receipts": [
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "changed payload retry",
+      "worker_status": "denied-by-transaction",
+      "history_receipts": [
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "unserviced timeout unknown",
+      "worker_status": "unknown",
+      "history_receipts": [
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "cancel before service",
+      "worker_status": "denied-before-transaction",
+      "history_receipts": [
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "injected rollback",
+      "worker_status": "denied-by-transaction",
+      "history_receipts": [
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "retry after rollback",
+      "worker_status": "accepted",
+      "history_receipts": [
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "queue full",
+      "worker_status": "not-submitted",
+      "history_receipts": [
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "revoked before service",
+      "worker_status": "denied-by-transaction",
+      "history_receipts": [
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "revoked reconciliation",
+      "worker_status": "denied-by-transaction",
+      "history_receipts": [
+        3,
+        3
+      ]
+    }
+  ],
+  "actual_generated_tokens": 0,
+  "physical_devices": 0,
+  "durable_filesystem": false,
+  "atomic_concurrent_cancel_after_service_start": false,
+  "full_worker_session_integrated": false
+}

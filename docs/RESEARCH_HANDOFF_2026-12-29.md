@@ -109,3 +109,5 @@ Observed actual run 52498655859 success, 4 positive/5 denied; raw JSON retained.
 
 ## 17:20 TH
 [Owner transaction queue](mobile-ai-super-app/prototypes/owner-transaction-queue-v1/README.md) staged 31st host script, transaction vs acknowledgement distinction; full worker/native P0/quant scope remain open.
+
+Observed actual run 52500049179 success, raw JSON retained; 11 queue scenarios, actual committed-but-unknown vs unserviced unknown, exact retry no duplicate. Full WorkerSession composition next; native and quant scope unchanged.
