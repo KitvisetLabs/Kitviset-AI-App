@@ -1,0 +1,37 @@
+{
+  "baseline": {
+    "baseline_higher_epoch_stale_authorized": true
+  },
+  "corrected": {
+    "evidence_class": "HOST_CONTENT_MONOTONICITY_ANCHOR_REGRESSION",
+    "negative": [
+      "higher epoch stale content removes known tombstone",
+      "mismatched internal epoch",
+      "revoked client missing pending"
+    ],
+    "positive": [
+      "prior checkpoint still valid after invalid proposals",
+      "valid higher epoch cleanup retains tombstone"
+    ],
+    "physical_devices": 0,
+    "actual_trusted_storage": false
+  },
+  "original_reexecuted": {
+    "evidence_class": "HOST_EXTERNAL_ANCHOR_REPLAY_COUNTEREXAMPLE_AND_FIXTURE",
+    "baseline_unanchored_stale_image_authorized": true,
+    "positive": [
+      "latest checkpoint preserves revocation and pending",
+      "latest cleanup checkpoint preserves tombstone"
+    ],
+    "negative": [
+      "stale pre-revocation image",
+      "tampered latest image",
+      "unapproved anchor update",
+      "same epoch substitution",
+      "previous revoked but stale pending image"
+    ],
+    "actual_trusted_storage": false,
+    "physical_devices": 0,
+    "actual_process_restart": false
+  }
+}

@@ -21,16 +21,33 @@ def checkpoint(j):
 def restore_unanchored(journal,raw):
     db=sqlite3.connect(":memory:");db.deserialize(raw);return journal.Journal(db)
 class Anchor:
-    def __init__(self,journal):self.latest=None;self.journal=journal
+    def __init__(self,journal):self.latest=None;self.journal=journal;self.revoked=set()
     def accept(self,epoch,raw,approved=False):
         require(approved is True and type(epoch) is int and epoch>0,"checkpoint approval")
         require(self.latest is None or epoch>self.latest[0],"anchor rollback/equivocation")
-        self.latest=(epoch,hashlib.sha256(raw).hexdigest())
+        j,revoked=self.inspect(epoch,raw)
+        j.db.close()
+        self.latest=(epoch,hashlib.sha256(raw).hexdigest());self.revoked=revoked
+    def inspect(self,epoch,raw):
+        # Bounded fixture image only; production needs authenticated storage.
+        require(type(raw) is bytes and len(raw)<=1048576,"image bounds")
+        j=restore_unanchored(self.journal,raw)
+        try:
+            require(j.db.execute("SELECT epoch FROM checkpoint_meta").fetchall()==[(epoch,)],"internal epoch mismatch")
+            require(j.db.execute("PRAGMA integrity_check").fetchone()[0]=="ok","integrity")
+            require(j.db.execute("PRAGMA foreign_key_check").fetchall()==[],"foreign keys")
+            revoked={r[0] for r in j.db.execute("SELECT key_id FROM key_revoked")}
+            require(self.revoked<=revoked,"known tombstone removed")
+            inconsistent=j.db.execute("""SELECT client FROM client_key WHERE key_id IN (SELECT key_id FROM key_revoked)
+                EXCEPT SELECT client FROM pending_retire""").fetchall()
+            require(not inconsistent,"revoked client missing retirement")
+            return j,revoked
+        except Exception:
+            j.db.close();raise
     def restore(self,epoch,raw):
         require(self.latest==(epoch,hashlib.sha256(raw).hexdigest()),"checkpoint stale or modified")
-        j=restore_unanchored(self.journal,raw)
-        require(j.db.execute("SELECT epoch FROM checkpoint_meta").fetchone()[0]==epoch,"internal epoch mismatch")
-        require(j.db.execute("PRAGMA integrity_check").fetchone()[0]=="ok","integrity")
+        j,revoked=self.inspect(epoch,raw)
+        require(revoked==self.revoked,"checkpoint tombstone mismatch")
         return j
 def packet(mods):
     journal,manager=mods;m=manager.ModelManager();data=b"synthetic checkpoint";digest=hashlib.sha256(data).hexdigest()

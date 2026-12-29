@@ -67,3 +67,6 @@ The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing
 [Revocation journal image restore](mobile-ai-super-app/prototypes/revocation-journal-restore-v1/README.md) 3 positive/4 negative, tombstone and pending cleanup persist across new in-memory connection from serialized DB; actual durable file/process, trusted antirollback and concurrency remain open. Host CI includes 15th script. Physical local P0 and quant clarification separately blocked.
 
 [Supplemental checkpoint anti-replay fixture](mobile-ai-super-app/prototypes/revocation-checkpoint-anchor-v1/README.md) actual stale pre-revocation image authorizes without anchor; external synthetic epoch+digest gate 2 accepted/5 rejects. Host CI includes 16th script. Secure durable anchor, actual process/device and concurrent recovery unresolved; quant unchanged.
+
+## 16:10 TH cycle
+[Content monotonicity regression](mobile-ai-super-app/prototypes/revocation-checkpoint-anchor-v1/CONTENT_REGRESSION.md) actual prior higher-epoch stale image authorizes; corrected internal epoch/integrity, known tombstone superset and pending consistency before anchor advance. 3 negative/2 positives, prior test retained and host CI includes new regression. Secure durable anchor/device P0 open, quant clarification pending.
