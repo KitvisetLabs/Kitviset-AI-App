@@ -1,0 +1,3 @@
+# Generation/reference closure idempotence — 2026-12-30 ICT
+
+Research owner: Kanutsanan Pongpanna. Actual anonymous map and duplicate fd, SQLite composite generation/reference IDs, both closure orders, duplicate/stale/wrong ID denied; generation3 independent, unknown refs hold candidate even after known closes. No actual release, protected freshness or native capacity. [Prior reference identity](../gguf-reference-idempotence-v1/README.md), CPython/PSF3.12.16 [sqlite3](https://docs.python.org/3.12/library/sqlite3.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](../../../ABHIDHAMMA_RESEARCH_BRIDGE.md): PT composite identity, YA replay/order, DS unknown hold. [Runner](closure.py). Actual CI pending.
