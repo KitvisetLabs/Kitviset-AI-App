@@ -19,24 +19,37 @@ def require(ok,msg):
 class OwnerGate:
     def __init__(self,verify,timeout=.2):
         self.owner=threading.get_ident();self.verify=verify;self.timeout=timeout
-        self.requests=queue.Queue(maxsize=1);self.verified=0
+        self.requests=queue.Queue(maxsize=1);self.verified=0;self.epoch=0;self.epoch_lock=threading.Lock()
     def check(self):
         self.verified+=1
         try:return self.verify() is True
         except Exception:return False
+    def invalidate(self):
+        require(threading.get_ident()==self.owner,"not owner")
+        with self.epoch_lock:self.epoch+=1
     def __call__(self):
         if threading.get_ident()==self.owner:return self.check()
         done=threading.Event();abandoned=threading.Event();box=[]
-        try:self.requests.put_nowait((done,abandoned,box))
+        with self.epoch_lock:stamp=self.epoch
+        try:self.requests.put_nowait((done,abandoned,box,stamp))
         except queue.Full:return False
         if not done.wait(self.timeout):abandoned.set();return False
-        return bool(box and box[0])
+        with self.epoch_lock:
+            return bool(box and box[0]==(self.epoch,True) and stamp==self.epoch)
+    def publish(self,request,allowed):
+        require(threading.get_ident()==self.owner,"not owner")
+        done,abandoned,box,stamp=request
+        with self.epoch_lock:
+            if not abandoned.is_set() and stamp==self.epoch:box.append((stamp,bool(allowed)))
+        done.set()
     def service(self,timeout=.02):
         require(threading.get_ident()==self.owner,"not owner")
-        try:done,abandoned,box=self.requests.get(timeout=timeout)
+        try:request=self.requests.get(timeout=timeout)
         except queue.Empty:return
-        if not abandoned.is_set():box.append(self.check())
-        done.set()
+        done,abandoned,box,stamp=request
+        with self.epoch_lock:current=stamp==self.epoch
+        allowed=self.check() if current and not abandoned.is_set() else False
+        self.publish(request,allowed)
 def setup(controller,mods):
     c=controller.Controller(mods);i=c.insp;key=i.Ed25519PrivateKey.from_private_bytes(bytes(range(32)))
     c.ledger.trust("one","fixture publisher",key.public_key(),True)
@@ -68,7 +81,7 @@ def packet(controller,worker,mods):
     neg=["direct cross-thread SQLite access rejected"]
     c,data,digest,verify=setup(controller,mods);gate=OwnerGate(verify);adapter=worker.BlockingAdapter()
     s=worker.WorkerSession(adapter,gate);s.load(data,digest,"fixture-local");s.start("fixture revoked",1)
-    pump(gate,adapter.entered.is_set);c.revoke_key("one",True);adapter.release.set()
+    pump(gate,adapter.entered.is_set);gate.invalidate();c.revoke_key("one",True);adapter.release.set()
     pump(gate,lambda:s.wait(0));require(not s.history and s.state=="ready","revocation late history")
     neg.append("owner revocation blocks late worker fragment")
     c,data,digest,verify=setup(controller,mods);gate=OwnerGate(verify,.05);s=worker.WorkerSession(worker.ImmediateAdapter(),gate)

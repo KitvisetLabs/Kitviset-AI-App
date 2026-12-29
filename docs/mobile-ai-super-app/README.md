@@ -346,3 +346,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Worker cleanup boundary](prototypes/cooperative-worker-session-v1/CLEANUP_REGRESSION.md): cancellation/revocation during close, injected fault prevents history; 1 positive and 4 negatives.
 
 [Owner-thread authorization rendezvous](prototypes/owner-thread-route-gate-v1/README.md): actual cross-thread SQLite rejection, 1 positive/3 negative bounded queue controls, host only.
+
+[Owner reply epoch regression](prototypes/owner-thread-route-gate-v1/EPOCH_REGRESSION.md) reproduced stale reply after revoke, explicit epoch fence 2 negative/1 positive; actual atomic dispatch not proven.

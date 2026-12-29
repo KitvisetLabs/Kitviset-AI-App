@@ -90,3 +90,5 @@ The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing
 
 ## 16:50 TH
 [Owner-thread gate fixture](mobile-ai-super-app/prototypes/owner-thread-route-gate-v1/README.md) direct cross-thread SQL rejects, owner-mediated bool route succeeds, revoked/timeout deny, 1 positive/3 negative. 25th host test. Actual owner event loop, async OS/device P0 and quant clarification open.
+
+[Supplemental delayed-reply regression](mobile-ai-super-app/prototypes/owner-thread-route-gate-v1/EPOCH_REGRESSION.md) actual stale authorization true after prior revoke; explicit owner invalidation and request/publish/consume epoch check, 2 denies/1 positive, previous suite passed. CI 26th script. Native atomic dispatch, every relevant event integration and physical P0 open; quant unchanged.

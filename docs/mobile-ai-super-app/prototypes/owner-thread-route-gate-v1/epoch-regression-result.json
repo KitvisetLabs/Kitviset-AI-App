@@ -1,0 +1,33 @@
+{
+  "baseline": {
+    "baseline_stale_true_after_revocation": true
+  },
+  "corrected": {
+    "evidence_class": "HOST_EPOCH_FENCED_REPLY_FIXTURE",
+    "positive": [
+      "current epoch approved reply"
+    ],
+    "negative": [
+      "old check published after explicit invalidation",
+      "already assembled reply consumed after invalidation"
+    ],
+    "physical_devices": 0,
+    "actual_generated_tokens": 0,
+    "atomic_dispatch_guarantee": false
+  },
+  "original_reexecuted": {
+    "evidence_class": "HOST_OWNER_THREAD_AUTHORIZATION_RENDEZVOUS_FIXTURE",
+    "positive": [
+      "owner verifies local route for worker"
+    ],
+    "negative": [
+      "direct cross-thread SQLite access rejected",
+      "owner revocation blocks late worker fragment",
+      "timeout denies and stale request not evaluated"
+    ],
+    "physical_devices": 0,
+    "actual_generated_tokens": 0,
+    "native_runtime": false,
+    "threadsafe_database_claim": false
+  }
+}
