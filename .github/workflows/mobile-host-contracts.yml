@@ -120,6 +120,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-sparse-copy-budget-v1/copy_budget.py
           python docs/mobile-ai-super-app/prototypes/gguf-install-retained-quota-v1/install.py
           python docs/mobile-ai-super-app/prototypes/gguf-install-inode-accounting-v1/accounting.py
+          python docs/mobile-ai-super-app/prototypes/gguf-same-partition-quota-v1/quota.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

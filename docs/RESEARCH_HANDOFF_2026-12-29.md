@@ -322,3 +322,6 @@ Observed actual52544254794 sparse copy all84 host scripts: source and destinatio
 Observed actual52545611115 5 retained quota cases all85. [Inode accounting](mobile-ai-super-app/prototypes/gguf-install-inode-accounting-v1/README.md) staged 86th script, alias vs independent copy, no native/quant.
 
 Observed actual52545952797 inode accounting all86 host scripts. Base old+new unique logical25,166,688B, allocated16,785,408B. Hard-link alias path sum41,944,336B but same two unique inodes/logical25,166,688/allocated16,785,408; separate same-byte copy has three unique inodes/logical41,944,336/allocated33,566,720, exceeds cap; alias unlink preserves target and old digest. Host filesystem-specific, no native capacity/model/quant claim.
+
+## 22:00 TH
+[Same-partition retained quota](mobile-ai-super-app/prototypes/gguf-same-partition-quota-v1/README.md) staged 87th host script, source+old+stage, no native/quant.
