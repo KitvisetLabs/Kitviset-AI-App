@@ -102,3 +102,5 @@ The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing
 [Worker-owner history composition](mobile-ai-super-app/prototypes/owner-worker-history-v1/README.md) staged 29th host test; inspect exact CI output before recording results. P0 device/quant clarification remain open.
 
 Observed actual run 52498317350 successful; [raw JSON](mobile-ai-super-app/prototypes/owner-worker-history-v1/validation-result.json) retained, 1 allowed/3 denied. Next durable owner transaction and rollback/recovery, physical P0 and quant clarification still pending.
+
+[Owner SQLite transaction](mobile-ai-super-app/prototypes/owner-history-transaction-v1/README.md) staged 30th script; await actual CI; queue/secure durable storage, P0 and quant open.

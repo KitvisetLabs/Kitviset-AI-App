@@ -63,6 +63,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/owner-mutation-epoch-v1/coordinator.py
           python docs/mobile-ai-super-app/prototypes/owner-history-commit-v1/commit_gate.py
           python docs/mobile-ai-super-app/prototypes/owner-worker-history-v1/composition.py
+          python docs/mobile-ai-super-app/prototypes/owner-history-transaction-v1/transaction.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

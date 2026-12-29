@@ -354,3 +354,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Owner history commit fixture](prototypes/owner-history-commit-v1/README.md): actual check-then-append stale race pattern, 1 accepted/3 denied owner commit, no durable storage.
 
 [Worker-owner history composition](prototypes/owner-worker-history-v1/README.md): actual worker race reproduced; one accepted and three denied commits, 29 host tests passed.
+
+[Owner SQLite history receipt transaction](prototypes/owner-history-transaction-v1/README.md): staged in-memory transaction and retry controls; CI pending.
