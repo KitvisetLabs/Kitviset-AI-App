@@ -1,0 +1,32 @@
+{
+  "evidence_class": "HOST_WORKER_OWNER_HISTORY_COMPOSITION",
+  "baseline": {
+    "actual_prior_worker_commits_after_final_permission_then_revocation": true
+  },
+  "rows": [
+    {
+      "mode": "allowed",
+      "owner_history_entries": 1,
+      "worker_history_entries": 0
+    },
+    {
+      "mode": "revoked",
+      "owner_history_entries": 0,
+      "worker_history_entries": 0
+    },
+    {
+      "mode": "cancelled",
+      "owner_history_entries": 0,
+      "worker_history_entries": 0
+    },
+    {
+      "mode": "timeout",
+      "owner_history_entries": 0,
+      "worker_history_entries": 0
+    }
+  ],
+  "physical_devices": 0,
+  "actual_generated_tokens": 0,
+  "durable_history": false,
+  "native_thread_guarantee": false
+}
