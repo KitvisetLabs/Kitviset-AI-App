@@ -1,0 +1,16 @@
+{
+  "evidence_class": "HOST_WORKER_CLEANUP_COMMIT_BOUNDARY_FIXTURE",
+  "positive": [
+    "history only after cleanup and consent"
+  ],
+  "negative": [
+    "cancel during close prevents history",
+    "revoke during close prevents history",
+    "close fault prevents history",
+    "faulted worker cannot restart"
+  ],
+  "actual_generated_tokens": 0,
+  "physical_devices": 0,
+  "durable_history": false,
+  "native_cancel_guarantee": false
+}
