@@ -152,6 +152,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-concurrent-release-retry-v1/retry_threads.py
           python docs/mobile-ai-super-app/prototypes/gguf-revoke-retry-order-v1/revoke.py
           python docs/mobile-ai-super-app/prototypes/gguf-release-receipt-content-binding-v1/binding.py
+          python docs/mobile-ai-super-app/prototypes/gguf-receipt-archive-pin-v1/pin.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
