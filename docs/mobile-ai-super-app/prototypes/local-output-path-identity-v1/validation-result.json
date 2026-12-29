@@ -1,0 +1,43 @@
+{
+  "evidence_class": "ACTUAL_HOST_LOCAL_OUTPUT_PATH_IDENTITY_CONTROL",
+  "bytes": 4112,
+  "expected_sha256": "03455357696bb5e1766e013aaea27e2a743225a91e8602dc47afac3582c1c03c",
+  "rows": [
+    {
+      "case": "normal",
+      "status": "host-check-passed",
+      "transient_read": null
+    },
+    {
+      "case": "replace-other",
+      "status": "blocked-path-identity",
+      "transient_read": null
+    },
+    {
+      "case": "replace-identical",
+      "status": "blocked-path-identity",
+      "transient_read": null
+    },
+    {
+      "case": "symlink",
+      "status": "blocked-open",
+      "transient_read": null
+    },
+    {
+      "case": "mutate-in-place",
+      "status": "blocked-final-digest",
+      "transient_read": null
+    },
+    {
+      "case": "mutate-restore",
+      "status": "host-check-passed",
+      "transient_read": "6eadb891b36be0eccb4764814edcf36c66a0b590c9a3257f976c1ed38837f263"
+    }
+  ],
+  "actual_concurrent_process_race": false,
+  "deterministic_interposition": true,
+  "continuous_immutability_proven": false,
+  "native_devices": 0,
+  "actual_crash_durability": false,
+  "real_user_data": 0
+}
