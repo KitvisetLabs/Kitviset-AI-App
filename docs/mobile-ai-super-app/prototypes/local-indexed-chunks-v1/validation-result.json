@@ -1,0 +1,92 @@
+{
+  "evidence_class": "ACTUAL_HOST_LOCAL_INDEXED_CHUNK_COMMITMENT",
+  "manifest_sha256": "6124915599ae67449a41cdc4b0fdadd0c2e98ec6eadd2d7ba35efa93a9e2058a",
+  "whole_sha256": "03455357696bb5e1766e013aaea27e2a743225a91e8602dc47afac3582c1c03c",
+  "whole_bytes": 4112,
+  "chunk_count": 33,
+  "chunk_cap_bytes": 128,
+  "rows": [
+    {
+      "case": "normal",
+      "status": "whole-task-verified",
+      "verified_chunks": 33,
+      "whole_task_accepted": true
+    },
+    {
+      "case": "missing-last",
+      "status": "incomplete-chunks",
+      "verified_chunks": 32,
+      "whole_task_accepted": false
+    },
+    {
+      "case": "duplicate",
+      "status": "blocked-index",
+      "verified_chunks": 1,
+      "whole_task_accepted": false
+    },
+    {
+      "case": "reordered",
+      "status": "blocked-index",
+      "verified_chunks": 0,
+      "whole_task_accepted": false
+    },
+    {
+      "case": "wrong-bytes",
+      "status": "blocked-chunk",
+      "verified_chunks": 0,
+      "whole_task_accepted": false
+    },
+    {
+      "case": "wrong-length",
+      "status": "blocked-chunk",
+      "verified_chunks": 0,
+      "whole_task_accepted": false
+    },
+    {
+      "case": "wrong-index",
+      "status": "blocked-index",
+      "verified_chunks": 0,
+      "whole_task_accepted": false
+    },
+    {
+      "case": "unknown-cap",
+      "status": "blocked-cap",
+      "verified_chunks": 0,
+      "whole_task_accepted": false
+    },
+    {
+      "case": "cap-too-small",
+      "status": "blocked-cap",
+      "verified_chunks": 0,
+      "whole_task_accepted": false
+    },
+    {
+      "case": "wrong-scope",
+      "status": "blocked-scope",
+      "verified_chunks": 0,
+      "whole_task_accepted": false
+    },
+    {
+      "case": "wrong-manifest-pin",
+      "status": "blocked-manifest",
+      "verified_chunks": 0,
+      "whole_task_accepted": false
+    },
+    {
+      "case": "unknown-manifest-pin",
+      "status": "blocked-manifest",
+      "verified_chunks": 0,
+      "whole_task_accepted": false
+    },
+    {
+      "case": "all-chunks-valid-wrong-whole",
+      "status": "blocked-whole",
+      "verified_chunks": 33,
+      "whole_task_accepted": false
+    }
+  ],
+  "trusted_manifest_fixture_only": true,
+  "native_devices": 0,
+  "actual_peak_memory": null,
+  "actual_model_runs": 0
+}

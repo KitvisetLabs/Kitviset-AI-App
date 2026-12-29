@@ -241,3 +241,5 @@ Observed actual52524786908 nine local consumed-byte cases, all62 host scripts; n
 
 ## 20:00 TH
 [Local indexed chunks](mobile-ai-super-app/prototypes/local-indexed-chunks-v1/README.md) staged 63rd host script, whole receipt separate, no native/quant.
+
+Observed actual52526098426 13 indexed controls all63. [Private indexed staging](mobile-ai-super-app/prototypes/local-indexed-chunk-staging-v1/README.md) staged 64th host script, no native/quant.
