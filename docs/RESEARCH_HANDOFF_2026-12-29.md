@@ -47,3 +47,5 @@ See [canonical scope audit](RESEARCH_SCOPE_AUDIT_2026-12-29.md). The root README
 
 ## 15:30 TH research packet
 [Signed declarative manifest inspection](mobile-ai-super-app/prototypes/signed-mini-app-inspection-v1/README.md) actual Ed25519 verification on synthetic public test seed, 2 accepts/11 rejects; no execution, installation, real key or OS device. Next real trust lifecycle and OS enforcement after physical P0. Quant unchanged.
+
+[Supplemental signed review trust lifecycle](mobile-ai-super-app/prototypes/signed-review-trust-v1/README.md) 4 valid/10 rejected, downgrade, revoked key and signature≠consent; next persistent trust recovery, actual user consent and device sandbox after P0. Quant unchanged.

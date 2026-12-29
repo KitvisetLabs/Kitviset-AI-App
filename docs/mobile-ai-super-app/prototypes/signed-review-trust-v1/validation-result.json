@@ -1,0 +1,24 @@
+{
+  "evidence_class": "HOST_SIGNED_REVIEW_TRUST_LIFECYCLE_FIXTURE_ONLY",
+  "positive": [
+    "first inspection",
+    "same immutable review idempotent",
+    "newer signed version",
+    "approved replacement key newer revision"
+  ],
+  "negative_rejected": [
+    "trust without approval",
+    "same version capability change",
+    "version ambiguity",
+    "older signed version",
+    "revoke without approval",
+    "revoked publisher key",
+    "revoked key cannot be re-added",
+    "unapproved replacement key",
+    "different trusted publisher package takeover",
+    "signed review not user grant"
+  ],
+  "production_keys_used": 0,
+  "actual_apps_installed": 0,
+  "physical_devices": 0
+}
