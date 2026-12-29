@@ -1,0 +1,40 @@
+{
+  "evidence_class": "ACTUAL_HOST_LOCAL_NO_REPLACE_OUTPUT_PUBLICATION",
+  "rows": [
+    {
+      "case": "normal",
+      "status": "published-and-dir-fsync-host",
+      "pending_exists": false,
+      "accepted_exists": true
+    },
+    {
+      "case": "destination-exists",
+      "status": "denied-destination-exists",
+      "pending_exists": false,
+      "accepted_exists": true
+    },
+    {
+      "case": "write-interrupted",
+      "status": "denied-write-interruption",
+      "pending_exists": false,
+      "accepted_exists": false
+    },
+    {
+      "case": "corrupt-stage",
+      "status": "denied-integrity",
+      "pending_exists": false,
+      "accepted_exists": false
+    },
+    {
+      "case": "final-revoked",
+      "status": "denied-final-permission",
+      "pending_exists": false,
+      "accepted_exists": false
+    }
+  ],
+  "actual_directory_fsync": true,
+  "actual_crash_durability": false,
+  "native_devices": 0,
+  "real_user_data": 0,
+  "production_permission_enforced": false
+}

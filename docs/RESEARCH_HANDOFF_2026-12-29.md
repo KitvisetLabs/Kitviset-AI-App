@@ -222,3 +222,5 @@ Observed actual 52519839683 nine local synthetic stream cases, all56 host script
 [Local file output sink](mobile-ai-super-app/prototypes/local-output-sink-v1/README.md) staged 57th host script, real host footprint/sink, final revocation, no native/device/quant evidence.
 
 Observed actual52521122643 nine isolated host measurements, all57 scripts. [No-replace publication](mobile-ai-super-app/prototypes/local-output-publication-v1/README.md) staged 58th script, no real data or native/quant evidence.
+
+Observed actual52521446010 five local publication controls, all58 host scripts: normal hard-link and directory fsync, existing destination preserved, incomplete/corrupt/revoked no target, pending removed. No actual crash or native permission. Current prototype broad OSError label is not safe for post-link fsync failure; publication can be visible while durability uncertain, must distinguish and test next, do not retry blindly.
