@@ -236,3 +236,5 @@ Observed actual52523065019 eight scoped local cases, all60 host scripts: matchin
 [Local output path identity](mobile-ai-super-app/prototypes/local-output-path-identity-v1/README.md) staged 61st host script, endpoint mutation limits, no native or quant.
 
 Observed actual52524500934 six path controls all61; endpoint counterexample. [Consumer-private bytes](mobile-ai-super-app/prototypes/local-consumed-bytes-v1/README.md) staged 62nd host script, no actual native capacity or quant.
+
+Observed actual52524786908 nine local consumed-byte cases, all62 host scripts; normal and post-copy mutation deliver same4112 exact bytes, seven adverse cases deliver zero including restored source after wrong consumed bytes, unknown/short cap, oversize, wrong scope, missing record and no owner fixture. No actual native owner or peak memory proof, quant unchanged.

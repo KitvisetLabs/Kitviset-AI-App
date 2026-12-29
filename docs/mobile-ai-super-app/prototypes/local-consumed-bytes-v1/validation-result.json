@@ -1,0 +1,67 @@
+{
+  "evidence_class": "ACTUAL_HOST_LOCAL_CONSUMED_BYTES_GATE",
+  "rows": [
+    {
+      "case": "normal",
+      "status": "verified-private-bytes",
+      "delivered_bytes": 4112,
+      "delivered_sha256": "03455357696bb5e1766e013aaea27e2a743225a91e8602dc47afac3582c1c03c"
+    },
+    {
+      "case": "wrong-scope",
+      "status": "blocked-scope",
+      "delivered_bytes": 0,
+      "delivered_sha256": null
+    },
+    {
+      "case": "unknown-record",
+      "status": "blocked-no-record",
+      "delivered_bytes": 0,
+      "delivered_sha256": null
+    },
+    {
+      "case": "unknown-cap",
+      "status": "blocked-unknown-cap",
+      "delivered_bytes": 0,
+      "delivered_sha256": null
+    },
+    {
+      "case": "short-cap",
+      "status": "blocked-cap",
+      "delivered_bytes": 0,
+      "delivered_sha256": null
+    },
+    {
+      "case": "oversize-source",
+      "status": "blocked-cap",
+      "delivered_bytes": 0,
+      "delivered_sha256": null
+    },
+    {
+      "case": "mutate-during-copy",
+      "status": "blocked-consumed-bytes",
+      "delivered_bytes": 0,
+      "delivered_sha256": null
+    },
+    {
+      "case": "mutate-after-copy",
+      "status": "verified-private-bytes",
+      "delivered_bytes": 4112,
+      "delivered_sha256": "03455357696bb5e1766e013aaea27e2a743225a91e8602dc47afac3582c1c03c"
+    },
+    {
+      "case": "no-owner",
+      "status": "blocked-owner",
+      "delivered_bytes": 0,
+      "delivered_sha256": null
+    }
+  ],
+  "fixture_bytes": 4112,
+  "cap_bytes": 4112,
+  "actual_peak_memory": null,
+  "continuous_source_immutability": false,
+  "native_devices": 0,
+  "real_user_data": 0,
+  "actual_concurrent_process_race": false,
+  "trusted_scope_fixture_only": true
+}

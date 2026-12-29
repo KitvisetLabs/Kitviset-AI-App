@@ -406,3 +406,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Actual host local sink](prototypes/local-output-sink-v1/README.md) nine subprocess resource observations all57; [no-replace publication](prototypes/local-output-publication-v1/README.md) five controls all58 scripts. Post-link fsync uncertainty remains open; no crash/native permission or model proof.
 
 [Post-link sync uncertainty](prototypes/local-output-sync-uncertainty-v1/README.md) actual three states all59 scripts, visible but unconfirmed; [scope-bound local reconciliation](prototypes/local-output-reconciliation-v1/README.md) actual eight cases all60 scripts. Research owner: Kanutsanan Pongpanna. No native owner or power-loss proof.
+
+[Local path identity](prototypes/local-output-path-identity-v1/README.md) actual six interposition cases all61 scripts; [bounded consumer-private bytes](prototypes/local-consumed-bytes-v1/README.md) actual nine cases all62 scripts, no native capacity/permission proof. Research owner: Kanutsanan Pongpanna.
