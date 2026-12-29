@@ -400,3 +400,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Journal/head ordering](prototypes/history-anchor-ordering-v1/README.md) actual six host states/three recovery controls all51 scripts; [strict journal shape](prototypes/history-journal-shape-v1/README.md) actual 12 host criteria including authenticated Boolean seq rejection, all52 scripts. No native secure freshness or physical device proof.
 
 [Explicit uncertain-history reset](prototypes/history-reset-epoch-v1/README.md) actual eight synthetic owner/epoch controls all53 scripts; [local accepted-task resource gate](prototypes/local-accepted-task-budget-v1/README.md) actual eight controls all54 scripts, reciprocal UQPU output arithmetic, no cloud fallback or native proof.
+
+[Task and probe binding](prototypes/local-task-evidence-binding-v1/README.md) actual ten cases all55 host scripts; [local streamed output](prototypes/local-output-stream-v1/README.md) actual nine cases, all56 scripts, reciprocal UQPU output evidence; no actual native/model/peak or production consent proof.

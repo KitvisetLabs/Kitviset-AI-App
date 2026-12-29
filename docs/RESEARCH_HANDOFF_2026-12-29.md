@@ -215,3 +215,5 @@ Observed actual 52518031832 eight host controls, all54 scripts pass; remote QPU/
 [Local task evidence binding](mobile-ai-super-app/prototypes/local-task-evidence-binding-v1/README.md) staged 55th host script, R01 linked; no native attestation or quant scope.
 
 Observed 52519536407 ten binding controls all55 scripts. [Local stream verification](mobile-ai-super-app/prototypes/local-output-stream-v1/README.md) staged 56th host script, no native/quant evidence.
+
+Observed actual 52519839683 nine local synthetic stream cases, all56 host scripts pass. Exact 8,481 bytes largest chunk64, truncation, duplicate, reorder, changed/oversized/empty chunks, start denial and final revocation rejected. Largest chunk not peak memory, no real model/phone/production permission or quant claim.

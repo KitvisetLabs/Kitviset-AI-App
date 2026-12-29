@@ -1,0 +1,52 @@
+{
+  "evidence_class": "ACTUAL_HOST_LOCAL_OUTPUT_STREAM_CONTROL",
+  "rows": [
+    {
+      "case": "exact stream",
+      "result": {
+        "status": "verified-host-stream",
+        "bytes": 8481,
+        "largest_chunk": 64
+      }
+    },
+    {
+      "case": "missing final chunk",
+      "result": "incomplete-output"
+    },
+    {
+      "case": "duplicate final chunk",
+      "result": "output-too-long"
+    },
+    {
+      "case": "reordered chunks",
+      "result": "wrong-output-digest"
+    },
+    {
+      "case": "changed byte",
+      "result": "wrong-output-digest"
+    },
+    {
+      "case": "oversized chunk",
+      "result": "chunk-over-cap"
+    },
+    {
+      "case": "empty chunk",
+      "result": "invalid-chunk"
+    },
+    {
+      "case": "start denied",
+      "result": "permission-denied"
+    },
+    {
+      "case": "permission revoked at final check",
+      "result": "permission-revoked"
+    }
+  ],
+  "expected_bytes": 8481,
+  "fixture_chunk_cap_bytes": 64,
+  "actual_peak_memory": null,
+  "native_devices": 0,
+  "real_model_runs": 0,
+  "real_user_data": 0,
+  "production_permission_enforced": false
+}
