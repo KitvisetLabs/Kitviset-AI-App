@@ -132,6 +132,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-dirfd-child-lease-v1/child.py
           python docs/mobile-ai-super-app/prototypes/gguf-child-check-unlink-race-v1/race.py
           python docs/mobile-ai-super-app/prototypes/gguf-private-namespace-capability-v1/capability.py
+          python docs/mobile-ai-super-app/prototypes/gguf-anonymous-fd-lifetime-v1/lifetime.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
