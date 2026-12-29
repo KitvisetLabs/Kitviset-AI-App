@@ -408,3 +408,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Post-link sync uncertainty](prototypes/local-output-sync-uncertainty-v1/README.md) actual three states all59 scripts, visible but unconfirmed; [scope-bound local reconciliation](prototypes/local-output-reconciliation-v1/README.md) actual eight cases all60 scripts. Research owner: Kanutsanan Pongpanna. No native owner or power-loss proof.
 
 [Local path identity](prototypes/local-output-path-identity-v1/README.md) actual six interposition cases all61 scripts; [bounded consumer-private bytes](prototypes/local-consumed-bytes-v1/README.md) actual nine cases all62 scripts, no native capacity/permission proof. Research owner: Kanutsanan Pongpanna.
+
+[Indexed chunk commitment](prototypes/local-indexed-chunks-v1/README.md) actual13 cases all63 scripts; [private indexed staging](prototypes/local-indexed-chunk-staging-v1/README.md) actual10 cases all64 scripts, late failures not accepted. Research owner: Kanutsanan Pongpanna. Native P0/permission/capacity still unknown.
