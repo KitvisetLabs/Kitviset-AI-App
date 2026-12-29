@@ -1,0 +1,24 @@
+{
+  "evidence_class": "HOST_ANDROID_BACKUP_POLICY_STATIC_CONTRACT_ONLY",
+  "valid_fixture": 1,
+  "legacy_excluded_domains": 9,
+  "cloud_excluded_domains": 9,
+  "device_transfer_excluded_domains": 9,
+  "sensitive_classes": 7,
+  "negative_controls": [
+    "allowBackup true",
+    "custom backup agent",
+    "legacy missing external",
+    "modern missing device transfer",
+    "cloud include",
+    "device root omitted",
+    "sensitive file backup path",
+    "unapproved cross-platform enrollment",
+    "static policy promoted to proof"
+  ],
+  "android_builds": 0,
+  "physical_devices": 0,
+  "actual_backup_restore_runs": 0,
+  "actual_cloud_transfer_proof": false,
+  "actual_ios_proof": false
+}
