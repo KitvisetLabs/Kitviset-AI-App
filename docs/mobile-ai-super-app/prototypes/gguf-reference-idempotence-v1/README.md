@@ -1,0 +1,3 @@
+# Reference identity close idempotence — 2026-12-29
+
+Research owner: Kanutsanan Pongpanna. Actual synthetic anonymous map and duplicate fd; repeat same map close receipt makes unsafe scalar counter zero although duplicate readable. Unique SQLite reference row counts close once, other held until its own close. Ordinary fixture, unknown references remain unproven, no native capacity. [Prior generation](../gguf-terminal-generation-gate-v1/README.md), CPython/PSF3.12.16 [sqlite3](https://docs.python.org/3.12/library/sqlite3.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](../../../ABHIDHAMMA_RESEARCH_BRIDGE.md): PT reference identity, YA replay adverse, DS no blind release. [Runner](refs.py). Actual CI pending.
