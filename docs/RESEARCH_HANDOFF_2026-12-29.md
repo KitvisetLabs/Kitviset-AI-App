@@ -147,3 +147,5 @@ Observed actual 52505673956 host file import success, raw retained, 2,097,159 sy
 [File-backed model catalog](mobile-ai-super-app/prototypes/model-file-catalog-v1/README.md) staged 39th host test; exact artifact reuse and orphan recovery. No actual device/weights, quant independent.
 
 Observed actual 52506569722 success, nine host file catalog scenarios, verified orphan recovery on normal reopen, corruption deny and no overwrite. Next same-descriptor read/write race boundaries, native/mobile P0 and quant unchanged.
+
+[Descriptor mutation control](mobile-ai-super-app/prototypes/model-file-descriptor-v1/README.md) staged 40th host test; pre/post hash insufficiency hypothesis tested, no native/real model/quant progression.
