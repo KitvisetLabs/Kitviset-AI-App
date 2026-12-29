@@ -1,0 +1,96 @@
+{
+  "evidence_class": "ACTUAL_HOST_GGUF_INSTALL_INODE_ACCOUNTING",
+  "base": {
+    "entries": [
+      {
+        "name": "old",
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      {
+        "name": "new-model",
+        "logical": 16777648,
+        "allocated": 16781312
+      }
+    ],
+    "path_logical_sum": 25166688,
+    "unique_inode_logical": 25166688,
+    "unique_inode_reported_allocated": 16785408,
+    "unique_inodes": 2
+  },
+  "hardlink_alias": {
+    "entries": [
+      {
+        "name": "old",
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      {
+        "name": "new-model",
+        "logical": 16777648,
+        "allocated": 16781312
+      },
+      {
+        "name": "alias",
+        "logical": 16777648,
+        "allocated": 16781312
+      }
+    ],
+    "path_logical_sum": 41944336,
+    "unique_inode_logical": 25166688,
+    "unique_inode_reported_allocated": 16785408,
+    "unique_inodes": 2
+  },
+  "independent_copy": {
+    "entries": [
+      {
+        "name": "old",
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      {
+        "name": "new-model",
+        "logical": 16777648,
+        "allocated": 16781312
+      },
+      {
+        "name": "duplicate",
+        "logical": 16777648,
+        "allocated": 16781312
+      }
+    ],
+    "path_logical_sum": 41944336,
+    "unique_inode_logical": 41944336,
+    "unique_inode_reported_allocated": 33566720,
+    "unique_inodes": 3
+  },
+  "after_alias_unlink": {
+    "entries": [
+      {
+        "name": "old",
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      {
+        "name": "new-model",
+        "logical": 16777648,
+        "allocated": 16781312
+      },
+      {
+        "name": "duplicate",
+        "logical": 16777648,
+        "allocated": 16781312
+      }
+    ],
+    "path_logical_sum": 41944336,
+    "unique_inode_logical": 41944336,
+    "unique_inode_reported_allocated": 33566720,
+    "unique_inodes": 3
+  },
+  "logical_cap": 25166688,
+  "alias_within_unique_logical_cap": true,
+  "copy_within_unique_logical_cap": false,
+  "filesystem_dedup_or_compression_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
