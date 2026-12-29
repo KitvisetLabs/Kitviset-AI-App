@@ -245,3 +245,6 @@ Observed actual52524786908 nine local consumed-byte cases, all62 host scripts; n
 Observed actual52526098426 13 indexed controls all63. [Private indexed staging](mobile-ai-super-app/prototypes/local-indexed-chunk-staging-v1/README.md) staged 64th host script, no native/quant.
 
 Observed actual52526387314 ten staging cases, all64 host scripts: normal4112-byte receipt, late missing/wrong leaves4096 staged but cleans pending, duplicate/wrong whole/final revoke full4112 staged yet no visible new output. Unknown/short quota zero staged, prior target preserved, post-link injected sync error visible but not accepted. No native capacity/real consent/crash proof, quant unchanged.
+
+## 20:10 TH
+[Local manifest provenance](mobile-ai-super-app/prototypes/local-manifest-provenance-v1/README.md) staged 65th host script, synthetic trust only, native/quant unchanged.

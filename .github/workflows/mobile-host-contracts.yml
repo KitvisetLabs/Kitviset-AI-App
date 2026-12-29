@@ -98,6 +98,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/local-consumed-bytes-v1/consume.py
           python docs/mobile-ai-super-app/prototypes/local-indexed-chunks-v1/chunks.py
           python docs/mobile-ai-super-app/prototypes/local-indexed-chunk-staging-v1/stage.py
+          python docs/mobile-ai-super-app/prototypes/local-manifest-provenance-v1/provenance.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
