@@ -412,3 +412,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Indexed chunk commitment](prototypes/local-indexed-chunks-v1/README.md) actual13 cases all63 scripts; [private indexed staging](prototypes/local-indexed-chunk-staging-v1/README.md) actual10 cases all64 scripts, late failures not accepted. Research owner: Kanutsanan Pongpanna. Native P0/permission/capacity still unknown.
 
 [Independent manifest provenance](prototypes/local-manifest-provenance-v1/README.md) actual12 cases all65 scripts, co-rollback adverse; [scoped checkpoint resume](prototypes/local-scoped-checkpoint-resume-v1/README.md) actual13 host cases all66 scripts; preserved prefix, late revoke denies. Research owner: Kanutsanan Pongpanna. No native/actual authority or power-loss proof.
+
+[Resumed publication sync](prototypes/local-resume-publication-sync-v1/README.md) actual four states and scoped reconcile all67 scripts; [checkpoint freshness](prototypes/local-checkpoint-freshness-v1/README.md) actual eight cases all68 scripts, co-rollback adverse. Research owner: Kanutsanan Pongpanna. No actual secure head/owner/device or crash proof.
