@@ -118,6 +118,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-file-backed-preflight-v1/file_preflight.py
           python docs/mobile-ai-super-app/prototypes/gguf-file-extent-identity-v1/identity.py
           python docs/mobile-ai-super-app/prototypes/gguf-sparse-copy-budget-v1/copy_budget.py
+          python docs/mobile-ai-super-app/prototypes/gguf-install-retained-quota-v1/install.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

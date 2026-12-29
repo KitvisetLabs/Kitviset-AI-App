@@ -315,3 +315,6 @@ Observed corrected52543150756 all82 file-backed preflight success, prior shadowi
 Observed actual52543899882 3 extent identity controls all83. [Sparse copy budget](mobile-ai-super-app/prototypes/gguf-sparse-copy-budget-v1/README.md) staged 84th script, actual allocation vs logical copy bytes no native/quant.
 
 Observed actual52544254794 sparse copy all84 host scripts: source and destination each logical16,777,648 bytes, source allocated4096 vs copied allocated16,781,312 bytes (host st_blocks*512), retained logical33,555,296, actual verified copy read16,777,648 bytes in115.977ms incl fsync/readback;64KiB request not actual RAM, unknown/short cap zero reads. No actual Qwen bytes/native/quant.
+
+## 21:50 TH
+[Retained install quota](mobile-ai-super-app/prototypes/gguf-install-retained-quota-v1/README.md) staged 85th host script old+new, no native/quant.
