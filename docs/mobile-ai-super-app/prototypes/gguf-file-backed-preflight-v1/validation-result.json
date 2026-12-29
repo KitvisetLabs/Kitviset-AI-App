@@ -1,0 +1,38 @@
+{
+  "evidence_class": "ACTUAL_HOST_FILE_BACKED_RESTRICTED_GGUF_PREFLIGHT",
+  "rows": [
+    {
+      "case": "normal",
+      "status": "preflight-only",
+      "file_bytes": 16777648,
+      "header_bytes_read": 268,
+      "preflight": {
+        "tensor_count": 2,
+        "header_read_bytes": 268,
+        "aligned_data_offset": 288,
+        "tensor_payload_bytes": 160,
+        "alignment": 32,
+        "array_items": 6
+      }
+    },
+    {
+      "case": "short-cap",
+      "status": "file-over-cap",
+      "file_bytes": 16777648,
+      "header_bytes_read": 0,
+      "preflight": null
+    },
+    {
+      "case": "truncated-extent",
+      "status": "tensor-outside-file",
+      "file_bytes": 16777647,
+      "header_bytes_read": 268,
+      "preflight": null
+    }
+  ],
+  "synthetic_sparse_file": true,
+  "actual_model_bytes_read": 0,
+  "actual_model_runs": 0,
+  "native_devices": 0,
+  "actual_peak_memory": null
+}

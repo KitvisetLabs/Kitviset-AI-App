@@ -5,3 +5,7 @@ Research owner: Kanutsanan Pongpanna. Staged actual host sparse synthetic file w
 ## Observed initial execution and correction
 
 [Run52542846170](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52542846170), job162564820203, FAILED normal fixture truncated-padding: file-size variable shadowed by per-block byte-size variable. Correct separate file_size name; no threshold relaxed; exact same fixture rerun pending, no result claimed yet.
+
+## Corrected observed actual host execution
+
+[Run52543150756](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52543150756), job 162565879076, exact [18b25b918724540466ef9af45ad0a0fb57448d16](https://github.com/KitvisetLabs/Kitviset-AI-App/commit/18b25b918724540466ef9af45ad0a0fb57448d16) SUCCESS all82 host scripts, [raw JSON](validation-result.json). Synthetic sparse16,777,648-byte file preflight header268 bytes/tensor extent160 bytes; one-byte-short cap rejects before reading (0), one-byte-short extent denied after268 header bytes. No actual model bytes/peak/native. First failed shadowed-size source remains historical.

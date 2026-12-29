@@ -308,3 +308,6 @@ Observed actual52540655018 ten metadata-array cases, all80 host scripts. Valid21
 Observed actual52542502880 11 combined preflight cases all81. [File-backed preflight](mobile-ai-super-app/prototypes/gguf-file-backed-preflight-v1/README.md) staged 82nd script; actual sparse synthetic extent, no model/native.
 
 Initial file-backed CI52542846170 failed from file-size variable shadowing, corrected same extent checks, rerun pending.
+
+## 21:40 TH
+Observed corrected52543150756 all82 file-backed preflight success, prior shadowing failure preserved. [File extent identity](mobile-ai-super-app/prototypes/gguf-file-extent-identity-v1/README.md) staged 83rd script, late truncation/path swap; no actual Qwen/native/quant.
