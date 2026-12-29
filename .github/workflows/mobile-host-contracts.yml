@@ -125,6 +125,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-staging-partial-failure-v1/staging.py
           python docs/mobile-ai-super-app/prototypes/gguf-atomic-staging-reservation-v1/reserve.py
           python docs/mobile-ai-super-app/prototypes/gguf-staging-release-guard-v1/release_guard.py
+          python docs/mobile-ai-super-app/prototypes/gguf-cleanup-reconcile-v1/reconcile.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
