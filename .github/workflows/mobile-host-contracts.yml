@@ -136,6 +136,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-inherited-fd-lease-v1/inherit.py
           python docs/mobile-ai-super-app/prototypes/gguf-descendant-fd-lifetime-v1/descendant.py
           python docs/mobile-ai-super-app/prototypes/gguf-queued-fd-lease-v1/queued.py
+          python docs/mobile-ai-super-app/prototypes/gguf-mapped-fd-lease-v1/mapped.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
