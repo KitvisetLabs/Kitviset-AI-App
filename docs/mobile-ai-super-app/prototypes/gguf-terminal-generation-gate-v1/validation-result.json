@@ -1,0 +1,28 @@
+{
+  "evidence_class": "ACTUAL_HOST_TERMINAL_GENERATION_GATE",
+  "rows": [
+    {
+      "unknown": false,
+      "supported": true,
+      "stale_generation_denied": true,
+      "terminal_with_live_refs_denied": true,
+      "known_refs_closed": true,
+      "release_accepted": true,
+      "replay_against_new_generation_denied": true,
+      "actual_read_bytes": 20480
+    },
+    {
+      "unknown": true,
+      "supported": true,
+      "stale_generation_denied": true,
+      "terminal_with_live_refs_denied": true,
+      "known_refs_closed": true,
+      "release_accepted": false,
+      "replay_against_new_generation_denied": false,
+      "actual_read_bytes": 20480
+    }
+  ],
+  "unknown_reference_absence_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}

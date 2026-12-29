@@ -1,0 +1,26 @@
+{
+  "evidence_class": "ACTUAL_HOST_REFERENCE_IDEMPOTENCE",
+  "rows": [
+    {
+      "mode": "unsafe-counter",
+      "supported": true,
+      "duplicate_close_replay": true,
+      "remaining_after_replay": 0,
+      "actual_other_read_bytes": 19456,
+      "unsafe_release_candidate": true,
+      "known_refs_finally_closed": true
+    },
+    {
+      "mode": "reference-id-gate",
+      "supported": true,
+      "duplicate_close_replay": true,
+      "remaining_after_replay": 1,
+      "actual_other_read_bytes": 19456,
+      "unsafe_release_candidate": false,
+      "known_refs_finally_closed": true
+    }
+  ],
+  "unknown_reference_absence_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
