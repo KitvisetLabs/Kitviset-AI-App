@@ -1,0 +1,27 @@
+{
+  "evidence_class": "HOST_SIGNED_REVISION_LOCAL_CONSENT_INTEGRATION_FIXTURE",
+  "positive": [
+    "approved current identity",
+    "idempotent same manifest",
+    "new explicit consent",
+    "rotated key fresh consent"
+  ],
+  "negative_rejected": [
+    "unapproved activation",
+    "review does not grant local consent",
+    "old identity after upgrade",
+    "upgrade must reacquire consent",
+    "remote route despite consent",
+    "wrong model revision",
+    "revoked active key",
+    "revoked key new signed version",
+    "rotated key no inherited consent"
+  ],
+  "fixture_calls": 4,
+  "old_references_retired": true,
+  "physical_devices": 0,
+  "actual_packages_installed": 0,
+  "actual_generated_tokens": 0,
+  "production_keys_used": 0,
+  "actual_network_capture": false
+}

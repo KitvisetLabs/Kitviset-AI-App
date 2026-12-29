@@ -316,3 +316,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Signed Mini App inspection reference](prototypes/signed-mini-app-inspection-v1/README.md): 2 accepted and 11 rejected local signature/manifest checks; no package execution or mobile test.
 
 [Signed review trust fixture](prototypes/signed-review-trust-v1/README.md) 4 valid and 10 rejected controls; no actual trust service, package install or device.
+
+[Signed revision fresh-consent local integration](prototypes/signed-revision-local-consent-v1/README.md): 4 fixture calls/9 denied; no inherited consent, no actual mobile or inference.

@@ -52,3 +52,6 @@ See [canonical scope audit](RESEARCH_SCOPE_AUDIT_2026-12-29.md). The root README
 
 ## Host prototype CI
 The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing host scripts (including both benchmark validators with `--self-test`) on immutable event SHA, read-only repository permissions, Python 3.12.16 and pinned direct dependencies; prints resolved dependency versions, verifies clean checkout. Transitive resolution is logged, not fully hash-locked. CI results are host checks only; no Android/iOS, real model, network or sandbox evidence. Existing policy CI unchanged. Add future prototypes to this workflow and verify exact commit runs.
+
+## 15:40 TH round
+[Signed revision fresh local consent](mobile-ai-super-app/prototypes/signed-revision-local-consent-v1/README.md): 4 accepted fixture calls/9 denied, upgrade/revocation retire refs, signature≠consent and no remote route. Host CI includes new script. Actual durable atomicity and mobile P0 remain open, independent quant unchanged.
