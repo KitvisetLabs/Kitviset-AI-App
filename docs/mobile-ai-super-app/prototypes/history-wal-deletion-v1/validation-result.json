@@ -1,0 +1,105 @@
+{
+  "evidence_class": "HOST_SQLITE_NAMED_FILE_DELETION_REMANENCE_CONTROL",
+  "sqlite_version": "3.46.1",
+  "rows": [
+    {
+      "secure_delete": false,
+      "alpha_logical_rows_deleted": true,
+      "beta_logical_row_retained": true,
+      "before": {
+        "database": {
+          "bytes": 20480,
+          "alpha_history_marker": true,
+          "alpha_receipt_marker": true,
+          "beta_marker": true
+        },
+        "wal": {
+          "bytes": 0,
+          "alpha_history_marker": false,
+          "alpha_receipt_marker": false,
+          "beta_marker": false
+        }
+      },
+      "after_delete_before_checkpoint": {
+        "database": {
+          "bytes": 20480,
+          "alpha_history_marker": true,
+          "alpha_receipt_marker": true,
+          "beta_marker": true
+        },
+        "wal": {
+          "bytes": 16512,
+          "alpha_history_marker": true,
+          "alpha_receipt_marker": true,
+          "beta_marker": true
+        }
+      },
+      "after_checkpoint_truncate": {
+        "database": {
+          "bytes": 20480,
+          "alpha_history_marker": true,
+          "alpha_receipt_marker": true,
+          "beta_marker": true
+        },
+        "wal": {
+          "bytes": 0,
+          "alpha_history_marker": false,
+          "alpha_receipt_marker": false,
+          "beta_marker": false
+        }
+      }
+    },
+    {
+      "secure_delete": true,
+      "alpha_logical_rows_deleted": true,
+      "beta_logical_row_retained": true,
+      "before": {
+        "database": {
+          "bytes": 20480,
+          "alpha_history_marker": true,
+          "alpha_receipt_marker": true,
+          "beta_marker": true
+        },
+        "wal": {
+          "bytes": 0,
+          "alpha_history_marker": false,
+          "alpha_receipt_marker": false,
+          "beta_marker": false
+        }
+      },
+      "after_delete_before_checkpoint": {
+        "database": {
+          "bytes": 20480,
+          "alpha_history_marker": true,
+          "alpha_receipt_marker": true,
+          "beta_marker": true
+        },
+        "wal": {
+          "bytes": 16512,
+          "alpha_history_marker": false,
+          "alpha_receipt_marker": false,
+          "beta_marker": true
+        }
+      },
+      "after_checkpoint_truncate": {
+        "database": {
+          "bytes": 20480,
+          "alpha_history_marker": false,
+          "alpha_receipt_marker": false,
+          "beta_marker": true
+        },
+        "wal": {
+          "bytes": 0,
+          "alpha_history_marker": false,
+          "alpha_receipt_marker": false,
+          "beta_marker": false
+        }
+      }
+    }
+  ],
+  "physical_devices": 0,
+  "real_user_data": 0,
+  "forensic_secure_erasure_claim": false,
+  "filesystem_backups_ssd_os_cache_scanned": false,
+  "native_history_deletion_gate_passed": null
+}

@@ -176,3 +176,5 @@ Observed actual 52510573431 Linux chmod/read-only shared/private mapping negativ
 Observed actual 52511928716 static backup policy success, nine invalid controls, zero Android builds/physical/backup runs. No backup/transfer guarantee; next logical deletion vs raw WAL remnants test. Quant unchanged.
 
 [History WAL remanence](mobile-ai-super-app/prototypes/history-wal-deletion-v1/README.md) staged 46th host script, logical deletion vs named-file marker scan; no native erasure/physical backup proof, quant unchanged.
+
+Observed actual 52512433716 SQLite 3.46.1: logical deletion leaves raw markers; secure_delete ON+checkpoint clears named-file markers, OFF leaves remnant; not physical erasure/native. Preserve unrelated scope, real mobile deletion/backup/transfer tests pending; quant unchanged.

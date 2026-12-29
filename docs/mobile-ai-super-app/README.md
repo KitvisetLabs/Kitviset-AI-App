@@ -387,4 +387,4 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 
 [Android backup/transfer policy fixture](prototypes/android-local-backup-policy-v1/README.md) actual static backup policy nine negative controls, all45 host scripts; no Android build/device proof.
 
-[Scoped history DB/WAL deletion remanence](prototypes/history-wal-deletion-v1/README.md) staged host synthetic controls, no physical erasure/native proof.
+[Scoped history DB/WAL deletion remanence](prototypes/history-wal-deletion-v1/README.md) actual SQLite named-file markers survive logical delete, ON+checkpoint clears scanned markers only; all46 host scripts passed.
