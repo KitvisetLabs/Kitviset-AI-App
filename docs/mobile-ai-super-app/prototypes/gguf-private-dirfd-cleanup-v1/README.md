@@ -1,0 +1,3 @@
+# Private directory descriptor cleanup — 2026-12-29
+
+Research owner: Kanutsanan Pongpanna. Actual subprocess renames private directory and recreates pathname with unowned file; descriptor-relative unlink cleans original owned child and preserves replacement while identity check denies release candidate. No protected namespace, secure path guarantee or physical native claim. [Prior post-check](../gguf-post-check-recreation-v1/README.md), CPython/PSF3.12.16 [os](https://docs.python.org/3.12/library/os.html) [license](https://docs.python.org/3.12/license.html), Apache-2.0 original. [Bridge](../../../ABHIDHAMMA_RESEARCH_BRIDGE.md): PT descriptor/path distinct, YA replacement, DS preserve unowned and no release under ambiguity. [Runner](dirfd.py). Actual CI pending.
