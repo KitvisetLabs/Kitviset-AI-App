@@ -1,0 +1,44 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXPLICIT_RESET_EPOCH_STATE_CONTROL",
+  "rows": [
+    {
+      "case": "knowledge of data not authority",
+      "status": "owner-required"
+    },
+    {
+      "case": "no explicit confirmation",
+      "status": "confirmation-required"
+    },
+    {
+      "case": "wrong scope",
+      "status": "confirmation-required"
+    },
+    {
+      "case": "stale epoch",
+      "status": "epoch-mismatch"
+    },
+    {
+      "case": "skipped epoch",
+      "status": "epoch-mismatch"
+    },
+    {
+      "case": "known head not uncertain",
+      "status": "not-uncertain"
+    },
+    {
+      "case": "explicit full local reset",
+      "status": "reset-fixture"
+    },
+    {
+      "case": "old reset intent replay",
+      "status": "not-uncertain"
+    }
+  ],
+  "old_receipt_blocked": true,
+  "new_epoch_receipt_admitted": true,
+  "secure_monotonic_epoch": false,
+  "production_authorization": false,
+  "actual_erasure": false,
+  "physical_devices": 0,
+  "real_user_data": 0
+}
