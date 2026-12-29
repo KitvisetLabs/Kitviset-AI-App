@@ -1,0 +1,41 @@
+{
+  "evidence_class": "ACTUAL_HOST_RELEASE_RETRY_AFTER_ROLLBACK",
+  "rows": [
+    {
+      "mode": "current",
+      "precommit_exit": 17,
+      "initial_rollback": true,
+      "first_retry": "new",
+      "second_retry": "existing",
+      "receipt_count": 1
+    },
+    {
+      "mode": "revoked-after-exit",
+      "precommit_exit": 17,
+      "initial_rollback": true,
+      "first_retry": "blocked",
+      "second_retry": "blocked",
+      "receipt_count": 0
+    },
+    {
+      "mode": "wrong-nonce",
+      "precommit_exit": 17,
+      "initial_rollback": true,
+      "first_retry": "blocked",
+      "second_retry": "blocked",
+      "receipt_count": 0
+    },
+    {
+      "mode": "stale",
+      "precommit_exit": 17,
+      "initial_rollback": true,
+      "first_retry": "blocked",
+      "second_retry": "blocked",
+      "receipt_count": 0
+    }
+  ],
+  "production_permission": false,
+  "power_loss_tested": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}

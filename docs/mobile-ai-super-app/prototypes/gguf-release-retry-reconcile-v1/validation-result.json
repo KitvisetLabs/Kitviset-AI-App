@@ -1,0 +1,41 @@
+{
+  "evidence_class": "ACTUAL_HOST_RELEASE_RETRY_RECONCILE",
+  "rows": [
+    {
+      "mode": "same",
+      "child_exit": 17,
+      "ack_received": false,
+      "recovery": "existing-committed",
+      "repeated_same_result": true,
+      "new_release_performed": false
+    },
+    {
+      "mode": "wrong-nonce",
+      "child_exit": 17,
+      "ack_received": false,
+      "recovery": "blocked-unconfirmed",
+      "repeated_same_result": true,
+      "new_release_performed": false
+    },
+    {
+      "mode": "stale",
+      "child_exit": 17,
+      "ack_received": false,
+      "recovery": "blocked-unconfirmed",
+      "repeated_same_result": true,
+      "new_release_performed": false
+    },
+    {
+      "mode": "partial-receipt",
+      "child_exit": 17,
+      "ack_received": false,
+      "recovery": "blocked-unconfirmed",
+      "repeated_same_result": true,
+      "new_release_performed": false
+    }
+  ],
+  "power_loss_tested": false,
+  "production_permission": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
