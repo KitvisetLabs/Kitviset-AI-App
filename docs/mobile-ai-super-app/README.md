@@ -350,3 +350,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Owner reply epoch regression](prototypes/owner-thread-route-gate-v1/EPOCH_REGRESSION.md) reproduced stale reply after revoke, explicit epoch fence 2 negative/1 positive; actual atomic dispatch not proven.
 
 [Owner mutation epoch coordinator](prototypes/owner-mutation-epoch-v1/README.md) actual delayed reply counterexample and 4 mutator invalidation negatives; fixture only, not enforced single production boundary.
+
+[Owner history commit fixture](prototypes/owner-history-commit-v1/README.md): actual check-then-append stale race pattern, 1 accepted/3 denied owner commit, no durable storage.

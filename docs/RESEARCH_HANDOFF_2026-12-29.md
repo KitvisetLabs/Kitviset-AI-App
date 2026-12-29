@@ -95,3 +95,5 @@ The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing
 
 ## 17:00 TH
 [Owner mutation epoch coordinator](mobile-ai-super-app/prototypes/owner-mutation-epoch-v1/README.md) baseline direct upgrade stale reply true; before mutation invalidation wrapper, 4 denies/1 good fresh verification, 27th host script. Full route enforcement/atomic dispatch and physical P0 remain open, quant unchanged.
+
+[Supplemental owner history commit](mobile-ai-super-app/prototypes/owner-history-commit-v1/README.md) actual synthetic check-then-append revoked boolean race; owner verifies current route at append, 1 positive/3 negative revoke/cancel/timeout controls. Host CI 28th script. Full worker integration, actual durable history/native/physical P0 pending, quant unchanged.

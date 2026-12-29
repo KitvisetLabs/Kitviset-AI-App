@@ -1,0 +1,18 @@
+{
+  "evidence_class": "HOST_OWNER_HISTORY_COMMIT_FIXTURE",
+  "baseline": {
+    "check_then_append_pattern_commits_after_revocation": true
+  },
+  "positive": [
+    "owner commits current route"
+  ],
+  "negative": [
+    "revoke before owner commit denies history",
+    "cancel before owner commit denies history",
+    "timeout before owner commit denies history"
+  ],
+  "physical_devices": 0,
+  "actual_generated_tokens": 0,
+  "durable_history": false,
+  "all_production_mutations_serialized": false
+}
