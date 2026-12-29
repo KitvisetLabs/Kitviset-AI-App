@@ -8,7 +8,7 @@
 - Reproduce: from repository root, run `python scripts/open_source_guard.py --self-test`; expected positive baseline plus deliberate missing-record/marker, tampered-license and wrong-NOTICE tests. Review GitHub Actions for this particular commit. The guard is only a documentation-integrity gate; passing does not certify ownership, legal compliance, or full provenance. Historical records are linked by SHA; this handoff's own main SHA is obtained with `git log -1 --format=%H -- docs/RESEARCH_HANDOFF_2026-12-29.md`.
 - Open blocker: complete component/source inventory and rights review before any release claims; preserve unknown values and third-party terms.
 
-## Next independent research task (offline mobile MVP feasibility)
+## Mobile-workstream prerequisite (offline MVP feasibility; original trading workstream remains separate)
 - Start at [MVP spec](mobile-ai-super-app/mvp-spec.md), [device compatibility matrix](mobile-ai-super-app/device-compatibility-matrix.md), and [development plan](mobile-ai-super-app/development-plan.md).
 - Hypothesis: an installable local text-runtime adapter on one named Android device can return useful text without any network inference request. Verify iOS feasibility early without claiming platform equivalence.
 - Next action: inventory actual test devices and identify a model artifact with pinned revision/hash, verified license, format and quantization; use the documented runtime candidates as research inputs, not an endorsement. Write an offline protocol with fixed public/synthetic prompt, settings, airplane-mode/network inspection, load time, first token, throughput, peak memory and cancellation; verify generation and local history deletion without data disclosure.
@@ -21,3 +21,7 @@ A new contributor/AI agent should fetch current main, read README and linked can
 
 ## 2026-12-29 research result
 [Offline MVP contract](mobile-ai-super-app/benchmarks/offline-mvp-v1/README.md) now provides source-backed paired-platform candidate decision, machine-readable planned record and validator. Actual software test: 3 valid/10 invalid records; 0 device runs. Continue with authorized physical device inventory and a rights-verified model, then end-to-end offline test. No model/app deployment claimed.
+
+
+## Scope re-audit and corrected next actions — 2026-12-29
+See [canonical scope audit](RESEARCH_SCOPE_AUDIT_2026-12-29.md). The root README records original Python Quant Trading + AI/LLM Live Research and a separate Mobile AI Super App. The mobile benchmark contract completed narrow software tests; actual mobile implementation and device/network MVP gates remain open. The original trading stream has no detailed project artifacts in the inspected tree beyond its title, so scope is clarification-blocked; recover exact owner-supplied requirements rather than invent markets, strategies or live execution. For mobile continue Phase 0 runtime/device and verified model feasibility; no cloud inference or fallback. No new research experiment in this document-only correction.

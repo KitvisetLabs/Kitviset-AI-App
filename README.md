@@ -1,6 +1,8 @@
 # Kitviset-AI-App
 Python Qaunt Trading + AI(LLM) Live Research 
 
+**Research entry point:** [canonical two-workstream scope re-audit (2026-12-29)](docs/RESEARCH_SCOPE_AUDIT_2026-12-29.md). The original Python Quant Trading + AI/LLM Live Research and additional Mobile AI Super App remain independent. Original trading requirements are not yet detailed in this tree; mobile concept/feasibility must not substitute for them.
+
 ## Additional project: Mobile AI Super App
 
 **Development roadmap:** [Phased development plan](docs/mobile-ai-super-app/development-plan.md)

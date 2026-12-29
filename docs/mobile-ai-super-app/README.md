@@ -291,3 +291,7 @@ Before implementing a feature:
 
 ## Research increment — 2026-12-29
 - [Offline MVP source review and benchmark contract](benchmarks/offline-mvp-v1/README.md) — pinned open-source candidate evidence and actual contract-validation tests. Mobile implementation/device testing still pending.
+
+
+## Research scope correction — 2026-12-29
+This is the separate mobile-platform workstream, not a replacement for the original Python Quant Trading + AI/LLM Live Research. See [repository scope and independent next tasks](../RESEARCH_SCOPE_AUDIT_2026-12-29.md). Current evidence remains Phase 0 documentation/contract tests, not implementation or actual device pass.
