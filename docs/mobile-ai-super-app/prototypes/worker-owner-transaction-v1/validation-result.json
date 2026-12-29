@@ -1,0 +1,81 @@
+{
+  "evidence_class": "HOST_WORKER_OWNER_TRANSACTION_QUEUE_COMPOSITION",
+  "rows": [
+    {
+      "mode": "allowed",
+      "worker_outcome": "accepted",
+      "owner_history_receipts": [
+        1,
+        1
+      ],
+      "worker_history": 0,
+      "worker_state": "ready"
+    },
+    {
+      "mode": "revoked",
+      "worker_outcome": "denied-by-transaction",
+      "owner_history_receipts": [
+        0,
+        0
+      ],
+      "worker_history": 0,
+      "worker_state": "ready"
+    },
+    {
+      "mode": "cancelled",
+      "worker_outcome": "denied-before-transaction",
+      "owner_history_receipts": [
+        0,
+        0
+      ],
+      "worker_history": 0,
+      "worker_state": "ready"
+    },
+    {
+      "mode": "drop-ack",
+      "worker_outcome": "unknown",
+      "owner_history_receipts": [
+        1,
+        1
+      ],
+      "worker_history": 0,
+      "worker_state": "ready"
+    },
+    {
+      "mode": "no-service",
+      "worker_outcome": "unknown",
+      "owner_history_receipts": [
+        0,
+        0
+      ],
+      "worker_history": 0,
+      "worker_state": "ready"
+    },
+    {
+      "mode": "rollback",
+      "worker_outcome": "denied-by-transaction",
+      "owner_history_receipts": [
+        0,
+        0
+      ],
+      "worker_history": 0,
+      "worker_state": "ready"
+    },
+    {
+      "mode": "cleanup-fault",
+      "worker_outcome": "not-proposed",
+      "owner_history_receipts": [
+        0,
+        0
+      ],
+      "worker_history": 0,
+      "worker_state": "faulted"
+    }
+  ],
+  "physical_devices": 0,
+  "actual_generated_tokens": 0,
+  "durable_storage": false,
+  "native_worker_claim": false,
+  "automatic_retry_after_unknown": false,
+  "atomic_cancel_inside_sql": false
+}

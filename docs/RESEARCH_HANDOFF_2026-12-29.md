@@ -113,3 +113,5 @@ Observed actual run 52498655859 success, 4 positive/5 denied; raw JSON retained.
 Observed actual run 52500049179 success, raw JSON retained; 11 queue scenarios, actual committed-but-unknown vs unserviced unknown, exact retry no duplicate. Full WorkerSession composition next; native and quant scope unchanged.
 
 [Worker-owner transaction queue composition](mobile-ai-super-app/prototypes/worker-owner-transaction-v1/README.md) staged 32nd host script; actual CI required. No durable/physical/native or quant change.
+
+Observed actual run 52500312968 success, raw JSON retained, seven cases; same unknown status with different owner storage outcomes, no worker history; next receipt-status query without replaying prompt data. Native/physical P0 and quant scope unchanged.
