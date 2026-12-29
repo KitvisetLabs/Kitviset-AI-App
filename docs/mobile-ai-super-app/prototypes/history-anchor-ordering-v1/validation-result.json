@@ -1,0 +1,42 @@
+{
+  "evidence_class": "ACTUAL_HOST_AUTHENTICATED_JOURNAL_WRITE_ORDER_CONTROLS",
+  "ordering_controls": [
+    {
+      "case": "old before approved mutation",
+      "admitted": true,
+      "status": "authenticated-current-head"
+    },
+    {
+      "case": "journal first, crash before head",
+      "admitted": false,
+      "status": "rejected-stale-or-different-head"
+    },
+    {
+      "case": "head first, crash before journal",
+      "admitted": false,
+      "status": "rejected-stale-or-different-head"
+    },
+    {
+      "case": "both writes completed",
+      "admitted": true,
+      "status": "authenticated-current-head"
+    },
+    {
+      "case": "unknown independent head",
+      "admitted": false,
+      "status": "blocked-freshness-unknown"
+    },
+    {
+      "case": "co-rollback still accepted",
+      "admitted": true,
+      "status": "authenticated-current-head"
+    }
+  ],
+  "exact_approved_event_recovery": true,
+  "wrong_event_recovery_rejected": true,
+  "unknown_head_recovery_rejected": true,
+  "actual_storage_crash_test": false,
+  "native_secure_head": false,
+  "physical_devices": 0,
+  "real_user_data": 0
+}
