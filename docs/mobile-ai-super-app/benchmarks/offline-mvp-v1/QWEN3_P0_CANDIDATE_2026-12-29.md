@@ -9,3 +9,7 @@ Publisher Qwen [exact candidate](https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/blo
 4. Fail clearly on unsupported device/runtime; no cloud substitution. iOS separate physical feasibility path, not presumed. Python quant research independent; no inferred strategy or private chat publication.
 
 [Abhidhamma bridge](../../../ABHIDHAMMA_RESEARCH_BRIDGE.md): PT exact model/build/device and radio conditions; YA offline success not equivalent to no fallback under connectivity; DS unknown metrics remain null and synthetic prompts avoid unnecessary private content. No doctrinal technical proof. Host CI validates plan contracts only; inspect actual output before recording prompt hash. No physical results.
+
+## Actual host planning validation
+
+[Run 52503513257](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52503513257), job 162431132682, SUCCESS on exact [eddf40831137a993ee8f33f88f7e71acb00d32d6](https://github.com/KitvisetLabs/Kitviset-AI-App/commit/eddf40831137a993ee8f33f88f7e71acb00d32d6); 35 host scripts passed. [Raw JSON](qwen3-candidate-validation-result.json): two valid planned records, six false-promotion controls rejected, four synthetic Thai prompts. Actual prompt file SHA256 b64e80667eaa268024ac25ba87e4bbd905ecf4d5d54d8d168eed49ef1eb4cc0e now bound in both plans. Publisher file SHA distinct, actual model byte hash remains unverified, physical runs zero. Next separate offline/connected no-fallback challenge validation.

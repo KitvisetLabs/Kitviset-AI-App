@@ -1,0 +1,18 @@
+{
+  "evidence_class": "PLANNED_CANDIDATE_SCHEMA_AND_SOURCE_METADATA_CONTROL",
+  "valid_planned_records": 2,
+  "negative_controls": [
+    "model.verified_hash",
+    "model.sha256",
+    "device.device_model",
+    "test.network_mode",
+    "metrics.load_ms",
+    "test.prompt_set_sha256"
+  ],
+  "smoke_prompt_cases": 4,
+  "prompt_set_sha256": "b64e80667eaa268024ac25ba87e4bbd905ecf4d5d54d8d168eed49ef1eb4cc0e",
+  "publisher_size_bytes": 396704416,
+  "model_bytes_downloaded": false,
+  "model_byte_hash_verified": false,
+  "physical_device_runs": 0
+}

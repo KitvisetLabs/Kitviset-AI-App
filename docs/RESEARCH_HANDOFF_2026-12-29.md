@@ -127,3 +127,5 @@ Observed 52502291214 actual 34 host scripts pass, raw JSON retained; nine channe
 
 ## 17:40 TH
 [Qwen3 candidate P0](mobile-ai-super-app/benchmarks/offline-mvp-v1/QWEN3_P0_CANDIDATE_2026-12-29.md) published SHA/size confirmed metadata only, four Thai synthetic smoke prompts; candidate validators staged, no device/model bytes. Explicit radio off plus reachable monitored no-fallback run. Quant independent unchanged.
+
+Observed actual host validation 52503513257 success, two planned records/six negative controls/four prompts, actual prompt file hash bound; no physical runs or model bytes. Next offline vs reachable-network evidence contract; quant independent unchanged.

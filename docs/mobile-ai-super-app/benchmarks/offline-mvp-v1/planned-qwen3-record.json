@@ -30,7 +30,7 @@
     "verified_hash": null
   },
   "test": {
-    "prompt_set_sha256": null,
+    "prompt_set_sha256": "b64e80667eaa268024ac25ba87e4bbd905ecf4d5d54d8d168eed49ef1eb4cc0e",
     "generation_settings": null,
     "repetitions": null,
     "network_mode": "unknown",
