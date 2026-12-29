@@ -108,6 +108,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/local-sealed-anchor-capability-v1/sealed.py
           python docs/mobile-ai-super-app/prototypes/local-selector-ipc-v1/selector.py
           python docs/mobile-ai-super-app/prototypes/local-selector-restart-v1/restart.py
+          python docs/mobile-ai-super-app/prototypes/local-persistent-selector-v1/ledger.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
