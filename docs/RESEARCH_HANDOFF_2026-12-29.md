@@ -29,3 +29,6 @@ See [canonical scope audit](RESEARCH_SCOPE_AUDIT_2026-12-29.md). The root README
 
 ## 14:50 research round — mobile lifecycle contract
 [Lifecycle evidence v2](mobile-ai-super-app/benchmarks/offline-mvp-lifecycle-v2/README.md) executes 4 valid record/2 pair and 11 invalid contract controls, zero physical runs; adds missing MVP install/import/unload/unsupported handling and pinned primary source review for ONNX and MLC. Next approved device/model path; original quant remains clarification-blocked without owner requirements. No invented scope, trading or app deployment.
+
+## 15:00 round — Model Manager interface
+[Lifecycle reference](mobile-ai-super-app/prototypes/model-manager-lifecycle-v1/README.md) actual host tests: 8 positive / 7 negative, SHA check, identity/digest separation, ref-preserving uninstall + explicit last cleanup. Prior P0 actual device/model blocked; next streamed atomic install + crash/concurrency tests in mobile sandbox. No quant source or live trading.

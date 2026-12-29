@@ -1,0 +1,32 @@
+{
+  "evidence_class": "HOST_SQLITE_IN_MEMORY_CONTRACT_ONLY",
+  "sqlite_version": "3.55.0",
+  "positive_controls": [
+    "idempotent import",
+    "unknown license stays unknown",
+    "two apps use one artifact",
+    "one app uninstall preserves other",
+    "revision identity separate from digest",
+    "declared license not legal clearance",
+    "shared revision preserves blob",
+    "confirmed last cleanup removes blob"
+  ],
+  "negative_controls_rejected": [
+    "tampered import",
+    "wrong declared size",
+    "unknown dependency",
+    "immutable revision changed",
+    "delete active model",
+    "unconfirmed cleanup",
+    "delete unknown model"
+  ],
+  "physical_devices": 0,
+  "real_model_artifacts": 0,
+  "mobile_production_storage": false,
+  "limits": [
+    "No filesystem/cache/compiled artifacts",
+    "No crash/power-loss test",
+    "No mobile sandbox or actual consent UI",
+    "No model license clearance or runtime inference"
+  ]
+}

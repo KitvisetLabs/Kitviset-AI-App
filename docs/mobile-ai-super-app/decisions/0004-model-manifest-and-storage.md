@@ -65,3 +65,6 @@ Unknown or missing license information must be shown as unknown; never infer com
 ## Revisit when
 
 The first Model Manager prototype demonstrates whether content-addressed storage and reference tracking are practical within Android and iOS sandbox constraints.
+
+## Reference prototype increment — 2026-12-29
+[Host-side lifecycle semantics](../prototypes/model-manager-lifecycle-v1/README.md) exercise 8 positive and 7 rejected negative controls. Mobile filesystem, crash recovery, concurrency and consent UI remain untested; ADR status stays proposed.

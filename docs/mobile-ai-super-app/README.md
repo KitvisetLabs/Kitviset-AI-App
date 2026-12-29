@@ -299,3 +299,6 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 
 ## Lifecycle evidence increment — 2026-12-29
 - [MVP lifecycle v2 and candidate adapter sources](benchmarks/offline-mvp-lifecycle-v2/README.md) — actual 4 valid record + 2 valid pair / 11 negative software controls, explicit install/import/unload/unsupported-device gates; still zero physical runs. ONNX Runtime and MLC LLM documentation reviewed, no runtime ranking.
+
+## Model Manager interface spike — 2026-12-29
+[ADR 0004 lifecycle reference](prototypes/model-manager-lifecycle-v1/README.md): 8 positive, 7 rejected negative host-side SQLite checks, zero real model or devices. P0 physical feasibility remains prior.

@@ -55,3 +55,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 
 - [Mobile lifecycle evidence and upstream adapter review (2026-12-29)](docs/mobile-ai-super-app/benchmarks/offline-mvp-lifecycle-v2/README.md) — software contract only, no physical device run; original quant workstream still requires owner-grounded scope.
+
+- [Model Manager lifecycle reference v1](docs/mobile-ai-super-app/prototypes/model-manager-lifecycle-v1/README.md) — host-side software prototype, no mobile production implementation.
