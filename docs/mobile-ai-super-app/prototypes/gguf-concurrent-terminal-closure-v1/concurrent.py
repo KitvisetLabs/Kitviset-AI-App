@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Concurrent actual SQLite terminal and unique reference events."""
 import json,mmap,os,sqlite3,tempfile,threading,sys
-from concurrent.futures import ThreadPoolExecutor
+from queue import Queue
 from pathlib import Path
 base=Path(__file__).resolve().parent.parent
 sys.path.insert(0,str(base/"gguf-terminal-closure-order-v1"))
@@ -27,9 +27,18 @@ def packet():
                 op="terminal" if kind=="terminal" else "close";ref=None if kind=="terminal" else kind
                 assert update(db,op,2,ref) and not update(db,op,2,ref) and not update(db,op,1,ref)
                 return kind
-            with ThreadPoolExecutor(max_workers=3) as ex:
-                jobs=[ex.submit(worker,k) for k in ("terminal","map","dup")]
-                done=[x.result(timeout=10) for x in jobs]
+            results=Queue()
+            def wrapped(kind):
+                try:results.put((worker(kind),None))
+                except BaseException as e:results.put((kind,e))
+            workers=[threading.Thread(target=wrapped,args=(k,)) for k in ("terminal","map","dup")]
+            for t in workers:t.start()
+            for t in workers:t.join(10);assert not t.is_alive()
+            done=[]
+            for _ in workers:
+                kind,error=results.get(timeout=1)
+                if error:raise error
+                done.append(kind)
             assert ready(db,2)==(not unknown) and not ready(db,3)
             rows.append(dict(unknown=bool(unknown),supported=True,completed_events=sorted(done),duplicate_and_stale_denied=True,ready=ready(db,2),new_generation_unready=True,actual_read_bytes=len(data)))
     return dict(evidence_class="ACTUAL_HOST_CONCURRENT_TERMINAL_CLOSURE",rows=rows,unknown_reference_absence_proven=False,native_devices=0,actual_qwen_bytes=0)
