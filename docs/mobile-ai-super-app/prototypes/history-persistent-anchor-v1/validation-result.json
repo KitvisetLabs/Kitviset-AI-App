@@ -1,0 +1,44 @@
+{
+  "evidence_class": "HOST_PERSISTENT_DELETION_ANCHOR_ROLLBACK_COUNTEREXAMPLE",
+  "rows": [
+    {
+      "mode": "delete anchor committed then cleanup fault",
+      "result": "cleanup-pending"
+    },
+    {
+      "mode": "normal reopen persistent tombstone denies receipt",
+      "result": "not-confirmed"
+    },
+    {
+      "mode": "normal reopen denies old ID retry",
+      "result": false
+    },
+    {
+      "mode": "restore old history with current anchor",
+      "result": true
+    },
+    {
+      "mode": "restored deleted receipt stays denied",
+      "result": "not-confirmed"
+    },
+    {
+      "mode": "unrelated beta receipt retained",
+      "result": "confirmed"
+    },
+    {
+      "mode": "simultaneous old history and anchor rollback resurrects receipt",
+      "result": "confirmed"
+    },
+    {
+      "mode": "missing anchor existing history",
+      "result": "denied"
+    }
+  ],
+  "sqlite_version": "3.46.1",
+  "physical_devices": 0,
+  "real_user_data": 0,
+  "crash_durability_claim": false,
+  "secure_monotonic_anchor": false,
+  "forensic_erasure_claim": false,
+  "production_boundary_enforced": false
+}

@@ -190,3 +190,5 @@ Observed actual 52513770532 stale serialized restore resurrects old receipt; ele
 
 ## 18:50 TH
 [Persistent host deletion anchor](mobile-ai-super-app/prototypes/history-persistent-anchor-v1/README.md) staged 49th host script, anchor persistence vs simultaneous rollback. Native/secure anti-rollback/physical P0 unknown, quant unchanged; common map retained.
+
+Observed actual 52514848009 SQLite separate files normal reopen and history-only restore safe within fixture, both old backups rollback resurrects receipt. Missing anchor denies; no durable secure monotonic proof. Next authentic chain vs freshness counterexample and native anchor evidence, quant unchanged.

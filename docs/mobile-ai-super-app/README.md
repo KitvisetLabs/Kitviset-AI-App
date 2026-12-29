@@ -393,4 +393,4 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 
 [Scoped deletion restore tombstone](prototypes/history-deletion-restore-v1/README.md) actual stale snapshot resurrected deletion, eleven volatile guard controls; all48 host scripts passed; no secure durable/native proof.
 
-[Persistent deletion anchor](prototypes/history-persistent-anchor-v1/README.md) staged normal restart and simultaneous rollback counterexample, no secure/native proof.
+[Persistent deletion anchor](prototypes/history-persistent-anchor-v1/README.md) actual normal restart guards, simultaneous rollback resurrects receipt; all49 host scripts passed; no secure/native proof.
