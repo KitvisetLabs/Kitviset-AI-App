@@ -1,0 +1,34 @@
+{
+  "evidence_class": "ACTUAL_HOST_GGUF_FILE_EXTENT_IDENTITY_CONTROL",
+  "rows": [
+    {
+      "case": "normal",
+      "unguarded_initial_size_parser": "preflight-only",
+      "guarded_verdict": "preflight-only",
+      "header_bytes_read": 268,
+      "initial_size": 16777648,
+      "post_descriptor_size": 16777648
+    },
+    {
+      "case": "truncate-after-initial-stat",
+      "unguarded_initial_size_parser": "preflight-only",
+      "guarded_verdict": "blocked-extent-changed",
+      "header_bytes_read": 268,
+      "initial_size": 16777648,
+      "post_descriptor_size": 16777647
+    },
+    {
+      "case": "replace-same-size",
+      "unguarded_initial_size_parser": "preflight-only",
+      "guarded_verdict": "blocked-path-identity",
+      "header_bytes_read": 268,
+      "initial_size": 16777648,
+      "post_descriptor_size": 16777648
+    }
+  ],
+  "synthetic_sparse_file": true,
+  "actual_qwen_bytes_read": 0,
+  "actual_model_runs": 0,
+  "native_devices": 0,
+  "continuous_immutability_proven": false
+}
