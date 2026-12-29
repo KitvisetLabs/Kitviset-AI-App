@@ -145,6 +145,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-terminal-closure-order-v1/order.py
           python docs/mobile-ai-super-app/prototypes/gguf-concurrent-terminal-closure-v1/concurrent.py
           python docs/mobile-ai-super-app/prototypes/gguf-atomic-release-register-v1/atomic.py
+          python docs/mobile-ai-super-app/prototypes/gguf-release-permission-transaction-v1/permit.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
