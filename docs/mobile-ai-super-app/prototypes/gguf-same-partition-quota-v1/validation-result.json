@@ -1,0 +1,92 @@
+{
+  "evidence_class": "ACTUAL_HOST_GGUF_SAME_PARTITION_RETAINED_QUOTA",
+  "rows": [
+    {
+      "case": "exact-all-retained",
+      "status": "host-installed-fixture",
+      "same_st_dev": true,
+      "required_logical": 41944336,
+      "copied_bytes": 16777648,
+      "old": {
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      "retained_source": {
+        "logical": 16777648,
+        "allocated": 4096
+      },
+      "installed": {
+        "logical": 16777648,
+        "allocated": 16781312
+      }
+    },
+    {
+      "case": "old-plus-new-only",
+      "status": "blocked-same-partition-quota",
+      "same_st_dev": true,
+      "required_logical": 41944336,
+      "copied_bytes": 0,
+      "old": {
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      "retained_source": {
+        "logical": 16777648,
+        "allocated": 4096
+      },
+      "installed": null
+    },
+    {
+      "case": "one-byte-short",
+      "status": "blocked-same-partition-quota",
+      "same_st_dev": true,
+      "required_logical": 41944336,
+      "copied_bytes": 0,
+      "old": {
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      "retained_source": {
+        "logical": 16777648,
+        "allocated": 4096
+      },
+      "installed": null
+    },
+    {
+      "case": "unknown",
+      "status": "blocked-same-partition-quota",
+      "same_st_dev": true,
+      "required_logical": 41944336,
+      "copied_bytes": 0,
+      "old": {
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      "retained_source": {
+        "logical": 16777648,
+        "allocated": 4096
+      },
+      "installed": null
+    },
+    {
+      "case": "final-revoked",
+      "status": "blocked-final-permit",
+      "same_st_dev": true,
+      "required_logical": 41944336,
+      "copied_bytes": 16777648,
+      "old": {
+        "logical": 8389040,
+        "allocated": 4096
+      },
+      "retained_source": {
+        "logical": 16777648,
+        "allocated": 4096
+      },
+      "installed": null
+    }
+  ],
+  "same_st_dev_fixture": true,
+  "actual_native_storage_capacity": null,
+  "actual_qwen_bytes": 0,
+  "native_devices": 0
+}

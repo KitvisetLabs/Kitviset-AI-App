@@ -325,3 +325,5 @@ Observed actual52545952797 inode accounting all86 host scripts. Base old+new uni
 
 ## 22:00 TH
 [Same-partition retained quota](mobile-ai-super-app/prototypes/gguf-same-partition-quota-v1/README.md) staged 87th host script, source+old+stage, no native/quant.
+
+Observed actual52547917389 5 same-partition quota controls all87. [Aggregate staging](mobile-ai-super-app/prototypes/gguf-aggregate-staging-quota-v1/README.md) staged 88th host script, no native/quant.
