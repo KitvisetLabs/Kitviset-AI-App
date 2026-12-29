@@ -1,0 +1,24 @@
+{
+  "evidence_class": "ACTUAL_HOST_RECEIVER_FD_LEASE",
+  "rows": [
+    {
+      "mode": "unsafe-sender-close",
+      "supported": true,
+      "sender_file_and_socket_closed": true,
+      "receiver_read_bytes": 18432,
+      "unsafe_release_before_receiver_close": true,
+      "known_receiver_close": true
+    },
+    {
+      "mode": "known-receiver-close",
+      "supported": true,
+      "sender_file_and_socket_closed": true,
+      "receiver_read_bytes": 18432,
+      "unsafe_release_before_receiver_close": false,
+      "known_receiver_close": true
+    }
+  ],
+  "unknown_reference_absence_proven": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
