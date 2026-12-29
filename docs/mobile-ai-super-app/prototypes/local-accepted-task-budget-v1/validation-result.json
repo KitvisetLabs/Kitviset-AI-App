@@ -1,0 +1,45 @@
+{
+  "evidence_class": "ACTUAL_HOST_LOCAL_ACCEPTED_OUTPUT_BUDGET_CONTRACT",
+  "rows": [
+    {
+      "case": "matched fixture",
+      "status": "host-fixture-only"
+    },
+    {
+      "case": "same score but all-optima substituted",
+      "status": "deny-output-mismatch"
+    },
+    {
+      "case": "remote QPU fallback",
+      "status": "deny-remote-route"
+    },
+    {
+      "case": "remote cheap API",
+      "status": "deny-remote-route"
+    },
+    {
+      "case": "unknown quality",
+      "status": "blocked-quality-unknown"
+    },
+    {
+      "case": "unknown measured peak",
+      "status": "blocked-memory-unknown"
+    },
+    {
+      "case": "over budget one byte",
+      "status": "deny-memory-budget"
+    },
+    {
+      "case": "claimed native without attestation",
+      "status": "blocked-native-evidence-not-attested"
+    }
+  ],
+  "synthetic_cap_bytes": 67108864,
+  "n64_packed_one_witness_min_bytes": 8,
+  "n64_packed_all_optima_bytes": 14660993127540724272,
+  "physical_devices": 0,
+  "actual_model_runs": 0,
+  "qpu_runs": 0,
+  "native_peak_bytes": null,
+  "native_admitted": false
+}
