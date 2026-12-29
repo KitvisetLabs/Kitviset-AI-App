@@ -27,17 +27,31 @@ class Session:
         self.prompt=prompt;self.limit=limit;self.partial=[];self.iterator=self.adapter.stream();self.state="running"
     def cancel(self):
         require(self.state=="running","not running")
-        self.iterator.close();self.iterator=None;self.partial=[];self.prompt=None;self.state="ready"
+        next_state="ready"
+        try:self.iterator.close()
+        except Exception:
+            next_state="faulted";raise
+        finally:
+            self.iterator=None;self.partial=[];self.prompt=None;self.state=next_state
+    def check_running_consent(self):
+        try:permitted=self.permission() is True
+        except Exception:permitted=False
+        if not permitted:
+            self.cancel()
+            raise ValueError("revoked during running operation")
     def finish(self,reason):
-        self.history.append({"prompt":self.prompt,"fixture_fragments":list(self.partial),"status":reason})
-        self.cancel();return reason
+        self.check_running_consent()
+        entry={"prompt":self.prompt,"fixture_fragments":list(self.partial),"status":reason}
+        self.cancel()
+        require(self.permission() is True,"revoked before history commit")
+        self.history.append(entry);return reason
     def tick(self):
         require(self.state=="running","not running")
-        if self.permission() is not True:
-            self.cancel();raise ValueError("revoked before next fragment")
+        self.check_running_consent()
         try:value=next(self.iterator)
         except StopIteration:return self.finish("completed")
         except Exception:self.cancel();raise
+        self.check_running_consent()
         self.partial.append(value)
         if len(self.partial)>=self.limit:return self.finish("bounded")
         return "fixture_fragment"

@@ -75,3 +75,5 @@ The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing
 
 ## 16:20 TH round
 [Local session fixture](mobile-ai-super-app/prototypes/local-session-lifecycle-v1/README.md) 4 positive/7 rejects, separate consent per fragment, cancel/discard and history clear, no remote. Host CI includes 19th test. Real adapter/device, asynchronous and storage tests pending; quant unchanged.
+
+[Supplemental mid-call consent/cleanup regression](mobile-ai-super-app/prototypes/local-session-lifecycle-v1/MIDCALL_REGRESSION.md) reproduced prior revoke-during-next and close-fault history leak; corrected rechecking and finally cleanup, 6 negatives/2 positives; original 4/7 unchanged. Added host CI 20th script. Async and physical device/runtime remain pending, quant unchanged.

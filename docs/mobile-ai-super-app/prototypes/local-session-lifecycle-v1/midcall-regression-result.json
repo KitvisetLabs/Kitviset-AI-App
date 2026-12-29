@@ -1,0 +1,52 @@
+{
+  "baseline_revocation": {
+    "baseline_revoked_mid_call_history_committed": 1
+  },
+  "baseline_close_fault": {
+    "baseline_close_fault_history_committed": 1,
+    "baseline_state": "running",
+    "baseline_partial": 1
+  },
+  "corrected": {
+    "evidence_class": "HOST_MID_CALL_CONSENT_AND_CLEANUP_REGRESSION",
+    "positive": [
+      "ordinary completed fixture after permission recovery",
+      "history clear and unload after completion"
+    ],
+    "negative": [
+      "revoked during adapter next before bounded commit",
+      "revoked during exhaustion before completed commit",
+      "manual cancel cleanup fault clears and faults session",
+      "faulted session cannot restart",
+      "bounded completion close failure not committed",
+      "permission callback failure cancels"
+    ],
+    "physical_devices": 0,
+    "actual_generated_tokens": 0,
+    "async_thread_safety": false,
+    "durable_history": false
+  },
+  "original_reexecuted": {
+    "evidence_class": "HOST_LOCAL_SESSION_LIFECYCLE_FIXTURE_ONLY",
+    "positive": [
+      "digest-verified local fixture load",
+      "cancel discards partial",
+      "bounded fixture completion",
+      "delete local history and unload"
+    ],
+    "negative": [
+      "unsupported backend",
+      "remote route",
+      "tampered model",
+      "invalid limit",
+      "unload during generation",
+      "revoked before next fragment",
+      "backend error fails closed"
+    ],
+    "fixture_fragment_attempts": 5,
+    "actual_generated_tokens": 0,
+    "physical_devices": 0,
+    "network_capture": false,
+    "durable_local_history": false
+  }
+}

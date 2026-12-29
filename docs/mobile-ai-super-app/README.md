@@ -334,3 +334,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Anchor identity continuity regression](prototypes/revocation-checkpoint-anchor-v1/IDENTITY_REGRESSION.md) 3 denies/2 positives on actual rebind counterexample; fixture policy, not production auth.
 
 [Local session lifecycle fixture](prototypes/local-session-lifecycle-v1/README.md): 4 positive/7 rejected, load, bounded fragments, cancel/revoke, unload/delete; no real inference or devices.
+
+[Mid-call lifecycle regression](prototypes/local-session-lifecycle-v1/MIDCALL_REGRESSION.md) actual two prior defects corrected, 6 negatives/2 positives, no real model/device/thread safety.
