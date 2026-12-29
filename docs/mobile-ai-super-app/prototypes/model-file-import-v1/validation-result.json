@@ -1,0 +1,57 @@
+{
+  "evidence_class": "HOST_SYNTHETIC_BOUNDED_FILE_IMPORT_ONLY",
+  "rows": [
+    {
+      "mode": "generated synthetic file",
+      "published": true,
+      "bytes": 2097159,
+      "max_source_read_request": 65536
+    },
+    {
+      "mode": "truncated",
+      "published": false
+    },
+    {
+      "mode": "oversize",
+      "published": false
+    },
+    {
+      "mode": "wrong digest",
+      "published": false
+    },
+    {
+      "mode": "interruption",
+      "published": false
+    },
+    {
+      "mode": "before publish fault",
+      "published": false
+    },
+    {
+      "mode": "existing destination",
+      "published": false
+    },
+    {
+      "mode": "existing symlink",
+      "published": false
+    },
+    {
+      "mode": "path traversal",
+      "published": false
+    },
+    {
+      "mode": "size limit",
+      "published": false
+    },
+    {
+      "mode": "nonbytes",
+      "published": false
+    }
+  ],
+  "real_model_bytes": 0,
+  "physical_devices": 0,
+  "measured_peak_ram": null,
+  "native_filesystem_claim": false,
+  "crash_durability_claim": false,
+  "directory_fsync": false
+}

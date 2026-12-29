@@ -140,3 +140,5 @@ Observed actual 52503999635 host validation success, 1 plan/1 hypothetical pass/
 Observed actual 52505106925 host validation success, raw retained, 4 prompts/10 criteria, two synthetic failed cases and nine invalid rejected. Physical/device/outputs zero; next bounded host file import safety, quant unchanged.
 
 [Bounded file import](mobile-ai-super-app/prototypes/model-file-import-v1/README.md) staged 38th host script; synthetic file only, no native/device/real weights, quant unchanged.
+
+Observed actual 52505673956 host file import success, raw retained, 2,097,159 synthetic bytes/max65,536 read request/ten negatives, no measured RAM, no real model or device/native proof; actual app-scoped storage/crash remains open, quant unchanged.
