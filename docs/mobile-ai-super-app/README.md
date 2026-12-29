@@ -373,4 +373,4 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 
 [Bounded host file import](prototypes/model-file-import-v1/README.md) actual synthetic 2,097,159-byte file, 64KiB source read requests and ten adverse controls; all38 host tests passed; no actual device/model memory.
 
-[File-backed model catalog](prototypes/model-file-catalog-v1/README.md) staged host orphan recovery and verified reuse, no real device/model.
+[File-backed model catalog](prototypes/model-file-catalog-v1/README.md) actual host nine file catalog controls, orphan re-open/reconcile and corruption denies; all39 host scripts passed, no native/model.

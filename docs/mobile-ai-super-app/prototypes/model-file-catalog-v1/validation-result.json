@@ -1,0 +1,105 @@
+{
+  "evidence_class": "HOST_FILE_CATALOG_ORPHAN_RECONCILIATION",
+  "rows": [
+    {
+      "mode": "initial install",
+      "result": "newly-published-file",
+      "counts": [
+        1,
+        1,
+        0
+      ],
+      "orphans": []
+    },
+    {
+      "mode": "same digest new revision",
+      "result": "reused-verified-file",
+      "counts": [
+        1,
+        2,
+        0
+      ],
+      "orphans": []
+    },
+    {
+      "mode": "immutable revision conflict",
+      "result": "denied",
+      "counts": [
+        1,
+        2,
+        0
+      ],
+      "orphans": []
+    },
+    {
+      "mode": "rollback after file publish",
+      "result": "orphan-retained",
+      "counts": [
+        1,
+        2,
+        0
+      ],
+      "orphans": [
+        "abd5eb7f0374e1357624265d57734b96c2bf66e14b6be6bc04f6c6a76da86f3b.blob"
+      ]
+    },
+    {
+      "mode": "normal reopen orphan detected",
+      "result": "retained",
+      "counts": [
+        1,
+        2,
+        0
+      ],
+      "orphans": [
+        "abd5eb7f0374e1357624265d57734b96c2bf66e14b6be6bc04f6c6a76da86f3b.blob"
+      ]
+    },
+    {
+      "mode": "verified orphan reconciliation",
+      "result": "reused-verified-file",
+      "counts": [
+        2,
+        3,
+        0
+      ],
+      "orphans": []
+    },
+    {
+      "mode": "acquire existing revision",
+      "result": "d53590327189242d743b60ee0dc79c45195b256e0f0e8906f6cef454bbaa393a.blob",
+      "counts": [
+        2,
+        3,
+        1
+      ],
+      "orphans": []
+    },
+    {
+      "mode": "corrupt file acquire",
+      "result": "denied",
+      "counts": [
+        2,
+        3,
+        1
+      ],
+      "orphans": []
+    },
+    {
+      "mode": "corrupt existing import",
+      "result": "denied",
+      "counts": [
+        2,
+        3,
+        1
+      ],
+      "orphans": []
+    }
+  ],
+  "real_model_bytes": 0,
+  "physical_devices": 0,
+  "native_filesystem_claim": false,
+  "crash_durability_claim": false,
+  "deletion_policy_implemented": false,
+  "concurrent_access_race_eliminated": false
+}
