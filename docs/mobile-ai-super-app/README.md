@@ -352,3 +352,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Owner mutation epoch coordinator](prototypes/owner-mutation-epoch-v1/README.md) actual delayed reply counterexample and 4 mutator invalidation negatives; fixture only, not enforced single production boundary.
 
 [Owner history commit fixture](prototypes/owner-history-commit-v1/README.md): actual check-then-append stale race pattern, 1 accepted/3 denied owner commit, no durable storage.
+
+[Worker-owner history composition](prototypes/owner-worker-history-v1/README.md): staged actual worker race and owner integration, CI pending.
