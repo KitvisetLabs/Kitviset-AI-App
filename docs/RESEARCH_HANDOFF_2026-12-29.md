@@ -287,3 +287,6 @@ Observed corrected actual52535433500 six restart cases all74 host scripts. Posit
 Observed actual52536888658 six selector ledger cases all75. [Independent final permit ledger](mobile-ai-super-app/prototypes/local-independent-permit-ledger-v1/README.md) staged 76th host script, native/quant unchanged.
 
 Observed actual52537246308 seven separate ledger cases all76 host scripts. Positive pre-revoke, captured/both revoked/selector-only rollback/missing permit/wrong final scope denied; both ordinary SQLite ledgers rollback resumes host output under synthetic fixture (adverse). SQLite3.46.1, no secure monotonic state/actual owner/native or quant evidence.
+
+## 21:10 TH
+[Protected capability gate](mobile-ai-super-app/prototypes/local-protected-capability-gate-v1/README.md) staged 77th host script, no native/quant.
