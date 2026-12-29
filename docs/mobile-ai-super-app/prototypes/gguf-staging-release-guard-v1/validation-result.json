@@ -1,0 +1,58 @@
+{
+  "evidence_class": "ACTUAL_HOST_STAGING_RELEASE_GUARD",
+  "rows": [
+    {
+      "fault": "none",
+      "status": "released",
+      "retained_logical": 1573728,
+      "required_logical": 2622736,
+      "copied": 1049008,
+      "lease_retained": false,
+      "retry": "reserved",
+      "stage_visible": false,
+      "published": false
+    },
+    {
+      "fault": "unlink",
+      "status": "retained-uncertain",
+      "retained_logical": 1573728,
+      "required_logical": 2622736,
+      "copied": 1049008,
+      "lease_retained": true,
+      "retry": "blocked-aggregate",
+      "stage_visible": true,
+      "published": false
+    },
+    {
+      "fault": "sync",
+      "status": "retained-uncertain",
+      "retained_logical": 1573728,
+      "required_logical": 2622736,
+      "copied": 1049008,
+      "lease_retained": true,
+      "retry": "blocked-aggregate",
+      "stage_visible": false,
+      "published": false
+    },
+    {
+      "fault": "replace",
+      "status": "retained-identity",
+      "retained_logical": 1573728,
+      "required_logical": 2622736,
+      "copied": 1049008,
+      "lease_retained": true,
+      "retry": "blocked-aggregate",
+      "stage_visible": true,
+      "published": false
+    },
+    {
+      "fault": "short",
+      "status": "blocked-aggregate",
+      "copied": 0,
+      "lease_retained": false
+    }
+  ],
+  "native_devices": 0,
+  "actual_qwen_bytes": 0,
+  "physical_capacity_authoritative": false
+}

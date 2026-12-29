@@ -1,0 +1,36 @@
+{
+  "evidence_class": "ACTUAL_HOST_CLEANUP_RECONCILE",
+  "rows": [
+    {
+      "case": "absent-with-intent",
+      "status": "released-after-reconcile",
+      "retry": "reserved",
+      "stage_visible": false,
+      "publication": false
+    },
+    {
+      "case": "present",
+      "status": "blocked-present-or-replaced",
+      "retry": "blocked-aggregate",
+      "stage_visible": true,
+      "publication": false
+    },
+    {
+      "case": "replacement",
+      "status": "blocked-present-or-replaced",
+      "retry": "blocked-aggregate",
+      "stage_visible": true,
+      "publication": false
+    },
+    {
+      "case": "absent-no-intent",
+      "status": "blocked-no-intent",
+      "retry": "blocked-aggregate",
+      "stage_visible": false,
+      "publication": false
+    }
+  ],
+  "protected_freshness": false,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0
+}
