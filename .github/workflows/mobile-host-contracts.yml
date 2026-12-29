@@ -58,6 +58,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/signed-local-session-integration-v1/digest_guard_regression.py
           python docs/mobile-ai-super-app/prototypes/cooperative-worker-session-v1/worker.py
           python docs/mobile-ai-super-app/prototypes/cooperative-worker-session-v1/cleanup_regression.py
+          python docs/mobile-ai-super-app/prototypes/owner-thread-route-gate-v1/rendezvous.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

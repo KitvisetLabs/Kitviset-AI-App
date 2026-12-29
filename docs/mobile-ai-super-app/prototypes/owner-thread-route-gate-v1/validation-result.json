@@ -1,0 +1,15 @@
+{
+  "evidence_class": "HOST_OWNER_THREAD_AUTHORIZATION_RENDEZVOUS_FIXTURE",
+  "positive": [
+    "owner verifies local route for worker"
+  ],
+  "negative": [
+    "direct cross-thread SQLite access rejected",
+    "owner revocation blocks late worker fragment",
+    "timeout denies and stale request not evaluated"
+  ],
+  "physical_devices": 0,
+  "actual_generated_tokens": 0,
+  "native_runtime": false,
+  "threadsafe_database_claim": false
+}

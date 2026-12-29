@@ -344,3 +344,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Cooperative worker cancellation fixture](prototypes/cooperative-worker-session-v1/README.md) reproduced concurrent old Session close fault; 2 positive/3 negative deterministic thread controls, no native stop/device proof.
 
 [Worker cleanup boundary](prototypes/cooperative-worker-session-v1/CLEANUP_REGRESSION.md): cancellation/revocation during close, injected fault prevents history; 1 positive and 4 negatives.
+
+[Owner-thread authorization rendezvous](prototypes/owner-thread-route-gate-v1/README.md): actual cross-thread SQLite rejection, 1 positive/3 negative bounded queue controls, host only.

@@ -87,3 +87,6 @@ The dedicated `.github/workflows/mobile-host-contracts.yml` runs all 10 existing
 [Worker cancellation](mobile-ai-super-app/prototypes/cooperative-worker-session-v1/README.md) prior concurrent close ValueError and partial retained observed; separate worker-owned iterator/cleanup, 2 positives/3 denies, late revoke/cancel no history. Host CI 23rd script. Real runtime native cancellation, OS async/device and quant scope still open.
 
 [Supplemental worker cleanup controls](mobile-ai-super-app/prototypes/cooperative-worker-session-v1/CLEANUP_REGRESSION.md) 1 positive/4 negatives, no history before successful close/consent, no native thread/runtime guarantee. 24th host CI script; actual local device P0, quant unchanged.
+
+## 16:50 TH
+[Owner-thread gate fixture](mobile-ai-super-app/prototypes/owner-thread-route-gate-v1/README.md) direct cross-thread SQL rejects, owner-mediated bool route succeeds, revoked/timeout deny, 1 positive/3 negative. 25th host test. Actual owner event loop, async OS/device P0 and quant clarification open.
