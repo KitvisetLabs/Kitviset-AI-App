@@ -1,0 +1,24 @@
+{
+  "evidence_class": "HOST_NETWORK_CHALLENGE_CONTRACT_ONLY",
+  "valid_plan": 1,
+  "synthetic_success_gate": 1,
+  "synthetic_failure_gate_cases": [
+    "offline.wifi_off",
+    "offline.route_unreachable",
+    "connected.route_reachable",
+    "connected.monitor_positive_control",
+    "connected.app_uid_attribution",
+    "connected.cloud_fallback_observed",
+    "connected.app_egress_attempts",
+    "connected.remote_inference_attempts"
+  ],
+  "invalid_records_rejected": [
+    "planned promotion",
+    "same capture",
+    "missing positive artifact",
+    "false pass despite Wi-Fi",
+    "unknown connected route"
+  ],
+  "physical_device_runs": 0,
+  "network_captures": 0
+}
