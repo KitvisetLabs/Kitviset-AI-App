@@ -1,0 +1,43 @@
+{
+  "evidence_class": "HOST_DESCRIPTOR_PATH_AND_INODE_MUTATION_CONTROLS",
+  "rows": [
+    {
+      "mode": "prior name reopened after replacement",
+      "prior_check_passed": true,
+      "read_tampered": true
+    },
+    {
+      "mode": "normal descriptor",
+      "verified": true
+    },
+    {
+      "mode": "path replacement after verified open",
+      "read_original": true,
+      "postcheck": true
+    },
+    {
+      "mode": "new open of replaced path",
+      "denied": true
+    },
+    {
+      "mode": "in-place mutation",
+      "read_tampered": true,
+      "postcheck": false
+    },
+    {
+      "mode": "transient mutation then restore",
+      "read_tampered": true,
+      "postcheck": true
+    },
+    {
+      "mode": "symlink to valid bytes",
+      "denied": true
+    }
+  ],
+  "real_model_bytes": 0,
+  "physical_devices": 0,
+  "native_runtime_fd_support": false,
+  "same_inode_mutation_eliminated": false,
+  "postcheck_proves_safe_read": false,
+  "actual_model_outputs": 0
+}

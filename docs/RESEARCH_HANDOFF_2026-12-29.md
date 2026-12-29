@@ -149,3 +149,5 @@ Observed actual 52505673956 host file import success, raw retained, 2,097,159 sy
 Observed actual 52506569722 success, nine host file catalog scenarios, verified orphan recovery on normal reopen, corruption deny and no overwrite. Next same-descriptor read/write race boundaries, native/mobile P0 and quant unchanged.
 
 [Descriptor mutation control](mobile-ai-super-app/prototypes/model-file-descriptor-v1/README.md) staged 40th host test; pre/post hash insufficiency hypothesis tested, no native/real model/quant progression.
+
+Observed actual 52507208862 host success, seven descriptor controls. Path reopening actual stale, same descriptor addresses replace but transient in-place mutation/restore bypasses postcheck. Require OS-enforced immutable/private snapshot, native FD capability and actual physical P0. Quant unchanged.
