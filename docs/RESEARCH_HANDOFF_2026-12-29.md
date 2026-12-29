@@ -124,3 +124,6 @@ Observed actual run 52501867531 success, raw JSON retained, prior direct verifie
 [Scoped receipt rendezvous](mobile-ai-super-app/prototypes/scoped-receipt-rendezvous-v1/README.md) staged 34th host script, actual CI pending. Native and quant unchanged.
 
 Observed 52502291214 actual 34 host scripts pass, raw JSON retained; nine channel/status outcomes incl delayed status invalidation and no payload replay. Next owner-issued actual revision-bound channel identity, secure durability/erasure; native P0 and quant clarification unchanged.
+
+## 17:40 TH
+[Qwen3 candidate P0](mobile-ai-super-app/benchmarks/offline-mvp-v1/QWEN3_P0_CANDIDATE_2026-12-29.md) published SHA/size confirmed metadata only, four Thai synthetic smoke prompts; candidate validators staged, no device/model bytes. Explicit radio off plus reachable monitored no-fallback run. Quant independent unchanged.

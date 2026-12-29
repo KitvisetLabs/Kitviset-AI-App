@@ -68,6 +68,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/worker-owner-transaction-v1/composition.py
           python docs/mobile-ai-super-app/prototypes/scoped-history-receipt-v1/receipt.py
           python docs/mobile-ai-super-app/prototypes/scoped-receipt-rendezvous-v1/rendezvous.py
+          python docs/mobile-ai-super-app/benchmarks/offline-mvp-v1/validate_candidate.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

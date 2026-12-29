@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "record_id": "KIT-MOBILE-OFFLINE-QWEN3-CANDIDATE-001",
+  "status": "planned",
+  "evidence_class": "documentation_review",
+  "device": {
+    "platform": null,
+    "device_model": null,
+    "soc": null,
+    "os_version": null,
+    "ram_bytes": null,
+    "available_storage_before_bytes": null,
+    "available_storage_after_bytes": null
+  },
+  "runtime": {
+    "name": "llama.cpp candidate",
+    "revision": "e7cf044795a45a80a7882f2399a462ab7135e521",
+    "backend": null,
+    "build_reference": null,
+    "license_url": "https://github.com/ggml-org/llama.cpp/blob/e7cf044795a45a80a7882f2399a462ab7135e521/LICENSE"
+  },
+  "model": {
+    "artifact_id": "Qwen/Qwen3-0.6B-GGUF/Qwen3-0.6B-Q4_K_M.gguf",
+    "revision": "8e42d41f70cb6c571f58c3f31bd9287b372d97cc",
+    "sha256": "b0638f08417a2d3c8652760462eb5407c6e30173cf9608ad0820757a281eea0e",
+    "format": "GGUF",
+    "quantization": "Q4_K_M",
+    "license_url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/blob/8e42d41f70cb6c571f58c3f31bd9287b372d97cc/Qwen3-0.6B-Q4_K_M.gguf",
+    "size_bytes": 396704416,
+    "verified_hash": null
+  },
+  "test": {
+    "prompt_set_sha256": null,
+    "generation_settings": null,
+    "repetitions": null,
+    "network_mode": "unknown",
+    "capture_method": null,
+    "capture_artifact": null,
+    "remote_inference_requests": null,
+    "offline_generated_text": null,
+    "cloud_fallback_observed": null,
+    "cancellation_test_passed": null,
+    "history_delete_passed": null
+  },
+  "metrics": {
+    "load_ms": null,
+    "time_to_first_token_ms": null,
+    "tokens_per_second": null,
+    "peak_ram_bytes": null,
+    "cancellation_latency_ms": null,
+    "battery_change_pct": null,
+    "peak_temperature_celsius": null,
+    "end_to_end_latency_ms": null
+  },
+  "offline_gate_passed": null,
+  "blockers": [
+    "No authorized actual Android/iOS device/build or telemetry; candidate only, no model bytes downloaded or verified.",
+    "Publisher Apache-2.0 label observed; review full model rights and exact file plus dependencies before redistribution/use; actual runtime compatibility unknown.",
+    "Explicit offline radio verification plus independent reachable-network monitored no-fallback control required."
+  ],
+  "source_snapshot": "qwen3-candidate-source-2026-12-29.json"
+}

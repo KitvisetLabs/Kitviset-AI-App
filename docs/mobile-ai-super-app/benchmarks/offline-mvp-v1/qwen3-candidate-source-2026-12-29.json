@@ -1,0 +1,23 @@
+{
+  "evidence_class": "PUBLISHER_METADATA_DOCUMENTATION_REVIEW_ONLY",
+  "accessed_date": "2026-12-29",
+  "publisher": "Qwen",
+  "artifact": "Qwen3-0.6B-Q4_K_M.gguf",
+  "revision": "8e42d41f70cb6c571f58c3f31bd9287b372d97cc",
+  "source_url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/blob/8e42d41f70cb6c571f58c3f31bd9287b372d97cc/Qwen3-0.6B-Q4_K_M.gguf",
+  "pointer_url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/raw/8e42d41f70cb6c571f58c3f31bd9287b372d97cc/Qwen3-0.6B-Q4_K_M.gguf",
+  "publisher_sha256": "b0638f08417a2d3c8652760462eb5407c6e30173cf9608ad0820757a281eea0e",
+  "publisher_size_bytes": 396704416,
+  "publisher_license_label": "apache-2.0",
+  "license_label_source": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/tree/8e42d41f70cb6c571f58c3f31bd9287b372d97cc",
+  "downloaded": false,
+  "byte_verified": false,
+  "redistributed": false,
+  "physical_device_runs": 0,
+  "network_source": {
+    "creator": "Google Pixel Phone Help",
+    "url": "https://support.google.com/pixelphone/answer/2819583",
+    "accessed_date": "2026-12-29",
+    "finding": "Airplane mode can leave remembered Wi-Fi and Bluetooth enabled; independently verify radios."
+  }
+}
