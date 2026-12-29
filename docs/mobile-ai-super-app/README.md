@@ -302,3 +302,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 
 ## Model Manager interface spike — 2026-12-29
 [ADR 0004 lifecycle reference](prototypes/model-manager-lifecycle-v1/README.md): 8 positive, 7 rejected negative host-side SQLite checks, zero real model or devices. P0 physical feasibility remains prior.
+
+[Mini App permission decision reference](prototypes/mini-app-policy-v1/README.md): 3 positive, 13 denied synthetic requests; no real sandbox/network/mobile execution.

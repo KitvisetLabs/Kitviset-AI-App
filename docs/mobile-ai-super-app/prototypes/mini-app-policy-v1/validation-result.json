@@ -1,0 +1,27 @@
+{
+  "evidence_class": "HOST_POLICY_CONTRACT_ONLY",
+  "positive": [
+    "local route",
+    "explicit non-inference network policy",
+    "selected file token"
+  ],
+  "negative_rejected": [
+    "unknown mandatory cap",
+    "initial network deny",
+    "approval absent",
+    "undeclared access",
+    "missing scope",
+    "remote route via inference",
+    "remote inference despite network grant",
+    "unclassified network request",
+    "network scope mismatch",
+    "different file token",
+    "other app cannot use grant",
+    "revocation",
+    "uninstalled app"
+  ],
+  "physical_devices": 0,
+  "network_requests": 0,
+  "actual_sandbox": false,
+  "signature_validation": false
+}

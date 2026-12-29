@@ -60,3 +60,6 @@ Reject packages with unknown mandatory capabilities, invalid signatures, incompa
 ## Revisit when
 
 A working package prototype exists on both platforms and a documented policy review confirms the intended distribution model.
+
+## Host reference 2026-12-29
+[Permission decision prototype](../prototypes/mini-app-policy-v1/README.md) verifies default deny, approved scoped grants, revocation and no remote inference under declared network capability; actual sandbox/host classification/signing/platform policy remain open.

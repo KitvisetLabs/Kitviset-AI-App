@@ -32,3 +32,5 @@ See [canonical scope audit](RESEARCH_SCOPE_AUDIT_2026-12-29.md). The root README
 
 ## 15:00 round — Model Manager interface
 [Lifecycle reference](mobile-ai-super-app/prototypes/model-manager-lifecycle-v1/README.md) actual host tests: 8 positive / 7 negative, SHA check, identity/digest separation, ref-preserving uninstall + explicit last cleanup. Prior P0 actual device/model blocked; next streamed atomic install + crash/concurrency tests in mobile sandbox. No quant source or live trading.
+
+[Mini App permission prototype](mobile-ai-super-app/prototypes/mini-app-policy-v1/README.md) 3 positive, 13 denied synthetic host decisions; no actual OS sandbox, network or inference. Next trusted host classification + signed package + device bypass test after P0. Quant scope unchanged.
