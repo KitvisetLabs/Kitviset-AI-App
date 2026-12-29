@@ -138,3 +138,5 @@ Observed actual 52503999635 host validation success, 1 plan/1 hypothetical pass/
 [Thai P0 smoke manual review](mobile-ai-super-app/benchmarks/offline-mvp-v1/THAI_SMOKE_REVIEW_2026-12-29.md) staged 37th host script, ten criteria and anti-hallucination/correction adverse controls; no actual device/output; quant independent unchanged.
 
 Observed actual 52505106925 host validation success, raw retained, 4 prompts/10 criteria, two synthetic failed cases and nine invalid rejected. Physical/device/outputs zero; next bounded host file import safety, quant unchanged.
+
+[Bounded file import](mobile-ai-super-app/prototypes/model-file-import-v1/README.md) staged 38th host script; synthetic file only, no native/device/real weights, quant unchanged.

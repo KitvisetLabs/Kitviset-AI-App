@@ -17,3 +17,5 @@ Publisher Qwen [exact candidate](https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/blo
 Companion [separate network challenge contract](NETWORK_CHALLENGE_2026-12-29.md) staged; no physical test.
 
 Companion [Thai manual output review contract](THAI_SMOKE_REVIEW_2026-12-29.md) staged; no actual model output.
+
+[Host bounded file import preflight](../../prototypes/model-file-import-v1/README.md) synthetic-only, actual CI pending; no model bytes/device memory claim.

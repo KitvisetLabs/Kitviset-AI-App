@@ -370,3 +370,5 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 [Separate offline and connected network challenge](benchmarks/offline-mvp-v1/NETWORK_CHALLENGE_2026-12-29.md): actual synthetic host contract: eight failed conditions/five invalid, all36 host scripts passed, no device/capture.
 
 [Thai P0 smoke manual review](benchmarks/offline-mvp-v1/THAI_SMOKE_REVIEW_2026-12-29.md) actual ten-criterion host contract, 2 synthetic failed cases/9 invalid, all37 host scripts passed; no model outputs.
+
+[Bounded host file import](prototypes/model-file-import-v1/README.md) staged synthetic file fixture, no device/real-model memory evidence.
