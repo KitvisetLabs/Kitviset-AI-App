@@ -120,3 +120,5 @@ Observed actual run 52500312968 success, raw JSON retained, seven cases; same un
 [Scoped history receipt query](mobile-ai-super-app/prototypes/scoped-history-receipt-v1/README.md) staged 33rd host script; test scope rebind misuse and status without payload replay. Native P0/quant clarification unchanged.
 
 Observed actual run 52501867531 success, raw JSON retained, prior direct verifier rebind misuse, 15 status/scoped controls; next scope-bound owner queue/status rendezvous; physical P0 and quant clarification remain open.
+
+[Scoped receipt rendezvous](mobile-ai-super-app/prototypes/scoped-receipt-rendezvous-v1/README.md) staged 34th host script, actual CI pending. Native and quant unchanged.
