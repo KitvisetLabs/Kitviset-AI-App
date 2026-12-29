@@ -1,0 +1,74 @@
+{
+  "evidence_class": "HOST_SCOPED_RECEIPT_STATUS_FIXTURE",
+  "baseline": {
+    "prior_store_rebound_to_another_current_verifier_accepts_old_receipt_retry": true
+  },
+  "rows": [
+    {
+      "mode": "alpha write",
+      "status": true
+    },
+    {
+      "mode": "beta same ID different content",
+      "status": true
+    },
+    {
+      "mode": "alpha status without payload",
+      "status": "confirmed"
+    },
+    {
+      "mode": "beta status without payload",
+      "status": "confirmed"
+    },
+    {
+      "mode": "cross-scope digest",
+      "status": "not-confirmed"
+    },
+    {
+      "mode": "missing receipt",
+      "status": "not-confirmed"
+    },
+    {
+      "mode": "wrong digest",
+      "status": "not-confirmed"
+    },
+    {
+      "mode": "injected insert rollback",
+      "status": false
+    },
+    {
+      "mode": "no receipt after rollback",
+      "status": "not-confirmed"
+    },
+    {
+      "mode": "scope rebinding",
+      "status": "denied"
+    },
+    {
+      "mode": "nonowner query",
+      "status": "denied"
+    },
+    {
+      "mode": "tampered receipt digest",
+      "status": "not-confirmed"
+    },
+    {
+      "mode": "revoked alpha status",
+      "status": "denied"
+    },
+    {
+      "mode": "beta independent current consent",
+      "status": true
+    },
+    {
+      "mode": "beta new confirmed status",
+      "status": "confirmed"
+    }
+  ],
+  "actual_generated_tokens": 0,
+  "physical_devices": 0,
+  "durable_storage": false,
+  "production_scope_authentication": false,
+  "status_returns_payload_or_digest": false,
+  "queue_integration": false
+}

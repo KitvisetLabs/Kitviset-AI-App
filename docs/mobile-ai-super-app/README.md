@@ -361,4 +361,4 @@ This is the separate mobile-platform workstream, not a replacement for the origi
 
 [Worker + owner transaction composition](prototypes/worker-owner-transaction-v1/README.md) actual seven-case composed host fixture, all 32 host tests passed.
 
-[Scoped owner receipt status](prototypes/scoped-history-receipt-v1/README.md) staged; actual CI pending.
+[Scoped owner receipt status](prototypes/scoped-history-receipt-v1/README.md) actual rebind misuse and 15 scoped receipt status scenarios; all33 host scripts passed.
