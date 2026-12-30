@@ -25,3 +25,5 @@ R52 expected 75/75/0, resolve all ten short publisher head refs. Truncated-as-fu
 R53 expected 79/79/0, four speech/alignment/stream safety references; actual [CI 52714052918](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52714052918) passed 79/79/0, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-79.json). No weights or runtime. Prior snapshots retained.
 
 R54 expected 86/86/0, five Guard and two unknown-rights draft refs; actual [CI 52715375079](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52715375079) passed 86/86/0, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-86.json). No weights or runtime. Prior snapshots retained.
+
+R55 expected 91/91/0, four Dory2.0 variants and one earlier Wan comparator; actual result pending CI. No weights or runtime. Prior snapshots retained.
