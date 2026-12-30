@@ -1,0 +1,74 @@
+{
+  "evidence_class": "ACTUAL_HOST_VERIFIED_ZERO_TERM_ENVELOPE",
+  "rows": [
+    {
+      "dimension": 8,
+      "format": "e",
+      "orders": 2,
+      "certified_orders": 2,
+      "max_joint_width": 0.006448110566356289,
+      "active_product_counts": [
+        3
+      ],
+      "skipped_zero_terms": 5
+    },
+    {
+      "dimension": 8,
+      "format": "f",
+      "orders": 2,
+      "certified_orders": 2,
+      "max_joint_width": 0.0017779396949114436,
+      "active_product_counts": [
+        3
+      ],
+      "skipped_zero_terms": 5
+    },
+    {
+      "dimension": 128,
+      "format": "e",
+      "orders": 2,
+      "certified_orders": 2,
+      "max_joint_width": 0.006448110566356289,
+      "active_product_counts": [
+        3
+      ],
+      "skipped_zero_terms": 125
+    },
+    {
+      "dimension": 128,
+      "format": "f",
+      "orders": 2,
+      "certified_orders": 2,
+      "max_joint_width": 0.0017779396952860547,
+      "active_product_counts": [
+        3
+      ],
+      "skipped_zero_terms": 125
+    },
+    {
+      "dimension": 768,
+      "format": "e",
+      "orders": 2,
+      "certified_orders": 2,
+      "max_joint_width": 0.006448110566356289,
+      "active_product_counts": [
+        3
+      ],
+      "skipped_zero_terms": 765
+    },
+    {
+      "dimension": 768,
+      "format": "f",
+      "orders": 2,
+      "certified_orders": 2,
+      "max_joint_width": 0.0017779396972839806,
+      "active_product_counts": [
+        3
+      ],
+      "skipped_zero_terms": 765
+    }
+  ],
+  "all_skipped_and_full_emulated_sums_equal": true,
+  "original_zero_cells_not_removed": true,
+  "no_native_or_model_inference": true
+}
