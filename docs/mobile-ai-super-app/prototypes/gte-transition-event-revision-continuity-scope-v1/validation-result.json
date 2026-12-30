@@ -1,0 +1,12 @@
+{
+  "evidence_class": "ACTUAL_HOST_EVENT_REVISION_CONTINUITY_SCOPE",
+  "event_count": 2,
+  "individually_valid_skipped_epoch_denied": true,
+  "individually_valid_wrong_revision_denied": true,
+  "caller_replaced_chain_pins_accept": true,
+  "independent_prior_pin_denies": true,
+  "protected_event_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}

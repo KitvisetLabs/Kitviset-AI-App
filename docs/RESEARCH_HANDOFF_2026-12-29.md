@@ -564,4 +564,4 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 [Event epoch/source scope](mobile-ai-super-app/prototypes/gte-transition-event-epoch-source-scope-v1/README.md) independent scoped per-event pin. Mobile host only; quant scope and native proof unresolved. Actual immutable host CI52831007264 passed; raw linked above. Independent epoch/source denies cross-scope, caller replacement accepts.
 
 ### 2026-12-31 ICT — R120 (Kanutsanan Pongpanna)
-[Event membership revision continuity](mobile-ai-super-app/prototypes/gte-transition-event-revision-continuity-scope-v1/README.md) independent paired epoch/revision. Mobile host only; quant scope and native proof unresolved. Source staged for actual host CI; no result yet.
+[Event membership revision continuity](mobile-ai-super-app/prototypes/gte-transition-event-revision-continuity-scope-v1/README.md) independent paired epoch/revision. Mobile host only; quant scope and native proof unresolved. Actual immutable host CI52832601018 passed; raw linked above. Continuity denies skipped epoch/wrong revision; independent prior pin denies alternate chain.
