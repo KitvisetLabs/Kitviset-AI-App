@@ -402,3 +402,5 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Typed synthetic quote consistency](mobile-ai-super-app/prototypes/typed-quote-consistency-v1/README.md). Actual CI52712399058 passed: 3 consistent controls retained, 5 prior ambiguous totals now denied incl included positive/unknown, Boolean epochs and missing currency; no actual business data. Raw linked. Canonical scope unchanged.
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Typed synthetic fulfillment and price status](mobile-ai-super-app/prototypes/typed-quote-fulfillment-v1/README.md). Actual CI52714184358 passed13 wholly synthetic fulfillment/status controls: subtotal332, pickup/included332, separate fixed361/distance398; missing fee only subtotal, volatile/phone-check/unknown price denies both. No real shop inputs. Raw linked. Canonical scope unchanged.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Typed synthetic route-basis exclusivity](mobile-ai-super-app/prototypes/typed-quote-route-basis-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.

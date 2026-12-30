@@ -173,6 +173,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/typed-synthetic-quote-v1/quote.py
           python docs/mobile-ai-super-app/prototypes/typed-quote-consistency-v1/consistency.py
           python docs/mobile-ai-super-app/prototypes/typed-quote-fulfillment-v1/fulfillment.py
+          python docs/mobile-ai-super-app/prototypes/typed-quote-route-basis-v1/route.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
