@@ -63,3 +63,5 @@ R70 actual host [run 52741556874](https://github.com/KitvisetLabs/Kitviset-AI-Ap
 
 ## R71 official revision intake
 197 full metadata references (+10). NVIDIA tabular and general text model variants, Alibaba ERank, Qwen sparse autoencoder pair, DeepSeek Prover math comparators (license label unknown despite LICENSE filename), and Wan media variant. Official exact revision/rights metadata per row, no device, model execution, or weight transfer. Host validation pending.
+
+R71 actual host [run 52742769671](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52742769671) verified 197/197 full,12 code references,2 unknown license fields,9 negative controls. [Archived actual artifact](structural-validation-result-197.json); no weights or native device.
