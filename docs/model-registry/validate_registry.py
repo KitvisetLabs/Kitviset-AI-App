@@ -26,10 +26,10 @@ def validate(record):
     return dict(models=len(seen),full=full,abbreviated=short,code=len(code_ids),code_license_unknown=sum(c.get("license") is None for c in record["code_repositories"]))
 def packet():
     r=json.loads((ROOT/"open-model-registry-2026-12-30.json").read_text());observed=validate(r)
-    assert observed==dict(models=35,full=26,abbreviated=9,code=12,code_license_unknown=2)
+    assert observed==dict(models=37,full=28,abbreviated=9,code=12,code_license_unknown=2)
     cases={"duplicate_model":lambda x:x["models"].append(copy.deepcopy(x["models"][0])),
            "floating_main":lambda x:x["models"][0].update(source_card="https://huggingface.co/Qwen/Qwen3.5-9B/tree/main"),
-           "wrong_precision_source":lambda x:x["models"][-1].update(source_card=x["models"][28]["source_card"]),
+           "wrong_precision_source":lambda x:x["models"][-1].update(source_card=x["models"][-2]["source_card"]),
            "abbreviated_as_full":lambda x:x["models"][11].update(revision_status="full observed revision"),
            "license_missing":lambda x:x["models"][0].update(license_label=""),
            "fake_weight_proof":lambda x:x["models"][0].update(actual_weight_bytes_verified=True),
