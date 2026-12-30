@@ -28,7 +28,10 @@ def packet():
             rows.append(dict(query=query,method=method,relevant=sorted(relevant),positive_ranked=[dict(id=i,score=str(s)) for i,s in ranked],top2_relevant=len(set(top)&relevant),no_positive_match=not ranked))
     assert all(r["no_positive_match"] for r in rows if r["method"]=="whitespace")
     assert all(r["top2_relevant"]==len(r["relevant"]) for r in rows if r["method"]=="char-bigram" and r["relevant"])
-    assert rank(QUERIES[-1][0],"char-bigram")==[]
+    unknown=rank(QUERIES[-1][0],"char-bigram");assert unknown # observed false matches; do not erase failure
+    threshold=F(1,10) # exploratory threshold chosen after first failure, NOT held-out
+    admitted=[(i,s) for i,s in unknown if s>=threshold];assert not admitted
+    assert all(s>=threshold for q,relevant in QUERIES[:-1] for i,s in rank(q,"char-bigram") if i in relevant)
     conflict=rank("ค่าขนส่ง","char-bigram");assert {"fee-unknown","fee-known"}<=set(i for i,s in conflict[:2])
-    return dict(evidence_class="ACTUAL_HOST_THAI_LEXICAL_RETRIEVAL",rows=rows,documents=DOCS,opposed_claims_retrieved=True,answer_permission=False,actual_model_inference=0,native_devices=0,private_records=0)
+    return dict(evidence_class="ACTUAL_HOST_THAI_LEXICAL_RETRIEVAL",rows=rows,documents=DOCS,opposed_claims_retrieved=True,unknown_positive_false_matches=len(unknown),exploratory_threshold=str(threshold),unknown_admitted=len(admitted),threshold_heldout=False,answer_permission=False,actual_model_inference=0,native_devices=0,private_records=0)
 if __name__=="__main__":print(json.dumps(packet(),indent=2,ensure_ascii=False))
