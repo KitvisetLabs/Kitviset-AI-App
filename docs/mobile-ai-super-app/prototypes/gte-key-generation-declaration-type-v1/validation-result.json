@@ -1,0 +1,12 @@
+{
+  "evidence_class": "ACTUAL_HOST_KEY_GENERATION_DECLARATION_TYPE",
+  "exact_pair_valid": true,
+  "legacy_float_and_list_aliases_accepted": true,
+  "strict_aliases_denied": true,
+  "other_negatives": 5,
+  "public_fixture_key": true,
+  "protected_rotation_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
