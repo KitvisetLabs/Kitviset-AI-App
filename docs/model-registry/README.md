@@ -4,6 +4,7 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 ## R88 current intake — 291/291 full revision refs unchanged
+Actual host structure [archived result](structural-validation-result-291-r88.json), [CI](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52771387933): nine adverse controls rejected; no weights/device.
 All five official publisher lists reopened; 10 prior historical model trees not available, [intake audit](r88-publisher-intake-audit.json). No new exact verified source; metadata registry remains byte-identical. No weights or runtime.
 
 
