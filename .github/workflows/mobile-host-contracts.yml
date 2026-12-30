@@ -184,6 +184,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-fp16-near-tie-v1/rank.py
           python docs/mobile-ai-super-app/prototypes/gte-fp16-rounding-cell-v1/cell.py
           python docs/mobile-ai-super-app/prototypes/gte-fp16-signed-dot-cell-v1/dot.py
+          python docs/mobile-ai-super-app/prototypes/gte-fp16-signed-cosine-v1/cosine.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
