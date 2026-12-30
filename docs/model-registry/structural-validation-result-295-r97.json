@@ -1,0 +1,60 @@
+{
+  "round": "R97",
+  "owner": "Kanutsanan Pongpanna",
+  "source_commit": "f67858bd8feb013b5d2de9aae0015aece1e9b458",
+  "workflow_run": 52792912753,
+  "job": 163410530230,
+  "registry_blob": "340168eb6de2a3810daf8196cbd8a93b7d1848d9",
+  "actual_result": {
+    "evidence_class": "ACTUAL_HOST_MODEL_REGISTRY_STRUCTURE",
+    "observed": {
+      "models": 295,
+      "full": 295,
+      "abbreviated": 0,
+      "code": 12,
+      "code_license_unknown": 2
+    },
+    "negative_controls": [
+      {
+        "case": "duplicate_model",
+        "reason": "model identity"
+      },
+      {
+        "case": "floating_main",
+        "reason": "source scope"
+      },
+      {
+        "case": "wrong_precision_source",
+        "reason": "source scope"
+      },
+      {
+        "case": "abbreviated_as_full",
+        "reason": "revision/class"
+      },
+      {
+        "case": "license_missing",
+        "reason": "license metadata"
+      },
+      {
+        "case": "fake_weight_proof",
+        "reason": "unsupported promotion"
+      },
+      {
+        "case": "fake_native_benchmark",
+        "reason": "unsupported promotion"
+      },
+      {
+        "case": "runtime_promotion",
+        "reason": "unsupported promotion"
+      },
+      {
+        "case": "code_revision_mismatch",
+        "reason": "code scope"
+      }
+    ],
+    "network_requests": 0,
+    "weights_downloaded": 0,
+    "native_devices": 0,
+    "authorization": false
+  }
+}
