@@ -1,0 +1,13 @@
+{
+  "evidence_class": "ACTUAL_HOST_SIGNED_WIRE_SCOPE",
+  "canonical_valid": true,
+  "parsed_duplicate_and_whitespace_alias_accepted": true,
+  "canonical_wire_scope_denies_both": true,
+  "duplicate_signed_raw_denied": true,
+  "non_map_denied": true,
+  "public_fixture_key": true,
+  "protected_freshness": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
