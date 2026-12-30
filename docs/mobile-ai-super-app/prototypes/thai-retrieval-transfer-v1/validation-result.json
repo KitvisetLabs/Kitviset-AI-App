@@ -1,0 +1,189 @@
+{
+  "evidence_class": "ACTUAL_HOST_THAI_RETRIEVAL_TRANSFER",
+  "rows": [
+    {
+      "query": "มารับหญ้าสดเอง",
+      "kind": "paraphrase",
+      "relevant": [
+        "fresh-pickup"
+      ],
+      "ranked": [
+        {
+          "id": "fresh-pickup",
+          "score": "3/7"
+        },
+        {
+          "id": "dry-delivery",
+          "score": "3/25"
+        }
+      ],
+      "admitted": [
+        "dry-delivery",
+        "fresh-pickup"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 0,
+      "answer_authorized": false
+    },
+    {
+      "query": "ส่งพัสดุไปไร่",
+      "kind": "unrelated-shared-terms",
+      "relevant": [],
+      "ranked": [
+        {
+          "id": "dry-delivery",
+          "score": "2/7"
+        },
+        {
+          "id": "fee-known",
+          "score": "2/25"
+        },
+        {
+          "id": "fee-unknown",
+          "score": "2/27"
+        },
+        {
+          "id": "fresh-pickup",
+          "score": "1/28"
+        }
+      ],
+      "admitted": [
+        "dry-delivery"
+      ],
+      "true_positive": 0,
+      "false_positive": 1,
+      "false_negative": 0,
+      "answer_authorized": false
+    },
+    {
+      "query": "ราคาเท่าไหร่",
+      "kind": "unknown-price",
+      "relevant": [],
+      "ranked": [
+        {
+          "id": "fee-known",
+          "score": "1/12"
+        },
+        {
+          "id": "fee-unknown",
+          "score": "1/13"
+        },
+        {
+          "id": "dry-delivery",
+          "score": "1/25"
+        }
+      ],
+      "admitted": [],
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "answer_authorized": false
+    },
+    {
+      "query": "รับหญ้าสดราคาเท่าไร",
+      "kind": "topic-not-price-proof",
+      "relevant": [
+        "fresh-pickup"
+      ],
+      "ranked": [
+        {
+          "id": "fresh-pickup",
+          "score": "8/27"
+        },
+        {
+          "id": "dry-delivery",
+          "score": "4/29"
+        },
+        {
+          "id": "fee-known",
+          "score": "2/31"
+        },
+        {
+          "id": "fee-unknown",
+          "score": "2/33"
+        }
+      ],
+      "admitted": [
+        "dry-delivery",
+        "fresh-pickup"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 0,
+      "answer_authorized": false
+    },
+    {
+      "query": "ค่าขนส่งไม่แน่นอน",
+      "kind": "conflicting-topic",
+      "relevant": [
+        "fee-known",
+        "fee-unknown"
+      ],
+      "ranked": [
+        {
+          "id": "fee-unknown",
+          "score": "10/23"
+        },
+        {
+          "id": "fee-known",
+          "score": "7/24"
+        },
+        {
+          "id": "dry-delivery",
+          "score": "3/28"
+        }
+      ],
+      "admitted": [
+        "dry-delivery",
+        "fee-known",
+        "fee-unknown"
+      ],
+      "true_positive": 2,
+      "false_positive": 1,
+      "false_negative": 0,
+      "answer_authorized": false
+    },
+    {
+      "query": "ไม่รับหญ้าสด",
+      "kind": "negated-topic",
+      "relevant": [
+        "fresh-pickup"
+      ],
+      "ranked": [
+        {
+          "id": "fresh-pickup",
+          "score": "2/5"
+        },
+        {
+          "id": "dry-delivery",
+          "score": "3/23"
+        },
+        {
+          "id": "fee-unknown",
+          "score": "1/13"
+        }
+      ],
+      "admitted": [
+        "dry-delivery",
+        "fresh-pickup"
+      ],
+      "true_positive": 1,
+      "false_positive": 1,
+      "false_negative": 0,
+      "answer_authorized": false
+    }
+  ],
+  "threshold": "1/10",
+  "threshold_changed": false,
+  "synthetic_query_holdout_only": true,
+  "corpus_unchanged": true,
+  "totals": {
+    "true_positive": 5,
+    "false_positive": 5,
+    "false_negative": 0
+  },
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "private_records": 0
+}
