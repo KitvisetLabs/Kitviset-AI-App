@@ -172,6 +172,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/thai-claim-root-selector-v1/selector.py
           python docs/mobile-ai-super-app/prototypes/typed-synthetic-quote-v1/quote.py
           python docs/mobile-ai-super-app/prototypes/typed-quote-consistency-v1/consistency.py
+          python docs/mobile-ai-super-app/prototypes/typed-quote-fulfillment-v1/fulfillment.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
