@@ -1,0 +1,13 @@
+{
+  "evidence_class": "ACTUAL_HOST_SIGNED_KEY_EXPECTATION_SCOPE",
+  "baseline_valid": true,
+  "caller_selected_other_key_valid": true,
+  "independent_expected_key_denies_other": true,
+  "caller_rehash_other_key_revives": true,
+  "signature_key_mismatch_denied": true,
+  "public_fixture_keys": true,
+  "actual_protected_key_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
