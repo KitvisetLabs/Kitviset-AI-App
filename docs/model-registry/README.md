@@ -4,6 +4,7 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 ## R83 current intake — 282/282 full revision refs
+Actual host structure [archived result](structural-validation-result-282.json), [CI](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52761925530): 9 adverse controls rejected. No weight or device benchmark.
 Historical comparisons (not release claims): [Qwen/Qwen3-Coder-Next-GGUF](https://huggingface.co/Qwen/Qwen3-Coder-Next-GGUF/tree/b82fb7382639d97b38fa7672e526c760c2fb358e) — apache-2.0; [Qwen/Qwen3-Coder-Next](https://huggingface.co/Qwen/Qwen3-Coder-Next/tree/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb) — apache-2.0; [Qwen/Qwen3-Coder-Next-Base](https://huggingface.co/Qwen/Qwen3-Coder-Next-Base/tree/1b6df59d5f75ab51edb9ad8cb3ea69c5d0aedd57) — apache-2.0; [Qwen/Qwen3-Coder-Next-FP8](https://huggingface.co/Qwen/Qwen3-Coder-Next-FP8/tree/da6e2ed27304dd39abadd9c82ef50e8de67bdd4c) — apache-2.0; [deepseek-ai/DeepSeek-Coder-V2-Instruct](https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Instruct/tree/2453c79a2a0947968a054947b53daa598cb3be52) — deepseek-license; [deepseek-ai/DeepSeek-V2-Chat-0628](https://huggingface.co/deepseek-ai/DeepSeek-V2-Chat-0628/tree/5d09e272c2b223830f4e84359cd9dd047a5d7c78) — deepseek; [deepseek-ai/DeepSeek-Coder-V2-Base](https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Base/tree/37fd535b81922b9f67b37866899fdab3abde2390) — deepseek-license. [Intake audit](r83-publisher-intake-audit.json), 3 exact trees unavailable; no weight bytes, license entitlement, deployment or runtime.
 
 
