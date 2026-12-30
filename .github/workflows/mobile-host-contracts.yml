@@ -197,6 +197,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-sparse-fp16-row-wire-v1/wire.py
           python docs/mobile-ai-super-app/prototypes/gte-streamed-sparse-intersection-v1/merge.py
           python docs/mobile-ai-super-app/prototypes/gte-paired-streamed-row-cost-v1/cost.py
+          python docs/mobile-ai-super-app/prototypes/gte-streamed-overlap-crossover-v1/crossover.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

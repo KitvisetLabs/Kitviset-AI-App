@@ -1,0 +1,6 @@
+# Streamed overlap and wire crossover — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R77 paired streamed row cost](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/6563aa1b4130637f573399f9c3350699a6f0c113) observed density-dependent timing. New width768 fixed two-row counts k64,380,381,382 with matched or disjoint indices. SPV1 two-row bytes24+8k vs fixed dense3072, equality k381; identical sparse byte counts across overlap pairs but dot match and arithmetic work differ. Exact identity/digest routes and three alternating host timing pairs, preencoded inputs/cache uncontrolled. No timing crossover universal assertion.
+
+Proposed until immutable CI. Run `python docs/mobile-ai-super-app/prototypes/gte-streamed-overlap-crossover-v1/crossover.py`. Raw after execution. [R60 external GTE/MIRACL source](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/1f6411ed508ec6700a7d07f9005c200714ba927f) distinct, no model inference/native runtime/storage promise/finance. Abhidhamma conditional lens: byte crossover exact but processing depends on overlap; retain negative cases. Doctrine not proof. Next: include encoding/setup and repeated independently predeclared density/overlap route selection. Mobile local-only and quant separate.
