@@ -508,3 +508,6 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy stable context expiry policy](mobile-ai-super-app/prototypes/gte-stable-context-expiry-policy-pin-v1/README.md). Actual immutable host CI52799564093 passed: independent policy pin denies altered ceiling and context; unchanged policy denies extension, co-replaced expected pins revive. Public toy key, protected policy source null. Raw linked. Canonical scope unchanged.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy expiry policy source scope](mobile-ai-super-app/prototypes/gte-expiry-policy-source-scope-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
