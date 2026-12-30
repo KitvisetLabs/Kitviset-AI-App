@@ -1,0 +1,12 @@
+{
+  "evidence_class": "ACTUAL_HOST_REPLAY_NAMESPACE_SCOPE",
+  "global_nonce_blocks_second_context": true,
+  "scoped_namespace_accepts_two_declared_contexts": true,
+  "per_context_replays_denied": true,
+  "rollback_revives": true,
+  "namespace_policy_not_interchangeable": true,
+  "protected_replay_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
