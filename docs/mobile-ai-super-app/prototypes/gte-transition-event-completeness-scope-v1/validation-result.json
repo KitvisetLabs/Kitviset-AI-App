@@ -1,0 +1,11 @@
+{
+  "evidence_class": "ACTUAL_HOST_EVENT_COMPLETENESS_SCOPE",
+  "unique_novel_omitted_event_and_next_self_rehash_revives": true,
+  "independent_event_pin_denies": true,
+  "independent_next_pin_denies": true,
+  "correct_fresh_valid_old_denied": true,
+  "protected_event_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
