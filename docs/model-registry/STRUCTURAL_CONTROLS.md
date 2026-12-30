@@ -16,4 +16,4 @@ R48 expected 55/53/2 after 10 prior short→exact resolution; two source access 
 
 R49 expected 61/59/2 with six exact new comparator/variant refs; actual [CI 52708763689](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52708763689) passed 61/59/2, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-61.json); no weights, network, native devices or authorization. Prior resolved55 result retained.
 
-R50 expected 64/61/3; two exact E4B variants, one short dependent draft, CI pending. Preserve archive R49.
+R50 expected 64/61/3; two exact E4B variants, one short dependent draft, actual [CI 52709599021](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52709599021) passed 64/61/3, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-64.json); no weights, network, native devices or authorization. Preserve archive R49.
