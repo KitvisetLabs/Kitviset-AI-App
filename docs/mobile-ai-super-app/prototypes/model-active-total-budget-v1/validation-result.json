@@ -1,0 +1,123 @@
+{
+  "evidence_class": "ACTUAL_HOST_NOMINAL_MODEL_BUDGET_ARITHMETIC",
+  "rows": [
+    {
+      "model": "Qwen4-35B-A3B-FP8",
+      "cap_synthetic_bytes": 8000000000,
+      "uniform_precision_bits": 8,
+      "active_only_bytes": 3000000000,
+      "total_core_bytes": 35000000000,
+      "core_plus_explicit_card_extras_bytes": 57000000000,
+      "active_only_fits": true,
+      "core_fits": false,
+      "core_plus_extras_fits": false,
+      "actual_device_eligible": false
+    },
+    {
+      "model": "Qwen4-35B-A3B-FP8",
+      "cap_synthetic_bytes": 16000000000,
+      "uniform_precision_bits": 8,
+      "active_only_bytes": 3000000000,
+      "total_core_bytes": 35000000000,
+      "core_plus_explicit_card_extras_bytes": 57000000000,
+      "active_only_fits": true,
+      "core_fits": false,
+      "core_plus_extras_fits": false,
+      "actual_device_eligible": false
+    },
+    {
+      "model": "Qwen4-35B-A3B-FP8",
+      "cap_synthetic_bytes": 64000000000,
+      "uniform_precision_bits": 8,
+      "active_only_bytes": 3000000000,
+      "total_core_bytes": 35000000000,
+      "core_plus_explicit_card_extras_bytes": 57000000000,
+      "active_only_fits": true,
+      "core_fits": true,
+      "core_plus_extras_fits": true,
+      "actual_device_eligible": false
+    },
+    {
+      "model": "Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "cap_synthetic_bytes": 8000000000,
+      "uniform_precision_bits": 16,
+      "active_only_bytes": 24000000000,
+      "total_core_bytes": 240000000000,
+      "core_plus_explicit_card_extras_bytes": 240000000000,
+      "active_only_fits": false,
+      "core_fits": false,
+      "core_plus_extras_fits": false,
+      "actual_device_eligible": false
+    },
+    {
+      "model": "Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "cap_synthetic_bytes": 16000000000,
+      "uniform_precision_bits": 16,
+      "active_only_bytes": 24000000000,
+      "total_core_bytes": 240000000000,
+      "core_plus_explicit_card_extras_bytes": 240000000000,
+      "active_only_fits": false,
+      "core_fits": false,
+      "core_plus_extras_fits": false,
+      "actual_device_eligible": false
+    },
+    {
+      "model": "Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "cap_synthetic_bytes": 64000000000,
+      "uniform_precision_bits": 16,
+      "active_only_bytes": 24000000000,
+      "total_core_bytes": 240000000000,
+      "core_plus_explicit_card_extras_bytes": 240000000000,
+      "active_only_fits": true,
+      "core_fits": false,
+      "core_plus_extras_fits": false,
+      "actual_device_eligible": false
+    },
+    {
+      "model": "Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+      "cap_synthetic_bytes": 8000000000,
+      "uniform_precision_bits": 4,
+      "active_only_bytes": 6000000000,
+      "total_core_bytes": 60000000000,
+      "core_plus_explicit_card_extras_bytes": 60000000000,
+      "active_only_fits": true,
+      "core_fits": false,
+      "core_plus_extras_fits": false,
+      "actual_device_eligible": false
+    },
+    {
+      "model": "Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+      "cap_synthetic_bytes": 16000000000,
+      "uniform_precision_bits": 4,
+      "active_only_bytes": 6000000000,
+      "total_core_bytes": 60000000000,
+      "core_plus_explicit_card_extras_bytes": 60000000000,
+      "active_only_fits": true,
+      "core_fits": false,
+      "core_plus_extras_fits": false,
+      "actual_device_eligible": false
+    },
+    {
+      "model": "Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+      "cap_synthetic_bytes": 64000000000,
+      "uniform_precision_bits": 4,
+      "active_only_bytes": 6000000000,
+      "total_core_bytes": 60000000000,
+      "core_plus_explicit_card_extras_bytes": 60000000000,
+      "active_only_fits": true,
+      "core_fits": true,
+      "core_plus_extras_fits": true,
+      "actual_device_eligible": false
+    }
+  ],
+  "small_candidate": {
+    "model": "Qwen3-0.6B-Q4_K_M",
+    "publisher_size_label": "397 MB",
+    "actual_bytes_verified": null,
+    "device_eligible": false
+  },
+  "actual_device_capacity": null,
+  "actual_runtime_memory": null,
+  "weights_downloaded": 0,
+  "native_devices": 0
+}
