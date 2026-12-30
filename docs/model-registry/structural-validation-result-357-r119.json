@@ -1,0 +1,55 @@
+{
+  "source_commit": "d1b2a80d85787b57935cde8c5259816039087964",
+  "workflow_run": 52830886245,
+  "job_id": 163540038084,
+  "evidence_class": "ACTUAL_HOST_MODEL_REGISTRY_STRUCTURE",
+  "observed": {
+    "models": 357,
+    "full": 357,
+    "abbreviated": 0,
+    "code": 12,
+    "code_license_unknown": 2
+  },
+  "negative_controls": [
+    {
+      "case": "duplicate_model",
+      "reason": "model identity"
+    },
+    {
+      "case": "floating_main",
+      "reason": "source scope"
+    },
+    {
+      "case": "wrong_precision_source",
+      "reason": "source scope"
+    },
+    {
+      "case": "abbreviated_as_full",
+      "reason": "revision/class"
+    },
+    {
+      "case": "license_missing",
+      "reason": "license metadata"
+    },
+    {
+      "case": "fake_weight_proof",
+      "reason": "unsupported promotion"
+    },
+    {
+      "case": "fake_native_benchmark",
+      "reason": "unsupported promotion"
+    },
+    {
+      "case": "runtime_promotion",
+      "reason": "unsupported promotion"
+    },
+    {
+      "case": "code_revision_mismatch",
+      "reason": "code scope"
+    }
+  ],
+  "network_requests": 0,
+  "weights_downloaded": 0,
+  "native_devices": 0,
+  "authorization": false
+}
