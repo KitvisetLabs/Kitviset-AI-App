@@ -1,0 +1,102 @@
+{
+  "evidence_class": "ACTUAL_HOST_GTE_DENSE_AXIS_THAI_BUDGET",
+  "rows": [
+    {
+      "batch": 3,
+      "requested_width": 128,
+      "prior_axis_rows": 3,
+      "prior_axis_width": 768,
+      "prior_axis_accepted": false,
+      "correct_rows": 3,
+      "correct_width": 128,
+      "stable_passage_ids": true,
+      "finite_unit_norm": true,
+      "wrong_id_zero_nonfinite_denied": 3
+    },
+    {
+      "batch": 3,
+      "requested_width": 256,
+      "prior_axis_rows": 3,
+      "prior_axis_width": 768,
+      "prior_axis_accepted": false,
+      "correct_rows": 3,
+      "correct_width": 256,
+      "stable_passage_ids": true,
+      "finite_unit_norm": true,
+      "wrong_id_zero_nonfinite_denied": 3
+    },
+    {
+      "batch": 3,
+      "requested_width": 768,
+      "prior_axis_rows": 3,
+      "prior_axis_width": 768,
+      "prior_axis_accepted": true,
+      "correct_rows": 3,
+      "correct_width": 768,
+      "stable_passage_ids": true,
+      "finite_unit_norm": true,
+      "wrong_id_zero_nonfinite_denied": 3
+    },
+    {
+      "batch": 130,
+      "requested_width": 128,
+      "prior_axis_rows": 128,
+      "prior_axis_width": 768,
+      "prior_axis_accepted": false,
+      "correct_rows": 130,
+      "correct_width": 128,
+      "stable_passage_ids": true,
+      "finite_unit_norm": true,
+      "wrong_id_zero_nonfinite_denied": 3
+    },
+    {
+      "batch": 130,
+      "requested_width": 256,
+      "prior_axis_rows": 130,
+      "prior_axis_width": 768,
+      "prior_axis_accepted": false,
+      "correct_rows": 130,
+      "correct_width": 256,
+      "stable_passage_ids": true,
+      "finite_unit_norm": true,
+      "wrong_id_zero_nonfinite_denied": 3
+    },
+    {
+      "batch": 130,
+      "requested_width": 768,
+      "prior_axis_rows": 130,
+      "prior_axis_width": 768,
+      "prior_axis_accepted": true,
+      "correct_rows": 130,
+      "correct_width": 768,
+      "stable_passage_ids": true,
+      "finite_unit_norm": true,
+      "wrong_id_zero_nonfinite_denied": 3
+    }
+  ],
+  "external_metadata": {
+    "miracl_th_dev_queries": 733,
+    "corpus_passages": 542166,
+    "anserini_bm25_ndcg_at10": 0.4838,
+    "anserini_bm25_recall_at100": 0.8874,
+    "local_benchmark_ran": false
+  },
+  "raw_fp16_only": [
+    {
+      "width": 128,
+      "bytes": 138794496
+    },
+    {
+      "width": 256,
+      "bytes": 277588992
+    },
+    {
+      "width": 768,
+      "bytes": 832766976
+    }
+  ],
+  "actual_corpus_downloaded": 0,
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "actual_weight_bytes": 0
+}
