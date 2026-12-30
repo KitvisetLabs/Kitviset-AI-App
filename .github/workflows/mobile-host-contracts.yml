@@ -165,6 +165,7 @@ jobs:
           python docs/model-registry/validate_registry.py
           python docs/mobile-ai-super-app/prototypes/model-active-total-budget-v1/budget.py
           python docs/mobile-ai-super-app/prototypes/thai-lexical-retrieval-v1/retrieve.py
+          python docs/mobile-ai-super-app/prototypes/thai-retrieval-transfer-v1/transfer.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

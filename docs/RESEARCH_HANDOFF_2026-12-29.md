@@ -386,3 +386,5 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 - Registry 37-row actual host validation52700226905 passed; [raw](model-registry/structural-validation-result-37.json) preserves 35-row history and all nine negatives.
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Synthetic Thai lexical retrieval](mobile-ai-super-app/prototypes/thai-lexical-retrieval-v1/README.md). First actual CI52702232176 failed unknown query no-match assertion. Preserve incidental similarity adverse evidence; exploratory threshold 1/10 on same fixture, no generalization; corrected actual CI52702390940 passed, whitespace zero, char top2 all4 labels, unknown three incidental false positives threshold1/10 filters but other irrelevant admitted, opposing fee claims both. Raw linked, no model/answer proof. Canonical scope unchanged.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Thai retrieval threshold transfer](mobile-ai-super-app/prototypes/thai-retrieval-transfer-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
