@@ -215,6 +215,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-signed-wire-scope-v1/wire.py
           python docs/mobile-ai-super-app/prototypes/gte-signed-key-expectation-scope-v1/keyscope.py
           python docs/mobile-ai-super-app/prototypes/gte-generation-key-expectation-scope-v1/generation.py
+          python docs/mobile-ai-super-app/prototypes/gte-key-generation-declaration-type-v1/declaration.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

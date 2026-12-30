@@ -490,3 +490,6 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Synthetic generation-key expectation](mobile-ai-super-app/prototypes/gte-generation-key-expectation-scope-v1/README.md). Actual immutable host CI52789008763 passed: unversioned trusted set accepts retired toy key, independently expected current generation/key pair denies retired and stale generation, caller co-replacement revives. Protected rotation source null; no live authority. Raw linked. Canonical scope unchanged.
+
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Synthetic generation-key declaration type](mobile-ai-super-app/prototypes/gte-key-generation-declaration-type-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
