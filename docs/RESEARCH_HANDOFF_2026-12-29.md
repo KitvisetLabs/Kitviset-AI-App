@@ -481,3 +481,6 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Synthetic signed ticket type scope](mobile-ai-super-app/prototypes/gte-signed-fixture-type-scope-v1/README.md). Actual immutable host CI52780076492 passed: legacy signature+value gate accepts re-signed generation2.0 for2 and true for1; typed gate denies both plus four malformed field/expiry/extra cases and accepts exact typed baseline. This is a synthetic public-key fixture, not authority or freshness proof. Raw linked. Canonical scope unchanged.
+
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Synthetic signed wire scope](mobile-ai-super-app/prototypes/gte-signed-wire-scope-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
