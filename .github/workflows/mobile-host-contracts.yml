@@ -220,6 +220,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-key-declaration-task-context-v1/context.py
           python docs/mobile-ai-super-app/prototypes/gte-stable-context-ticket-scope-v1/stable.py
           python docs/mobile-ai-super-app/prototypes/gte-stable-context-expiry-ceiling-v1/expiry.py
+          python docs/mobile-ai-super-app/prototypes/gte-stable-context-expiry-policy-pin-v1/policy.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

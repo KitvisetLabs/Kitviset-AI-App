@@ -505,3 +505,6 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy stable context expiry ceiling](mobile-ai-super-app/prototypes/gte-stable-context-expiry-ceiling-v1/README.md). Actual immutable host CI52798253778 passed: baseline and ceiling110 valid, expired100 and ceiling111 denied, stable scope alone admits expiry10000; independent ceiling denies, co-replaced ceiling revives, float ceiling denied. No protected clock or ceiling source. Raw linked. Canonical scope unchanged.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy stable context expiry policy](mobile-ai-super-app/prototypes/gte-stable-context-expiry-policy-pin-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
