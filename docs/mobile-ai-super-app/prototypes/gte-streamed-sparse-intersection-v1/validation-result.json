@@ -1,0 +1,53 @@
+{
+  "evidence_class": "ACTUAL_HOST_STREAMED_SPARSE_INTERSECTION",
+  "rows": [
+    {
+      "width": 8,
+      "matches": 1,
+      "dot": "1/8",
+      "dense_bytes": 32,
+      "sparse_bytes_read": 40,
+      "entries_consumed": 4,
+      "largest_parser_read": 12
+    },
+    {
+      "width": 768,
+      "matches": 1,
+      "dot": "-1/16",
+      "dense_bytes": 3072,
+      "sparse_bytes_read": 44,
+      "entries_consumed": 5,
+      "largest_parser_read": 12
+    },
+    {
+      "width": 768,
+      "matches": 0,
+      "dot": "0",
+      "dense_bytes": 3072,
+      "sparse_bytes_read": 32,
+      "entries_consumed": 2,
+      "largest_parser_read": 12
+    },
+    {
+      "width": 768,
+      "matches": 768,
+      "dot": "96",
+      "dense_bytes": 3072,
+      "sparse_bytes_read": 6168,
+      "entries_consumed": 1536,
+      "largest_parser_read": 12
+    }
+  ],
+  "late_malformed_disjoint_denied": [
+    "late-duplicate",
+    "late-zero",
+    "short",
+    "trailing"
+  ],
+  "wrong_id_and_digest_denied": true,
+  "full_both_streams_consumed": true,
+  "physical_memory_peak": null,
+  "fixture_pin_not_external_authority": true,
+  "native_devices": 0,
+  "model_inference": 0
+}
