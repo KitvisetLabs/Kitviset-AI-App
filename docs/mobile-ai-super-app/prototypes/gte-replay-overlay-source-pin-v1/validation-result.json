@@ -1,0 +1,12 @@
+{
+  "evidence_class": "ACTUAL_HOST_REPLAY_OVERLAY_SOURCE_PIN",
+  "retained_overlay_denies_old_nonce": true,
+  "fresh_declared_scope_valid": true,
+  "independent_overlay_pin_denies_reset": true,
+  "co_replaced_overlay_revives": true,
+  "independent_scope_pin_denies_change": true,
+  "protected_overlay_or_scope_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
