@@ -1,0 +1,52 @@
+{
+  "evidence_class": "ACTUAL_HOST_COMBINED_FINAL_COSINE_ENVELOPE",
+  "rows": [
+    {
+      "case": "cancel",
+      "format": "e",
+      "orders": 6,
+      "certified_orders": 0,
+      "nonpositive_intermediate_holds": 0
+    },
+    {
+      "case": "cancel",
+      "format": "f",
+      "orders": 6,
+      "certified_orders": 6,
+      "nonpositive_intermediate_holds": 0
+    },
+    {
+      "case": "clear",
+      "format": "e",
+      "orders": 6,
+      "certified_orders": 6,
+      "nonpositive_intermediate_holds": 0
+    },
+    {
+      "case": "clear",
+      "format": "f",
+      "orders": 6,
+      "certified_orders": 6,
+      "nonpositive_intermediate_holds": 0
+    },
+    {
+      "case": "tiny",
+      "format": "e",
+      "orders": 6,
+      "certified_orders": 0,
+      "nonpositive_intermediate_holds": 6
+    },
+    {
+      "case": "tiny",
+      "format": "f",
+      "orders": 6,
+      "certified_orders": 6,
+      "nonpositive_intermediate_holds": 0
+    }
+  ],
+  "exact_stored_truth_only": true,
+  "finite_no_overflow_scope": true,
+  "original_component_uncertainty_not_included": true,
+  "native_devices": 0,
+  "model_inference": 0
+}
