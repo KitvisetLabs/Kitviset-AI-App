@@ -204,6 +204,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-cache-logical-quota-v1/quota.py
           python docs/mobile-ai-super-app/prototypes/gte-cache-file-block-scope-v1/blocks.py
           python docs/mobile-ai-super-app/prototypes/gte-indexed-pack-coexistence-quota-v1/index.py
+          python docs/mobile-ai-super-app/prototypes/gte-toy-pack-atomic-replace-v1/replace.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
