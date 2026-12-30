@@ -211,6 +211,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-selector-history-chain-v1/history.py
           python docs/mobile-ai-super-app/prototypes/gte-historical-fixture-blob-anchor-v1/anchor.py
           python docs/mobile-ai-super-app/prototypes/gte-historical-freshness-test-double-v1/freshness.py
+          python docs/mobile-ai-super-app/prototypes/gte-signed-fixture-type-scope-v1/typescope.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
