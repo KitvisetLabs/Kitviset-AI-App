@@ -201,6 +201,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-setup-inclusive-row-reuse-v1/reuse.py
           python docs/mobile-ai-super-app/prototypes/gte-verified-query-reuse-cache-v1/cache.py
           python docs/mobile-ai-super-app/prototypes/gte-cache-route-held-scope-v1/choice.py
+          python docs/mobile-ai-super-app/prototypes/gte-cache-logical-quota-v1/quota.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

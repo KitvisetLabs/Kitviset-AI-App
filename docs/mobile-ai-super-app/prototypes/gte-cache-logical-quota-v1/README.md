@@ -1,0 +1,6 @@
+# Cache logical quota admission — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R81 independent cache route](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/ee4ae10f0402d50d39ca70565d23d0f5ad667522) tested frozen timing heuristic sparse iff k<=64,q>=8. Add predeclared logical bytes quota including document and two unique-ID query records, exact raw dense or SPV1 wire, plus length-prefixed ID, width and 32B digest metadata per record. Count actual retained file sizes on host, no allocation or physical disk/RAM claim. Choose prior preference if eligible, otherwise alternative if fits, otherwise hold; full per-use digest and exact dot. Equal payload distinct IDs retained separately (no unapproved dedup), wrong ID pin denies. Synthetic cases cap1000/2000/5000. No timing retuning.
+
+Proposed until immutable CI. Run `python docs/mobile-ai-super-app/prototypes/gte-cache-logical-quota-v1/quota.py`. Raw after execution. [R60 external GTE/MIRACL scope](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/1f6411ed508ec6700a7d07f9005c200714ba927f) distinct. No native model/device/real finance. Abhidhamma conditional lens: resource sufficiency precedes performance preference, independent identity conditions preserved. Doctrine not proof. Next: scoped cache lifecycle/atomic publication and revalidated actual quota. Mobile local-only/quant separate.
