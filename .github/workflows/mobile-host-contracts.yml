@@ -191,6 +191,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-final-cosine-round-v1/final.py
           python docs/mobile-ai-super-app/prototypes/gte-combined-final-envelope-v1/combined.py
           python docs/mobile-ai-super-app/prototypes/gte-original-emulated-joint-v1/joint.py
+          python docs/mobile-ai-super-app/prototypes/gte-sparse-joint-row-v1/row.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
