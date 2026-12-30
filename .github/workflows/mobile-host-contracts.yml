@@ -181,10 +181,9 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/dory-cache-result-binding-v1/result.py
           python docs/mobile-ai-super-app/prototypes/gte-dense-axis-thai-budget-v1/axis.py
           python docs/mobile-ai-super-app/prototypes/gte-row-id-metric-scope-v1/metric.py
+          python docs/mobile-ai-super-app/prototypes/gte-fp16-near-tie-v1/rank.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
           git diff --exit-code
           test -z "$(git status --porcelain)"
-
-- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [GTE synthetic FP16 near-tie](mobile-ai-super-app/prototypes/gte-fp16-near-tie-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
