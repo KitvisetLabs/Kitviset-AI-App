@@ -1,0 +1,12 @@
+{
+  "evidence_class": "ACTUAL_HOST_TRANSITION_EVENT_LIST_SCOPE",
+  "set_projection_loses_order_and_duplicates": true,
+  "independent_ordered_event_pin_denies_reorder": true,
+  "duplicate_event_denied_even_rehash": true,
+  "caller_replaced_order_pin_revives": true,
+  "correct_fresh_valid_old_denied": true,
+  "protected_event_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
