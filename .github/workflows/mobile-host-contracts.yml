@@ -186,3 +186,5 @@ jobs:
         run: |
           git diff --exit-code
           test -z "$(git status --porcelain)"
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [GTE synthetic FP16 near-tie](mobile-ai-super-app/prototypes/gte-fp16-near-tie-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
