@@ -1,0 +1,12 @@
+{
+  "evidence_class": "ACTUAL_HOST_STABLE_CONTEXT_EXPIRY_POLICY_PIN",
+  "baseline_valid": true,
+  "independent_policy_pin_denies_altered_ceiling_and_context": true,
+  "unchanged_policy_denies_extension": true,
+  "co_replaced_pins_revive": true,
+  "public_fixture_key": true,
+  "actual_protected_policy_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
