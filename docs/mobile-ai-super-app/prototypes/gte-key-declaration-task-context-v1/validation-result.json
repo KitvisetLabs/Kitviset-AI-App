@@ -1,0 +1,12 @@
+{
+  "evidence_class": "ACTUAL_HOST_KEY_DECLARATION_TASK_CONTEXT",
+  "wire_bytes": 72,
+  "unscoped_other_context_accepts": true,
+  "independent_context_pin_denies_replay_and_rescope": true,
+  "caller_co_replacement_revives": true,
+  "public_fixture_key": true,
+  "protected_authority_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
