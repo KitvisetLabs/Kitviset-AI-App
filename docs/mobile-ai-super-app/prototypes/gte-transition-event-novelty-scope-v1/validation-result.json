@@ -1,0 +1,11 @@
+{
+  "evidence_class": "ACTUAL_HOST_EVENT_NOVELTY_SCOPE",
+  "unique_ordered_rehash_allows_redundant_prior_event": true,
+  "independent_event_pin_denies": true,
+  "prior_disjointness_denies_even_rehash": true,
+  "correct_fresh_valid_old_denied": true,
+  "protected_event_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
