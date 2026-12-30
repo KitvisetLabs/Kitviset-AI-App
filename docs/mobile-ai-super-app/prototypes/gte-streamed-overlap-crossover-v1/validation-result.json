@@ -1,0 +1,105 @@
+{
+  "evidence_class": "ACTUAL_HOST_STREAMED_OVERLAP_CROSSOVER",
+  "rows": [
+    {
+      "width": 768,
+      "nonzero_each": 64,
+      "overlap": "same",
+      "matches": 64,
+      "exact_dot": "8",
+      "dense_read_bytes": 3072,
+      "sparse_read_bytes": 536,
+      "sparse_bytes_smaller": true,
+      "dense_median_ns": 540455,
+      "sparse_median_ns": 339235
+    },
+    {
+      "width": 768,
+      "nonzero_each": 64,
+      "overlap": "disjoint",
+      "matches": 0,
+      "exact_dot": "0",
+      "dense_read_bytes": 3072,
+      "sparse_read_bytes": 536,
+      "sparse_bytes_smaller": true,
+      "dense_median_ns": 358794,
+      "sparse_median_ns": 242752
+    },
+    {
+      "width": 768,
+      "nonzero_each": 380,
+      "overlap": "same",
+      "matches": 380,
+      "exact_dot": "95/2",
+      "dense_read_bytes": 3072,
+      "sparse_read_bytes": 3064,
+      "sparse_bytes_smaller": true,
+      "dense_median_ns": 1290461,
+      "sparse_median_ns": 1732349
+    },
+    {
+      "width": 768,
+      "nonzero_each": 380,
+      "overlap": "disjoint",
+      "matches": 0,
+      "exact_dot": "0",
+      "dense_read_bytes": 3072,
+      "sparse_read_bytes": 3064,
+      "sparse_bytes_smaller": true,
+      "dense_median_ns": 349130,
+      "sparse_median_ns": 1319494
+    },
+    {
+      "width": 768,
+      "nonzero_each": 381,
+      "overlap": "same",
+      "matches": 381,
+      "exact_dot": "381/8",
+      "dense_read_bytes": 3072,
+      "sparse_read_bytes": 3072,
+      "sparse_bytes_smaller": false,
+      "dense_median_ns": 1281758,
+      "sparse_median_ns": 1768523
+    },
+    {
+      "width": 768,
+      "nonzero_each": 381,
+      "overlap": "disjoint",
+      "matches": 0,
+      "exact_dot": "0",
+      "dense_read_bytes": 3072,
+      "sparse_read_bytes": 3072,
+      "sparse_bytes_smaller": false,
+      "dense_median_ns": 368198,
+      "sparse_median_ns": 1290701
+    },
+    {
+      "width": 768,
+      "nonzero_each": 382,
+      "overlap": "same",
+      "matches": 382,
+      "exact_dot": "191/4",
+      "dense_read_bytes": 3072,
+      "sparse_read_bytes": 3080,
+      "sparse_bytes_smaller": false,
+      "dense_median_ns": 1282589,
+      "sparse_median_ns": 1767641
+    },
+    {
+      "width": 768,
+      "nonzero_each": 382,
+      "overlap": "disjoint",
+      "matches": 0,
+      "exact_dot": "0",
+      "dense_read_bytes": 3072,
+      "sparse_read_bytes": 3080,
+      "sparse_bytes_smaller": false,
+      "dense_median_ns": 349861,
+      "sparse_median_ns": 1273916
+    }
+  ],
+  "exact_byte_crossover_nonzero_each": 381,
+  "three_alternating_pairs": true,
+  "cache_uncontrolled": true,
+  "no_native_or_model_inference": true
+}
