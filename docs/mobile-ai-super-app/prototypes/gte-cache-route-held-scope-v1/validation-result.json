@@ -1,0 +1,77 @@
+{
+  "evidence_class": "ACTUAL_HOST_CACHE_ROUTE_HELD_SCOPE",
+  "rows": [
+    {
+      "nonzero_each": 32,
+      "queries": 2,
+      "duplicate_payload_distinct_ids": false,
+      "predeclared_choice": "dense",
+      "dense_total_median_ns": 1370314,
+      "sparse_total_median_ns": 1483151,
+      "observed_faster": "dense",
+      "choice_matches": true,
+      "exact_dots_equal": true
+    },
+    {
+      "nonzero_each": 32,
+      "queries": 8,
+      "duplicate_payload_distinct_ids": false,
+      "predeclared_choice": "sparse",
+      "dense_total_median_ns": 3613935,
+      "sparse_total_median_ns": 2399472,
+      "observed_faster": "sparse",
+      "choice_matches": true,
+      "exact_dots_equal": true
+    },
+    {
+      "nonzero_each": 128,
+      "queries": 8,
+      "duplicate_payload_distinct_ids": false,
+      "predeclared_choice": "dense",
+      "dense_total_median_ns": 4588802,
+      "sparse_total_median_ns": 5389850,
+      "observed_faster": "dense",
+      "choice_matches": true,
+      "exact_dots_equal": true
+    },
+    {
+      "nonzero_each": 128,
+      "queries": 16,
+      "duplicate_payload_distinct_ids": false,
+      "predeclared_choice": "dense",
+      "dense_total_median_ns": 8546166,
+      "sparse_total_median_ns": 9619398,
+      "observed_faster": "dense",
+      "choice_matches": true,
+      "exact_dots_equal": true
+    },
+    {
+      "nonzero_each": 256,
+      "queries": 8,
+      "duplicate_payload_distinct_ids": false,
+      "predeclared_choice": "dense",
+      "dense_total_median_ns": 5821971,
+      "sparse_total_median_ns": 9467192,
+      "observed_faster": "dense",
+      "choice_matches": true,
+      "exact_dots_equal": true
+    },
+    {
+      "nonzero_each": 32,
+      "queries": 8,
+      "duplicate_payload_distinct_ids": true,
+      "predeclared_choice": "sparse",
+      "dense_total_median_ns": 3986627,
+      "sparse_total_median_ns": 2533200,
+      "observed_faster": "sparse",
+      "choice_matches": true,
+      "exact_dots_equal": true
+    }
+  ],
+  "predeclared_rule": "sparse only k<=64 and q>=8",
+  "rule_matches": 6,
+  "duplicate_same_bytes_different_id_pins_denied": true,
+  "setup_and_all_unique_queries_included": true,
+  "not_canonical_model_heldout": true,
+  "no_native_or_model_inference": true
+}
