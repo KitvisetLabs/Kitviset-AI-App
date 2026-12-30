@@ -493,3 +493,6 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Synthetic generation-key declaration type](mobile-ai-super-app/prototypes/gte-key-generation-declaration-type-v1/README.md). Actual immutable host CI52790612991 passed: old pair accepts float3.0 and list alias, strict exact tuple/int/string denies both plus five malformed/stale cases, baseline valid. Protected rotation source null, no live authority. Raw linked. Canonical scope unchanged.
+
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Toy binary generation-key declaration](mobile-ai-super-app/prototypes/gte-key-generation-binary-declaration-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
