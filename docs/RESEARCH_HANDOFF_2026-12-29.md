@@ -409,4 +409,4 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory aggregate-to-task scope falsifier](mobile-ai-super-app/prototypes/dory-loop-task-scope-v1/README.md). Actual CI52718675458 passed: two invented Dory task allocations same aggregate output33/50/work209/195 yet task-local preference reverses. Success/cost per success unknown. No inference/device claim. Raw linked. Canonical scope unchanged.
 
-- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory source-scoped cache planning](mobile-ai-super-app/prototypes/dory-loop-cache-scope-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory source-scoped cache planning](mobile-ai-super-app/prototypes/dory-loop-cache-scope-v1/README.md). Actual CI52720359355 passed: four source-documented synthetic plan keys distinct despite identical naive prompt key; seven invalid/unverified pin/loop/Thai/cache/context deny. No actual runtime or device evidence. Raw linked. Canonical scope unchanged.

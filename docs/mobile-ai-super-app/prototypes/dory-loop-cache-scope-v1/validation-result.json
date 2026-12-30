@@ -1,0 +1,89 @@
+{
+  "evidence_class": "ACTUAL_HOST_DORY_LOOP_CACHE_SCOPE",
+  "rows": [
+    {
+      "case": "exact",
+      "status": "documented-plan-only",
+      "synthetic_cache_key": "93c28e3a290aa483576bdc2e6525562a2d6b55d261d8c804d4c5d4cfb6fe4822",
+      "naive_prompt_key": "5bbf9dbd7848ace988f11727dbcfb744b2c659df309e53005ca34c5069d02c45",
+      "actual_device_eligible": false
+    },
+    {
+      "case": "four-loops",
+      "status": "documented-plan-only",
+      "synthetic_cache_key": "d37420a1f72df3ffbf3fc72ef9c535a2964bb2ed875bab01a03067d10e341288",
+      "naive_prompt_key": "5bbf9dbd7848ace988f11727dbcfb744b2c659df309e53005ca34c5069d02c45",
+      "actual_device_eligible": false
+    },
+    {
+      "case": "last-loop",
+      "status": "documented-plan-only",
+      "synthetic_cache_key": "badf3ce4ef138223d6ea9aa9a413e34ba2267ee94cd87f933dd0b453cbc59de7",
+      "naive_prompt_key": "5bbf9dbd7848ace988f11727dbcfb744b2c659df309e53005ca34c5069d02c45",
+      "actual_device_eligible": false
+    },
+    {
+      "case": "different-context",
+      "status": "documented-plan-only",
+      "synthetic_cache_key": "cf3a28c9965f6326fada0b6371e16c25f4381665798202e2020175c7d2947fd4",
+      "naive_prompt_key": "5bbf9dbd7848ace988f11727dbcfb744b2c659df309e53005ca34c5069d02c45",
+      "actual_device_eligible": false
+    },
+    {
+      "case": "runtime-unpinned",
+      "status": "pin-mismatch",
+      "synthetic_cache_key": null,
+      "naive_prompt_key": "5bbf9dbd7848ace988f11727dbcfb744b2c659df309e53005ca34c5069d02c45",
+      "actual_device_eligible": false
+    },
+    {
+      "case": "wrong-model",
+      "status": "pin-mismatch",
+      "synthetic_cache_key": null,
+      "naive_prompt_key": "5bbf9dbd7848ace988f11727dbcfb744b2c659df309e53005ca34c5069d02c45",
+      "actual_device_eligible": false
+    },
+    {
+      "case": "invalid-loop",
+      "status": "loop-scope",
+      "synthetic_cache_key": null,
+      "naive_prompt_key": "5bbf9dbd7848ace988f11727dbcfb744b2c659df309e53005ca34c5069d02c45",
+      "actual_device_eligible": false
+    },
+    {
+      "case": "boolean-loop",
+      "status": "loop-scope",
+      "synthetic_cache_key": null,
+      "naive_prompt_key": "5bbf9dbd7848ace988f11727dbcfb744b2c659df309e53005ca34c5069d02c45",
+      "actual_device_eligible": false
+    },
+    {
+      "case": "thai-unverified",
+      "status": "language-evidence-unavailable",
+      "synthetic_cache_key": null,
+      "naive_prompt_key": "5bbf9dbd7848ace988f11727dbcfb744b2c659df309e53005ca34c5069d02c45",
+      "actual_device_eligible": false
+    },
+    {
+      "case": "cache-unknown",
+      "status": "cache-mode-unknown",
+      "synthetic_cache_key": null,
+      "naive_prompt_key": "5bbf9dbd7848ace988f11727dbcfb744b2c659df309e53005ca34c5069d02c45",
+      "actual_device_eligible": false
+    },
+    {
+      "case": "context-overrun",
+      "status": "context-budget",
+      "synthetic_cache_key": null,
+      "naive_prompt_key": "5bbf9dbd7848ace988f11727dbcfb744b2c659df309e53005ca34c5069d02c45",
+      "actual_device_eligible": false
+    }
+  ],
+  "source_documented_plan_only": true,
+  "actual_artifact_hash": null,
+  "actual_runtime_binary": null,
+  "actual_cache_behavior": null,
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "weights_downloaded": 0
+}
