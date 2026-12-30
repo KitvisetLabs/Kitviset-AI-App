@@ -1,0 +1,11 @@
+{
+  "evidence_class": "ACTUAL_HOST_TRANSITION_MONOTONE_OVERLAY_SCOPE",
+  "correct_fresh_valid_old_denied": true,
+  "monotone_check_denies_dropped_prior_nonce_even_rehash": true,
+  "independent_expected_pin_denies_co_replaced_prior_next": true,
+  "co_replaced_prior_next_revives": true,
+  "protected_transition_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
