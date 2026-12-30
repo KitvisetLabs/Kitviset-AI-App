@@ -179,6 +179,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/dory-loop-cache-scope-v1/cache_scope.py
           python docs/mobile-ai-super-app/prototypes/dory-cache-byte-binding-v1/binding.py
           python docs/mobile-ai-super-app/prototypes/dory-cache-result-binding-v1/result.py
+          python docs/mobile-ai-super-app/prototypes/gte-dense-axis-thai-budget-v1/axis.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
