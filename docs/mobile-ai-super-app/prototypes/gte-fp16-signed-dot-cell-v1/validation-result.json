@@ -1,0 +1,67 @@
+{
+  "evidence_class": "ACTUAL_HOST_SIGNED_FP16_DOT_CELL_ADMISSION",
+  "rows": [
+    {
+      "case": "clear",
+      "reference_order": [
+        "b",
+        "a"
+      ],
+      "bounds": {
+        "a": [
+          "164591170355/1099511627776",
+          "165356326093/1099511627776"
+        ],
+        "b": [
+          "659183612723/1099511627776",
+          "660069387469/1099511627776"
+        ]
+      },
+      "certified_id": "b"
+    },
+    {
+      "case": "near",
+      "reference_order": [
+        "b",
+        "a"
+      ],
+      "bounds": {
+        "a": [
+          "219607003955/1099511627776",
+          "220412464333/1099511627776"
+        ],
+        "b": [
+          "219607003955/1099511627776",
+          "220412464333/1099511627776"
+        ]
+      },
+      "certified_id": null
+    },
+    {
+      "case": "reverse",
+      "reference_order": [
+        "a",
+        "b"
+      ],
+      "bounds": {
+        "a": [
+          "219607003955/1099511627776",
+          "220412464333/1099511627776"
+        ],
+        "b": [
+          "219607003955/1099511627776",
+          "220412464333/1099511627776"
+        ]
+      },
+      "certified_id": null
+    }
+  ],
+  "zero_sign_crossing_bound": [
+    "-2049/137438953472",
+    "2049/137438953472"
+  ],
+  "conservative_closed_intervals": true,
+  "cosine_normalization_or_accumulation_not_certified": true,
+  "model_inference": 0,
+  "native_devices": 0
+}
