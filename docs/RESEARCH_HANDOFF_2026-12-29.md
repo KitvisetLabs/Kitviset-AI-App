@@ -412,3 +412,5 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory source-scoped cache planning](mobile-ai-super-app/prototypes/dory-loop-cache-scope-v1/README.md). Actual CI52720359355 passed: four source-documented synthetic plan keys distinct despite identical naive prompt key; seven invalid/unverified pin/loop/Thai/cache/context deny. No actual runtime or device evidence. Raw linked. Canonical scope unchanged.
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory synthetic cache consumed-byte binding](mobile-ai-super-app/prototypes/dory-cache-byte-binding-v1/README.md). Actual CI52721770026 passed: four changed synthetic byte fields collide old plan but reject old pins, independent fixture keys distinct; missing history/nonhex controls denied. No actual model/cache/device. Raw linked. Canonical scope unchanged.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory synthetic cache result binding](mobile-ai-super-app/prototypes/dory-cache-result-binding-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
