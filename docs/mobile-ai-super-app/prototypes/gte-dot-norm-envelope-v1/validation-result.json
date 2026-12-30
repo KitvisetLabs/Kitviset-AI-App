@@ -1,0 +1,51 @@
+{
+  "evidence_class": "ACTUAL_HOST_DOT_NORM_ERROR_ENVELOPE",
+  "rows": [
+    {
+      "case": "cancel",
+      "format": "e",
+      "orders": 6,
+      "certified_orders": 0,
+      "nonpositive_norm_lower_holds": 0
+    },
+    {
+      "case": "cancel",
+      "format": "f",
+      "orders": 6,
+      "certified_orders": 6,
+      "nonpositive_norm_lower_holds": 0
+    },
+    {
+      "case": "clear",
+      "format": "e",
+      "orders": 6,
+      "certified_orders": 6,
+      "nonpositive_norm_lower_holds": 0
+    },
+    {
+      "case": "clear",
+      "format": "f",
+      "orders": 6,
+      "certified_orders": 6,
+      "nonpositive_norm_lower_holds": 0
+    },
+    {
+      "case": "tiny-norm",
+      "format": "e",
+      "orders": 6,
+      "certified_orders": 0,
+      "nonpositive_norm_lower_holds": 6
+    },
+    {
+      "case": "tiny-norm",
+      "format": "f",
+      "orders": 6,
+      "certified_orders": 6,
+      "nonpositive_norm_lower_holds": 0
+    }
+  ],
+  "stored_component_truth_only": true,
+  "sqrt_and_final_division_rounding_not_certified": true,
+  "model_inference": 0,
+  "native_devices": 0
+}
