@@ -405,4 +405,4 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Typed synthetic route-basis exclusivity](mobile-ai-super-app/prototypes/typed-quote-route-basis-v1/README.md). Actual CI52715446831 passed: nine fictional cases, three valid totals unchanged and six prior totals denied for route/tariff contradictions. All subtotal94 synthetic, real authority false. Raw linked. Canonical scope unchanged.
 
-- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory2.0 loop budget proxy](mobile-ai-super-app/prototypes/dory-loop-budget-proxy-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory2.0 loop budget proxy](mobile-ai-super-app/prototypes/dory-loop-budget-proxy-v1/README.md). Actual CI52717272750 passed: source-labelled Dory2.0 conditional equal-layer proxy break-even P/O23/300; two-loop output-only627/650<1 reverses at P/O1/10 to722/715>1, 3/4 loops >1 even zero prompt. No actual model/device or measured cost. Raw linked. Canonical scope unchanged.
