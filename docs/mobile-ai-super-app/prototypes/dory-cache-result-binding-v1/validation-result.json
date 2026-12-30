@@ -1,0 +1,57 @@
+{
+  "evidence_class": "ACTUAL_HOST_DORY_CACHE_RESULT_BINDING",
+  "rows": [
+    {
+      "case": "exact",
+      "synthetic_value_eligible": true,
+      "actual_cache_authorized": false
+    },
+    {
+      "case": "mutated-body",
+      "synthetic_value_eligible": false,
+      "actual_cache_authorized": false
+    },
+    {
+      "case": "rehashed-candidate",
+      "synthetic_value_eligible": false,
+      "actual_cache_authorized": false
+    },
+    {
+      "case": "stale-epoch",
+      "synthetic_value_eligible": false,
+      "actual_cache_authorized": false
+    },
+    {
+      "case": "changed-history-key",
+      "synthetic_value_eligible": false,
+      "actual_cache_authorized": false
+    },
+    {
+      "case": "unknown-expected-body",
+      "synthetic_value_eligible": false,
+      "actual_cache_authorized": false
+    },
+    {
+      "case": "trailing",
+      "synthetic_value_eligible": false,
+      "actual_cache_authorized": false
+    },
+    {
+      "case": "short",
+      "synthetic_value_eligible": false,
+      "actual_cache_authorized": false
+    },
+    {
+      "case": "independently-new-fixture",
+      "synthetic_value_eligible": true,
+      "actual_cache_authorized": false
+    }
+  ],
+  "header_bytes": 80,
+  "synthetic_payload_bytes": 29,
+  "synthetic_total_bytes": 109,
+  "actual_runtime_cache": false,
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "actual_weight_bytes": 0
+}

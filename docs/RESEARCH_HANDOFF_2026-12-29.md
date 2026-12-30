@@ -413,4 +413,4 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory synthetic cache consumed-byte binding](mobile-ai-super-app/prototypes/dory-cache-byte-binding-v1/README.md). Actual CI52721770026 passed: four changed synthetic byte fields collide old plan but reject old pins, independent fixture keys distinct; missing history/nonhex controls denied. No actual model/cache/device. Raw linked. Canonical scope unchanged.
 
-- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory synthetic cache result binding](mobile-ai-super-app/prototypes/dory-cache-result-binding-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory synthetic cache result binding](mobile-ai-super-app/prototypes/dory-cache-result-binding-v1/README.md). Actual CI52723436912 passed: synthetic KCV1 header80B+payload29B total109B, 2 exact fixture positives and7 adverse denials incl rehash/stale/changed history. No actual cache/model authority. Raw linked. Canonical scope unchanged.
