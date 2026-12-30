@@ -19,3 +19,5 @@ R49 expected 61/59/2 with six exact new comparator/variant refs; actual [CI 5270
 R50 expected 64/61/3; two exact E4B variants, one short dependent draft, actual [CI 52709599021](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52709599021) passed 64/61/3, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-64.json); no weights, network, native devices or authorization. Preserve archive R49.
 
 R51 expected 75/65/10, 4 exact and 7 held new variant refs; actual [CI 52711263480](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52711263480) passed 75/65/10, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-75.json). No weights or runtime promotion.
+
+R52 expected 75/75/0, resolve all ten short publisher head refs. Truncated-as-full negative injected on copy; actual CI pending. Prior 75/65/10 snapshot retained.
