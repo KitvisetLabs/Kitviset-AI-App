@@ -206,6 +206,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-indexed-pack-coexistence-quota-v1/index.py
           python docs/mobile-ai-super-app/prototypes/gte-toy-pack-atomic-replace-v1/replace.py
           python docs/mobile-ai-super-app/prototypes/gte-cooperative-pack-lock-v1/lock.py
+          python docs/mobile-ai-super-app/prototypes/gte-versioned-no-overwrite-v1/version.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
