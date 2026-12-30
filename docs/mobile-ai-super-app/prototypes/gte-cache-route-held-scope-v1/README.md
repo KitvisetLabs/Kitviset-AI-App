@@ -1,0 +1,6 @@
+# Independent cache-route held-scope check — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R80 verified query cache](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/c9d37f216960a1dc224643c162c681b53ceb26c7) observed sparse low-density reuse at16 queries but not higher density. Freeze a deliberately simple heuristic before new outcomes: choose sparse only k<=64 and q>=8. Test independent synthetic k32/128/256, q2/8/16, including identical payload bytes under distinct query IDs. All unique query setup included, per-use full digest, three alternating pairs, compare actual faster route without retuning. Equal bytes under distinct IDs must not reuse wrong ID pin, no authority. Held-scope synthetic only, not canonical model-held-out or benchmark generalization.
+
+Proposed until immutable CI. Run `python docs/mobile-ai-super-app/prototypes/gte-cache-route-held-scope-v1/choice.py`. Raw after execution. [R60 external GTE/MIRACL source](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/1f6411ed508ec6700a7d07f9005c200714ba927f) remains separate. No native model/runtime/corpus/finance. Abhidhamma conditional lens: preserve fixed rule and adverse transfer; separate byte identity from task identity. Doctrine not proof. Next: cache quota/time uncertainty and independent predeclared workload. Mobile local-only and quantitative unresolved.
