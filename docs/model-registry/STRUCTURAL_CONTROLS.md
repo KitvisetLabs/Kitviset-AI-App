@@ -14,4 +14,4 @@ R47 expected 55/43/12; exact variant separation, source rights gate. Actual [CI 
 
 R48 expected 55/53/2 after 10 prior short→exact resolution; two source access holds and Janus-Pro license discrepancy. Actual [CI 52706822249](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52706822249) passed 55/53/2, 12 code refs/2 unknown, nine adverse controls. [Raw resolution result](structural-validation-result-55-resolved.json); no model/weight/device. Old 55-row result retained.
 
-R49 expected 61/59/2 with six exact new comparator/variant refs; actual CI pending, prior resolved55 result retained.
+R49 expected 61/59/2 with six exact new comparator/variant refs; actual [CI 52708763689](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52708763689) passed 61/59/2, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-61.json); no weights, network, native devices or authorization. Prior resolved55 result retained.
