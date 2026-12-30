@@ -1,0 +1,103 @@
+{
+  "evidence_class": "ACTUAL_HOST_SIGNED_COSINE_INTERVAL_ADMISSION",
+  "rows": [
+    {
+      "case": "clear",
+      "certified_id": "b",
+      "signed_squared_cosine_interval": {
+        "a": [
+          "27090253358828630826025/278635575863167443079161",
+          "558014583244378625401/5668935015862370304000"
+        ],
+        "b": [
+          "434523035282546047474729/490153040941057731766521",
+          "435691596273700854225961/488838419553189888000000"
+        ]
+      },
+      "reference_order": [
+        "b",
+        "a"
+      ]
+    },
+    {
+      "case": "near",
+      "certified_id": null,
+      "signed_squared_cosine_interval": {
+        "a": [
+          "48227236186091385642025/357416640696834920962041",
+          "48581654433345997134889/356384518822359465984000"
+        ],
+        "b": [
+          "48227236186091385642025/357416640696834920962041",
+          "48581654433345997134889/356384518822359465984000"
+        ]
+      },
+      "reference_order": [
+        "b",
+        "a"
+      ]
+    },
+    {
+      "case": "reverse",
+      "certified_id": null,
+      "signed_squared_cosine_interval": {
+        "a": [
+          "48227236186091385642025/357416640696834920962041",
+          "48581654433345997134889/356384518822359465984000"
+        ],
+        "b": [
+          "48227236186091385642025/357416640696834920962041",
+          "48581654433345997134889/356384518822359465984000"
+        ]
+      },
+      "reference_order": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "case": "negative",
+      "certified_id": "b",
+      "signed_squared_cosine_interval": {
+        "a": [
+          "-245325876623726419696681/277777815777256144896000",
+          "-244568492963288654240809/278635575863167443079161"
+        ],
+        "b": [
+          "-988716676512998823289/1355482431541267660800",
+          "-48302451957046523214889/66619404971323660432866"
+        ]
+      },
+      "reference_order": [
+        "b",
+        "a"
+      ]
+    },
+    {
+      "case": "zero-passage",
+      "certified_id": null,
+      "signed_squared_cosine_interval": {
+        "a": null,
+        "b": [
+          "434523035282546047474729/490153040941057731766521",
+          "435691596273700854225961/488838419553189888000000"
+        ]
+      },
+      "reference_order": null
+    },
+    {
+      "case": "zero-query",
+      "certified_id": null,
+      "signed_squared_cosine_interval": {
+        "a": null,
+        "b": null
+      },
+      "reference_order": null
+    }
+  ],
+  "zero_lower_norm_denied": true,
+  "signed_square_monotone": true,
+  "accumulation_rounding_not_certified": true,
+  "model_inference": 0,
+  "native_devices": 0
+}
