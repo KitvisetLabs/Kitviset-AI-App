@@ -1,0 +1,14 @@
+{
+  "evidence_class": "ACTUAL_HOST_EVENT_EQUAL_LENGTH_SCOPE",
+  "independent_count": 2,
+  "event_bytes": 41,
+  "next_bytes": 57,
+  "replacement_same_count_and_bytes": true,
+  "co_replaced_pins_revive": true,
+  "independent_event_or_next_pin_denies": true,
+  "correct_fresh_valid_old_denied": true,
+  "protected_event_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
