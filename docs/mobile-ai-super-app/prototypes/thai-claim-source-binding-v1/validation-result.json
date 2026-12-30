@@ -1,0 +1,58 @@
+{
+  "evidence_class": "ACTUAL_HOST_THAI_CLAIM_SOURCE_BINDING",
+  "rows": [
+    {
+      "case": "exact",
+      "synthetic_value": "synthetic storefront",
+      "reason": "synthetic scoped claim only",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "tampered",
+      "synthetic_value": null,
+      "reason": "tag mismatch",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "stale",
+      "synthetic_value": null,
+      "reason": "revoked/stale/source mismatch",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "revoked",
+      "synthetic_value": null,
+      "reason": "revoked/stale/source mismatch",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "wrong-scope",
+      "synthetic_value": null,
+      "reason": "scope mismatch",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "missing-unretrieved-source",
+      "synthetic_value": null,
+      "reason": "missing/excess authoritative source",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "complete-conflict",
+      "synthetic_value": null,
+      "reason": "authoritative conflict",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "public-key-forgery-boundary",
+      "synthetic_value": "forged with public fixture key",
+      "reason": "synthetic scoped claim only",
+      "real_answer_authorized": false
+    }
+  ],
+  "fixture_keys_public": true,
+  "protected_key_or_currentness": false,
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "private_records": 0
+}
