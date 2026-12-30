@@ -420,3 +420,5 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [GTE synthetic row-ID metric scope](mobile-ai-super-app/prototypes/gte-row-id-metric-scope-v1/README.md). Actual CI52726644791 passed: paired reorder exact rank/metrics1; wrongly associated rows rejected, diagnostic nDCG1→.5317306 and R@2 1→0 while R@100 remains1. Duplicate/missing deny; synthetic no model/corpus. Raw linked. Canonical scope unchanged.
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [GTE synthetic FP16 near-tie](mobile-ai-super-app/prototypes/gte-fp16-near-tie-v1/README.md). Actual CI52728338598 passed: clear/reverse controls preserve rank, near-tie FP32 scores .7000100/.7000200 collapse to .7001953125 in FP16, ranking b→a top, nDCG .9639404→.6590018 and R@1 1→0, R@100 stays1; raw vector32→16B. No model/device. Raw linked. Canonical scope unchanged.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [GTE FP16 rounding-cell top1 admission](mobile-ai-super-app/prototypes/gte-fp16-rounding-cell-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
