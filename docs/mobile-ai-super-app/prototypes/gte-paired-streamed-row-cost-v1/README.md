@@ -1,0 +1,6 @@
+# Paired streamed row cost — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R76 full sparse digest intersection](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/74fb09014531388af204f707c4fca9763632c5d7) established exact stored dot. Compare matched dense-stream and SPV1 sparse-stream host routes on width8/128/768, three active entries and medium/dense controls. Dense reads2B per row step, ID+width digest, rejects nonfinite/negative zero, avoids zero products after verification; sparse full digest both. Three alternating timed route pairs per fixture, preencoded inputs only, exact identical dot and matches. Record bytes and median elapsed time, cache uncontrolled; not whole storage/encoding, physical RAM, native runtime or performance promise. Wrong dense ID denied.
+
+Proposed until immutable CI. Run `python docs/mobile-ai-super-app/prototypes/gte-paired-streamed-row-cost-v1/cost.py`. Raw after actual execution. [R60 external GTE/MIRACL source](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/1f6411ed508ec6700a7d07f9005c200714ba927f) distinct. No actual model/corpus/device/trading. Abhidhamma conditional lens: representation and density affect cost without changing result; retain adverse dense case. Doctrine not proof. Next: cost break-even held independent matched fixture across density; mobile local-only/quant separate.
