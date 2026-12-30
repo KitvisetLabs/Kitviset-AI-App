@@ -28,4 +28,4 @@ R54 expected 86/86/0, five Guard and two unknown-rights draft refs; actual [CI 5
 
 R55 expected 91/91/0, four Dory2.0 variants and one earlier Wan comparator; actual [CI 52717141356](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52717141356) passed 91/91/0, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-91.json). No weights or runtime. Prior snapshots retained.
 
-R56 expected 98/98/0, seven Alibaba-NLP references; actual result pending CI. No weights or runtime. Prior snapshots retained.
+R56 expected 98/98/0, seven Alibaba-NLP references; actual [CI 52718556495](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52718556495) passed 98/98/0, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-98.json). No weights or runtime. Prior snapshots retained.
