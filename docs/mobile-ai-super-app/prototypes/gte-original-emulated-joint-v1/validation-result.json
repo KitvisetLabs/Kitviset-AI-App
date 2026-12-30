@@ -1,0 +1,64 @@
+{
+  "evidence_class": "ACTUAL_HOST_JOINT_ORIGINAL_EMULATED_COSINE",
+  "rows": [
+    {
+      "case": "clear",
+      "format": "e",
+      "orders": 6,
+      "certified_joint_orders": 6,
+      "missing_interval_holds": 0
+    },
+    {
+      "case": "clear",
+      "format": "f",
+      "orders": 6,
+      "certified_joint_orders": 6,
+      "missing_interval_holds": 0
+    },
+    {
+      "case": "near",
+      "format": "e",
+      "orders": 6,
+      "certified_joint_orders": 0,
+      "missing_interval_holds": 0
+    },
+    {
+      "case": "near",
+      "format": "f",
+      "orders": 6,
+      "certified_joint_orders": 0,
+      "missing_interval_holds": 0
+    },
+    {
+      "case": "reverse",
+      "format": "e",
+      "orders": 6,
+      "certified_joint_orders": 0,
+      "missing_interval_holds": 0
+    },
+    {
+      "case": "reverse",
+      "format": "f",
+      "orders": 6,
+      "certified_joint_orders": 0,
+      "missing_interval_holds": 0
+    },
+    {
+      "case": "tiny",
+      "format": "e",
+      "orders": 6,
+      "certified_joint_orders": 0,
+      "missing_interval_holds": 6
+    },
+    {
+      "case": "tiny",
+      "format": "f",
+      "orders": 6,
+      "certified_joint_orders": 0,
+      "missing_interval_holds": 0
+    }
+  ],
+  "original_and_emulated_joint_hull": true,
+  "fixture_ids_fixed": true,
+  "no_native_or_model_inference": true
+}
