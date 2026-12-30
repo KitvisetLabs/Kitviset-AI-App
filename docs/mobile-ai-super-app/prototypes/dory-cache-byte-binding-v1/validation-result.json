@@ -1,0 +1,41 @@
+{
+  "evidence_class": "ACTUAL_HOST_DORY_CACHE_BYTE_BINDING",
+  "rows": [
+    {
+      "case": "artifact",
+      "prior_plan_key_same": true,
+      "changed_bytes_with_old_pin_denied": true,
+      "independent_fixture_pin_key_distinct": true,
+      "real_cache_authorized": false
+    },
+    {
+      "case": "runtime",
+      "prior_plan_key_same": true,
+      "changed_bytes_with_old_pin_denied": true,
+      "independent_fixture_pin_key_distinct": true,
+      "real_cache_authorized": false
+    },
+    {
+      "case": "tokenizer",
+      "prior_plan_key_same": true,
+      "changed_bytes_with_old_pin_denied": true,
+      "independent_fixture_pin_key_distinct": true,
+      "real_cache_authorized": false
+    },
+    {
+      "case": "history",
+      "prior_plan_key_same": true,
+      "changed_bytes_with_old_pin_denied": true,
+      "independent_fixture_pin_key_distinct": true,
+      "real_cache_authorized": false
+    }
+  ],
+  "missing_history_denied": true,
+  "nonhex_pin_denied": true,
+  "prior_nonhex_prompt_acceptance_falsified": true,
+  "actual_artifact_bytes": 0,
+  "actual_runtime_binary": null,
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "real_cache_authorized": false
+}
