@@ -1,0 +1,154 @@
+{
+  "evidence_class": "ACTUAL_HOST_SYNTHETIC_FP16_NEAR_TIE_RANKING",
+  "rows": [
+    {
+      "case": "clear",
+      "fp32": {
+        "order": [
+          "b",
+          "c",
+          "a",
+          "d"
+        ],
+        "metric": {
+          "ndcg_at10": 1.0,
+          "recall_at100": 1.0,
+          "diagnostic_recall_at1": 1.0
+        },
+        "raw_vector_bytes": 32,
+        "score_a": 0.6000000238418579,
+        "score_b": 0.7099999785423279,
+        "row_id_digest": {
+          "a": "cb207bd83c3d78f4cc6ca45d91cbc602230d9ce1b0210d9d0a53ad332e753da5",
+          "b": "27fed15b7fd9ba8ad116b233ab34da5d64c528724cf85ec30b9c7d619b34dbec",
+          "c": "cfadd2d5d8919d0e33b36b7123a7d26b6277103e7101927dd67cb2dd7c9e48f1",
+          "d": "6e370f7a73379428b455d4c3c8132db551509d18189316b37d13d3f4fe6f62a2"
+        }
+      },
+      "fp16": {
+        "order": [
+          "b",
+          "c",
+          "a",
+          "d"
+        ],
+        "metric": {
+          "ndcg_at10": 1.0,
+          "recall_at100": 1.0,
+          "diagnostic_recall_at1": 1.0
+        },
+        "raw_vector_bytes": 16,
+        "score_a": 0.60009765625,
+        "score_b": 0.7099609375,
+        "row_id_digest": {
+          "a": "edbbdccb1113590a3b83c6da79c3704f3aa265539bbad60c727c85d76b4e1858",
+          "b": "44234d3c998195db31cf4ee83951d7d314172a98a9d5513b17c87076b2f6d54d",
+          "c": "a4795f78b097eaf599c8aa0d15ea976f95fa0e178367b9e44b1c94c8fdccd818",
+          "d": "55a0202de1569dc2913ab2df349280e7130058dd353a2f189464f685b4bfa917"
+        }
+      }
+    },
+    {
+      "case": "near-tie",
+      "fp32": {
+        "order": [
+          "b",
+          "a",
+          "c",
+          "d"
+        ],
+        "metric": {
+          "ndcg_at10": 0.9639404333166532,
+          "recall_at100": 1.0,
+          "diagnostic_recall_at1": 1.0
+        },
+        "raw_vector_bytes": 32,
+        "score_a": 0.7000100016593933,
+        "score_b": 0.7000200152397156,
+        "row_id_digest": {
+          "a": "41cb89ddbbaedc5d0de8b34cf8746f361fab67aae66b24e70100b356359148a0",
+          "b": "4126c6e7527a16f20015de6aa8620d33516cf31460bbde2e894b1667f91f30da",
+          "c": "cfadd2d5d8919d0e33b36b7123a7d26b6277103e7101927dd67cb2dd7c9e48f1",
+          "d": "6e370f7a73379428b455d4c3c8132db551509d18189316b37d13d3f4fe6f62a2"
+        }
+      },
+      "fp16": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metric": {
+          "ndcg_at10": 0.6590018048024133,
+          "recall_at100": 1.0,
+          "diagnostic_recall_at1": 0.0
+        },
+        "raw_vector_bytes": 16,
+        "score_a": 0.7001953125,
+        "score_b": 0.7001953125,
+        "row_id_digest": {
+          "a": "fc8fac31a1bb1f30ba3d0698ac5e91d5b595bffc7991626b4603863a11b84917",
+          "b": "03d7032c050aa3ff63e2f6737837a1c31f379f63d597d4b0b7b897456af1bade",
+          "c": "a4795f78b097eaf599c8aa0d15ea976f95fa0e178367b9e44b1c94c8fdccd818",
+          "d": "55a0202de1569dc2913ab2df349280e7130058dd353a2f189464f685b4bfa917"
+        }
+      }
+    },
+    {
+      "case": "reverse-near-tie",
+      "fp32": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metric": {
+          "ndcg_at10": 0.6590018048024133,
+          "recall_at100": 1.0,
+          "diagnostic_recall_at1": 0.0
+        },
+        "raw_vector_bytes": 32,
+        "score_a": 0.7000200152397156,
+        "score_b": 0.7000100016593933,
+        "row_id_digest": {
+          "a": "6c938dc3d193f88015e6f2071c3c44af91f10be42f6ddbe6c34e7e44caf458e9",
+          "b": "c2f6bff884a0f5d3add412fa1f900f9087e08f849107412fd07d7b2becb7b4ec",
+          "c": "cfadd2d5d8919d0e33b36b7123a7d26b6277103e7101927dd67cb2dd7c9e48f1",
+          "d": "6e370f7a73379428b455d4c3c8132db551509d18189316b37d13d3f4fe6f62a2"
+        }
+      },
+      "fp16": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "metric": {
+          "ndcg_at10": 0.6590018048024133,
+          "recall_at100": 1.0,
+          "diagnostic_recall_at1": 0.0
+        },
+        "raw_vector_bytes": 16,
+        "score_a": 0.7001953125,
+        "score_b": 0.7001953125,
+        "row_id_digest": {
+          "a": "fc8fac31a1bb1f30ba3d0698ac5e91d5b595bffc7991626b4603863a11b84917",
+          "b": "03d7032c050aa3ff63e2f6737837a1c31f379f63d597d4b0b7b897456af1bade",
+          "c": "a4795f78b097eaf599c8aa0d15ea976f95fa0e178367b9e44b1c94c8fdccd818",
+          "d": "55a0202de1569dc2913ab2df349280e7130058dd353a2f189464f685b4bfa917"
+        }
+      }
+    }
+  ],
+  "synthetic_qrels": {
+    "b": 2,
+    "c": 1
+  },
+  "stable_id_tie_break": true,
+  "actual_miracl_benchmark": false,
+  "model_inference": 0,
+  "native_devices": 0
+}
