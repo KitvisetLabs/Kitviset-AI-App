@@ -1,0 +1,12 @@
+{
+  "evidence_class": "ACTUAL_HOST_KEY_GENERATION_BINARY_DECLARATION",
+  "declaration_bytes": 40,
+  "exact_valid": true,
+  "rehashed_malformed_wrong_scope_denied": 5,
+  "wrong_expected_pin_denied": true,
+  "fixture_pin_not_protected_authority": true,
+  "protected_rotation_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
