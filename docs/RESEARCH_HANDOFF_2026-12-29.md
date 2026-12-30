@@ -513,4 +513,4 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy expiry policy source scope](mobile-ai-super-app/prototypes/gte-expiry-policy-source-scope-v1/README.md). Actual immutable host CI52801408878 passed: independently pinned source denies altered policy, co-replaced source pin revives; rehashed noncanonical/non-map denied, baseline valid. Protected source null. Raw linked. Canonical scope unchanged.
 
 
-- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy policy source challenge scope](mobile-ai-super-app/prototypes/gte-policy-source-challenge-scope-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy policy source challenge scope](mobile-ai-super-app/prototypes/gte-policy-source-challenge-scope-v1/README.md). Actual immutable host CI52803746094 passed: policy alone permits other nonce, independent challenge denies, used state denies replay; rollback/replaced challenge revive. Actual protected challenge or replay source null. Raw linked. Canonical scope unchanged.

@@ -1,0 +1,13 @@
+{
+  "evidence_class": "ACTUAL_HOST_POLICY_SOURCE_CHALLENGE_SCOPE",
+  "policy_alone_other_nonce_valid": true,
+  "independent_challenge_denies_wrong_nonce": true,
+  "used_state_denies_replay": true,
+  "used_state_rollback_revives": true,
+  "caller_replaced_challenge_revives": true,
+  "public_fixture_key": true,
+  "protected_challenge_or_replay_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
