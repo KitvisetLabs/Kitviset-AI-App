@@ -10,4 +10,4 @@ First run 52699541393 failed because two code license metadata keys are absent r
 
 50-row R46 expected 50/38/12; Qwen Community restricted commercial use remains research-reference-only. Actual [CI 52704149288](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52704149288) passed: 50/38/12, 12 code refs, 2 code license unknown, nine negatives denied. [Raw result](structural-validation-result-50.json), no weights or native device. Previous results retained.
 
-R47 expected 55/43/12; exact variant separation, source rights gate. Actual CI pending; 50-row prior snapshot retained.
+R47 expected 55/43/12; exact variant separation, source rights gate. Actual [CI 52705685523](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52705685523) passed 55/43/12, 12 code refs/2 unknown, nine negatives. [Raw result](structural-validation-result-55.json), no weights or native device; 50-row prior snapshot retained.
