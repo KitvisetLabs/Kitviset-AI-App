@@ -1,0 +1,12 @@
+{
+  "evidence_class": "ACTUAL_HOST_GENERATION_KEY_EXPECTATION_SCOPE",
+  "unversioned_set_admits_retired_key": true,
+  "independent_generation_key_pair_denies_retired": true,
+  "stale_generation_denied": true,
+  "caller_replaced_generation_key_pair_revives": true,
+  "public_fixture_keys": true,
+  "protected_rotation_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
