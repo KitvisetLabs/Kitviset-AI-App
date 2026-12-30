@@ -1,0 +1,92 @@
+{
+  "evidence_class": "ACTUAL_HOST_TYPED_QUOTE_ROUTE_BASIS",
+  "rows": [
+    {
+      "case": "distance-exact",
+      "prior_subtotal_minor": 94,
+      "prior_total_minor": 185,
+      "strict_subtotal_minor": 94,
+      "strict_total_minor": 185,
+      "reason": "synthetic separate distance rate",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "whole-route-matched",
+      "prior_subtotal_minor": 94,
+      "prior_total_minor": 185,
+      "strict_subtotal_minor": 94,
+      "strict_total_minor": 185,
+      "reason": "synthetic separate distance rate",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "route-mismatch",
+      "prior_subtotal_minor": 94,
+      "prior_total_minor": 185,
+      "strict_subtotal_minor": 94,
+      "strict_total_minor": null,
+      "reason": "route basis missing/mismatched",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "route-missing",
+      "prior_subtotal_minor": 94,
+      "prior_total_minor": 185,
+      "strict_subtotal_minor": 94,
+      "strict_total_minor": null,
+      "reason": "route basis missing/mismatched",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "dual-tariff",
+      "prior_subtotal_minor": 94,
+      "prior_total_minor": 185,
+      "strict_subtotal_minor": 94,
+      "strict_total_minor": null,
+      "reason": "conflicting fixed and distance tariffs",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "fixed-exact",
+      "prior_subtotal_minor": 94,
+      "prior_total_minor": 125,
+      "strict_subtotal_minor": 94,
+      "strict_total_minor": 125,
+      "reason": "synthetic separate fixed",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "fixed-extra-rate",
+      "prior_subtotal_minor": 94,
+      "prior_total_minor": 125,
+      "strict_subtotal_minor": 94,
+      "strict_total_minor": null,
+      "reason": "unused distance tariff conflicts",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "pickup-extra-rate",
+      "prior_subtotal_minor": 94,
+      "prior_total_minor": 94,
+      "strict_subtotal_minor": 94,
+      "strict_total_minor": null,
+      "reason": "unused distance tariff conflicts",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "included-extra-rate",
+      "prior_subtotal_minor": 94,
+      "prior_total_minor": 94,
+      "strict_subtotal_minor": 94,
+      "strict_total_minor": null,
+      "reason": "unused distance tariff conflicts",
+      "real_quote_authorized": false
+    }
+  ],
+  "fictional_currency": "TEST",
+  "actual_shop_inputs": 0,
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "real_funds": 0,
+  "private_records": 0
+}
