@@ -1,0 +1,11 @@
+{
+  "evidence_class": "ACTUAL_HOST_REPLAY_NAMESPACE_POLICY_PIN",
+  "global_replay_denied": true,
+  "independent_namespace_policy_denies_switch": true,
+  "co_replaced_namespace_policy_revives_prior_ticket": true,
+  "namespace_transition_unvalidated": true,
+  "protected_replay_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
