@@ -1,0 +1,11 @@
+{
+  "evidence_class": "ACTUAL_HOST_TRANSITION_INDEPENDENT_PRIOR_SCOPE",
+  "monotone_denies_drop_with_correct_prior": true,
+  "independent_prior_pin_denies_alternate_history": true,
+  "co_replaced_prior_revives": true,
+  "correct_fresh_valid_old_denied": true,
+  "actual_protected_prior_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
