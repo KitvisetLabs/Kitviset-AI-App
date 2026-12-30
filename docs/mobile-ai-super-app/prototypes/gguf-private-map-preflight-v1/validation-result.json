@@ -1,0 +1,23 @@
+{
+  "evidence_class": "ACTUAL_HOST_GGUF_PRIVATE_MAP_PREFLIGHT",
+  "rows": [
+    {
+      "mode": "read-only",
+      "observed_payload_bytes": 160,
+      "view_matches_pin": true,
+      "accepted": true
+    },
+    {
+      "mode": "private-copy",
+      "observed_payload_bytes": 176,
+      "view_matches_pin": false,
+      "accepted": false,
+      "underlying_digest_matches": true
+    }
+  ],
+  "seal_mask": 15,
+  "synthetic_bytes": 464,
+  "native_devices": 0,
+  "actual_qwen_bytes": 0,
+  "selector_authority": false
+}
