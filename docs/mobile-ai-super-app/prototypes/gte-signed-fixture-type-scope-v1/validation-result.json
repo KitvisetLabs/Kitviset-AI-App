@@ -1,0 +1,13 @@
+{
+  "evidence_class": "ACTUAL_HOST_SIGNED_FIXTURE_TYPE_SCOPE",
+  "strict_valid": true,
+  "legacy_float_integer_alias_accepted": true,
+  "legacy_boolean_integer_alias_accepted": true,
+  "strict_aliases_denied": true,
+  "other_typed_negatives": 4,
+  "public_fixture_key": true,
+  "protected_freshness": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
