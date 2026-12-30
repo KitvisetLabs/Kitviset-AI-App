@@ -1,0 +1,21 @@
+{
+  "evidence_class": "ACTUAL_HOST_HISTORICAL_FRESHNESS_TEST_DOUBLE",
+  "historical_head": "cc48cede6734953795625e080e7d19b38aa81cc54f7e825781a4a23dbb56d7aa",
+  "synthetic_signature_valid": true,
+  "replay_denied": true,
+  "rollback_used_state_revives": true,
+  "expiry_denied": true,
+  "resigned_wrong_fields_denied": [
+    "head",
+    "generation",
+    "nonce",
+    "purpose",
+    "authority"
+  ],
+  "tampered_signature_denied": true,
+  "public_fixture_key_can_extend_ticket": true,
+  "actual_protected_freshness_capability": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
