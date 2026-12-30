@@ -45,3 +45,5 @@ R62 expected 134/134/0, six Alibaba NLP refs; actual [CI 52728151796](https://gi
 R63 actual host [run 52729890523](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52729890523), job 163196456530: 139 full exact revisions, 12 code, 2 unknown code licenses; nine structural negative controls. [Raw result](structural-validation-result-139.json). No weights or native model runs.
 
 R64 actual host [run 52731488702](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52731488702), job 163201878360: 145 full exact revisions, 12 code, 2 unknown code licenses; nine structural negative controls. [Raw result](structural-validation-result-145.json). No weights or native model runs.
+
+R65 actual host [run 52732948168](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52732948168), job 163206812908: 150 full exact revisions, 12 code, 2 unknown code licenses; nine structural negative controls. [Raw result](structural-validation-result-150.json). No weights or native model runs.
