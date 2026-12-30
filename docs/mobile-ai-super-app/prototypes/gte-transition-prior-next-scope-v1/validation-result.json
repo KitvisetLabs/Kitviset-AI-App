@@ -1,0 +1,11 @@
+{
+  "evidence_class": "ACTUAL_HOST_TRANSITION_PRIOR_NEXT_SCOPE",
+  "current_expected_transition_denies_alternate_same_epoch": true,
+  "co_replaced_prior_next_manifest_revives": true,
+  "wrong_prior_epoch_denied": true,
+  "correct_fresh_valid_old_denied": true,
+  "protected_transition_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
