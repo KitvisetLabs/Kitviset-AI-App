@@ -183,6 +183,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-row-id-metric-scope-v1/metric.py
           python docs/mobile-ai-super-app/prototypes/gte-fp16-near-tie-v1/rank.py
           python docs/mobile-ai-super-app/prototypes/gte-fp16-rounding-cell-v1/cell.py
+          python docs/mobile-ai-super-app/prototypes/gte-fp16-signed-dot-cell-v1/dot.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
