@@ -232,6 +232,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-transition-prior-next-scope-v1/priornext.py
           python docs/mobile-ai-super-app/prototypes/gte-transition-monotone-overlay-scope-v1/monotone.py
           python docs/mobile-ai-super-app/prototypes/gte-transition-independent-prior-scope-v1/independent.py
+          python docs/mobile-ai-super-app/prototypes/gte-transition-declared-event-scope-v1/event.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
