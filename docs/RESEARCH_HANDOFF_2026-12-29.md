@@ -398,3 +398,5 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Synthetic root-signed claim selector](mobile-ai-super-app/prototypes/thai-claim-root-selector-v1/README.md). Actual CI52709326515 passed: exact synthetic claim accepted; six negatives deny; co-rollback highwater and substituted root still accept synthetic data. No actual capability. Raw linked. Canonical scope unchanged.
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Typed synthetic quote arithmetic](mobile-ai-super-app/prototypes/typed-synthetic-quote-v1/README.md). Actual CI52710974321 passed 11 synthetic cases: exact subtotal525, fixed total565, explicit included/zero525; unknown/mismatched delivery total null; invalid price context denies both. No real quote or funds. Raw linked. Canonical scope unchanged.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Typed synthetic quote consistency](mobile-ai-super-app/prototypes/typed-quote-consistency-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
