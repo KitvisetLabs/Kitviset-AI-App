@@ -380,3 +380,7 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Private mapped view preflight](mobile-ai-super-app/prototypes/gguf-private-map-preflight-v1/README.md). Actual host run 52697967459 passed: mask15, 464B synthetic, read-only 160B accepted, private copy 176B denied despite underlying sealed digest exact. Raw linked in prototype; no native proof. Retain prior gates and all canonical lanes; see linked test for falsifier.
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Model registry structural controls](model-registry/STRUCTURAL_CONTROLS.md). First actual run 52699541393 failed (KeyError: absent code license metadata). Corrected schema handling preserves unknown; actual run52699678654 passed, 35/26/9 models, 12 code refs with two unknown license metadata, nine negatives denied. Raw linked. Canonical research boundaries unchanged.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Nominal model active-total budget](mobile-ai-super-app/prototypes/model-active-total-budget-v1/README.md). Source staged for actual host CI; no result yet. Canonical lanes and limits unchanged.
+
+- Registry 37-row actual host validation52700226905 passed; [raw](model-registry/structural-validation-result-37.json) preserves 35-row history and all nine negatives.

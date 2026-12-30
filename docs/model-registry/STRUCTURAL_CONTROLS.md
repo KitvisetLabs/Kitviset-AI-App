@@ -4,4 +4,4 @@ Research owner: Kanutsanan Pongpanna. Verify actual 35-row dated snapshot (26 fu
 
 First run 52699541393 failed because two code license metadata keys are absent rather than explicit null. Preserve unknown, count missing/null equivalently; no authorization. Corrected actual run 52699678654 passed; record original failure retained.
 
-37-row follow-up (same date): two newly verified Super VL variants; updated structural validator expected 37/28/9 and wrong-precision adverse test now compares NVFP4 vs BF16. Prior raw 35-row result remains historical. New CI pending.
+37-row follow-up (same date): two newly verified Super VL variants; updated structural validator expected 37/28/9 and wrong-precision adverse test now compares NVFP4 vs BF16. Prior raw 35-row result remains historical. Actual [immutable CI 52700226905](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52700226905) passed, [37-row raw JSON](structural-validation-result-37.json): 37 models, 28 full, nine abbreviated, 12 code refs, two code licenses unknown, all nine adverse cases rejected. Policy CI52700226955 passed.
