@@ -1,0 +1,82 @@
+{
+  "evidence_class": "ACTUAL_HOST_TYPED_QUOTE_CONSISTENCY",
+  "rows": [
+    {
+      "case": "fixed",
+      "prior_subtotal_minor": 525,
+      "prior_total_minor": 565,
+      "strict_subtotal_minor": 525,
+      "strict_total_minor": 565,
+      "reason": "synthetic known fixed delivery",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "included-without-amount",
+      "prior_subtotal_minor": 525,
+      "prior_total_minor": 525,
+      "strict_subtotal_minor": 525,
+      "strict_total_minor": 525,
+      "reason": "synthetic included delivery",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "included-explicit-zero",
+      "prior_subtotal_minor": 525,
+      "prior_total_minor": 525,
+      "strict_subtotal_minor": 525,
+      "strict_total_minor": 525,
+      "reason": "synthetic included delivery",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "included-positive-conflict",
+      "prior_subtotal_minor": 525,
+      "prior_total_minor": 525,
+      "strict_subtotal_minor": 525,
+      "strict_total_minor": null,
+      "reason": "contradictory included amount",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "included-unknown-amount",
+      "prior_subtotal_minor": 525,
+      "prior_total_minor": 525,
+      "strict_subtotal_minor": 525,
+      "strict_total_minor": null,
+      "reason": "contradictory included amount",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "bool-price-generation",
+      "prior_subtotal_minor": 525,
+      "prior_total_minor": 565,
+      "strict_subtotal_minor": null,
+      "strict_total_minor": null,
+      "reason": "invalid generation type",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "bool-delivery-generation",
+      "prior_subtotal_minor": 525,
+      "prior_total_minor": 565,
+      "strict_subtotal_minor": 525,
+      "strict_total_minor": null,
+      "reason": "invalid delivery generation type",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "both-currency-missing",
+      "prior_subtotal_minor": 525,
+      "prior_total_minor": 565,
+      "strict_subtotal_minor": null,
+      "strict_total_minor": null,
+      "reason": "missing exact scope",
+      "real_quote_authorized": false
+    }
+  ],
+  "fictional_currency": "TEST",
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "real_funds": 0,
+  "private_records": 0
+}
