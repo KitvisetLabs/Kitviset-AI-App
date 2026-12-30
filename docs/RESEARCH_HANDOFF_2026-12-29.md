@@ -529,3 +529,6 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy replay overlay source pin](mobile-ai-super-app/prototypes/gte-replay-overlay-source-pin-v1/README.md). Actual immutable host CI52812247541 passed: retained overlay denies old nonce, fresh declared scope valid; independent overlay pin denies reset and scope pin denies change, co-replaced overlay revives. Protected overlay/scope source null. Raw linked. Canonical scope unchanged.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy replay transition paired source scope](mobile-ai-super-app/prototypes/gte-replay-transition-paired-source-scope-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
