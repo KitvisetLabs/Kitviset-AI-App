@@ -9,3 +9,5 @@ First run 52699541393 failed because two code license metadata keys are absent r
 46-row follow-up (same date): nine Retriever variants exact official head, expected 46/37/9 and prior adverse controls unchanged. Prior 35- and 37-row raw results retained. Actual [immutable CI 52701475939](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52701475939) passed; [46-row raw JSON](structural-validation-result-46.json). Actual 46/37/9, 12 code references, two unknown code license entries, all nine adverse cases denied; no weights or device evidence. Policy CI52701475835 passed.
 
 50-row R46 expected 50/38/12; Qwen Community restricted commercial use remains research-reference-only. Actual [CI 52704149288](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52704149288) passed: 50/38/12, 12 code refs, 2 code license unknown, nine negatives denied. [Raw result](structural-validation-result-50.json), no weights or native device. Previous results retained.
+
+R47 expected 55/43/12; exact variant separation, source rights gate. Actual CI pending; 50-row prior snapshot retained.
