@@ -1,0 +1,13 @@
+{
+  "evidence_class": "ACTUAL_HOST_SELECTOR_HISTORY_CHAIN_SCOPE",
+  "active_chain_accept": true,
+  "rehashed_history_independent_head_denies": true,
+  "caller_rehash_history_accepts": true,
+  "rollback_current_head_denies": true,
+  "co_rollback_head_generation_accepts": true,
+  "broken_link_wrong_selector_denied": true,
+  "historical_version_mutation_denied": true,
+  "fixture_head_not_protected_authority": true,
+  "native_devices": 0,
+  "model_inference": 0
+}
