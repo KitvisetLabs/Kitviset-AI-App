@@ -1,0 +1,72 @@
+{
+  "evidence_class": "ACTUAL_HOST_DORY_LOOP_TASK_SCOPE",
+  "rows": [
+    {
+      "scenario": "scenario-A",
+      "task": "short",
+      "synthetic_prompt_tokens": 5,
+      "synthetic_baseline_output_tokens": 100,
+      "synthetic_two_loop_output_tokens": 40,
+      "uniform_layer_work_ratio": "57/91",
+      "proxy_less_than_one": true,
+      "success_probability_ratio_needed_to_reduce_proxy_cost_per_success": "57/91",
+      "actual_success_probability": null,
+      "actual_cost_per_success": null
+    },
+    {
+      "scenario": "scenario-A",
+      "task": "long",
+      "synthetic_prompt_tokens": 50,
+      "synthetic_baseline_output_tokens": 100,
+      "synthetic_two_loop_output_tokens": 92,
+      "uniform_layer_work_ratio": "1349/975",
+      "proxy_less_than_one": false,
+      "success_probability_ratio_needed_to_reduce_proxy_cost_per_success": "1349/975",
+      "actual_success_probability": null,
+      "actual_cost_per_success": null
+    },
+    {
+      "scenario": "scenario-B",
+      "task": "short",
+      "synthetic_prompt_tokens": 5,
+      "synthetic_baseline_output_tokens": 100,
+      "synthetic_two_loop_output_tokens": 92,
+      "uniform_layer_work_ratio": "1843/1365",
+      "proxy_less_than_one": false,
+      "success_probability_ratio_needed_to_reduce_proxy_cost_per_success": "1843/1365",
+      "actual_success_probability": null,
+      "actual_cost_per_success": null
+    },
+    {
+      "scenario": "scenario-B",
+      "task": "long",
+      "synthetic_prompt_tokens": 50,
+      "synthetic_baseline_output_tokens": 100,
+      "synthetic_two_loop_output_tokens": 40,
+      "uniform_layer_work_ratio": "57/65",
+      "proxy_less_than_one": true,
+      "success_probability_ratio_needed_to_reduce_proxy_cost_per_success": "57/65",
+      "actual_success_probability": null,
+      "actual_cost_per_success": null
+    }
+  ],
+  "aggregate": [
+    {
+      "scenario": "scenario-A",
+      "aggregate_output_ratio": "33/50",
+      "aggregate_uniform_layer_work_ratio": "209/195"
+    },
+    {
+      "scenario": "scenario-B",
+      "aggregate_output_ratio": "33/50",
+      "aggregate_uniform_layer_work_ratio": "209/195"
+    }
+  ],
+  "provider_aggregate_two_loop_ratio_reference": "33/50",
+  "synthetic_task_allocations": true,
+  "equal_layer_cost_assumption": true,
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "weights_downloaded": 0,
+  "actual_cost_per_success_known": false
+}

@@ -407,4 +407,4 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory2.0 loop budget proxy](mobile-ai-super-app/prototypes/dory-loop-budget-proxy-v1/README.md). Actual CI52717272750 passed: source-labelled Dory2.0 conditional equal-layer proxy break-even P/O23/300; two-loop output-only627/650<1 reverses at P/O1/10 to722/715>1, 3/4 loops >1 even zero prompt. No actual model/device or measured cost. Raw linked. Canonical scope unchanged.
 
-- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory aggregate-to-task scope falsifier](mobile-ai-super-app/prototypes/dory-loop-task-scope-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Dory aggregate-to-task scope falsifier](mobile-ai-super-app/prototypes/dory-loop-task-scope-v1/README.md). Actual CI52718675458 passed: two invented Dory task allocations same aggregate output33/50/work209/195 yet task-local preference reverses. Success/cost per success unknown. No inference/device claim. Raw linked. Canonical scope unchanged.
