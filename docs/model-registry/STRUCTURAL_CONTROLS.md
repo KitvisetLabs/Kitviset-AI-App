@@ -73,3 +73,5 @@ R72 actual host [run 52744232285](https://github.com/KitvisetLabs/Kitviset-AI-Ap
 
 ## R73 official retrieval and compact comparator intake
 217 full metadata refs (+10). NVIDIA Context-Aware Rerank-4B CC BY-NC 4.0 (not commercial permission), Nemotron-3 Embed 8B/1B BF16 and 1B NVFP4 (OpenMDW1.1 custom); Alibaba GME 7B/2B vision-language, Qwen3.5 0.8B/9B base, DeepSeek R1 Distill Qwen 1.5B/7B. All exact URLs, artifact/base terms held; official top-80 publisher metadata reviewed, not exhaustive. No weights or runtime. Host validation pending.
+
+R73 actual host [run 52746293207](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52746293207) verified 217/217 full,12 code references,2 unknown code license fields,9 negative controls. [Archived actual artifact](structural-validation-result-217.json); no weights or native device. Initial experiment predicted rank transition falsified; source experiment correction retains fixture and correctness asserts, not registry failure.
