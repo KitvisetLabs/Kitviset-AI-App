@@ -384,3 +384,5 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Nominal model active-total budget](mobile-ai-super-app/prototypes/model-active-total-budget-v1/README.md). Actual immutable CI52700936276 passed; nominal Qwen4 3/35/57GB, NVIDIA BF16 24/240GB, NVFP4 6/60GB. Active-only false fit demonstrated; no actual model bytes/device. Raw linked. Canonical lanes and limits unchanged.
 
 - Registry 37-row actual host validation52700226905 passed; [raw](model-registry/structural-validation-result-37.json) preserves 35-row history and all nine negatives.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Synthetic Thai lexical retrieval](mobile-ai-super-app/prototypes/thai-lexical-retrieval-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.

@@ -164,6 +164,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-private-map-preflight-v1/private_map.py
           python docs/model-registry/validate_registry.py
           python docs/mobile-ai-super-app/prototypes/model-active-total-budget-v1/budget.py
+          python docs/mobile-ai-super-app/prototypes/thai-lexical-retrieval-v1/retrieve.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
