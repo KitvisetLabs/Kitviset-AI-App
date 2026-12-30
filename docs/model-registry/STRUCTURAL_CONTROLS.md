@@ -35,3 +35,5 @@ R57 expected 104/104/0, six Alibaba references; actual [CI 52720206751](https://
 R58 expected 110/110/0, six older Wan comparators; actual [CI 52721641391](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52721641391) passed 110/110/0, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-110.json); no weights or runtime. Prior results retained.
 
 R59 expected 117/117/0, seven DeepSeek refs, Flash Base unknown rights; actual [CI 52723288376](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52723288376) passed 117/117/0, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-117.json); no weights or runtime. Prior results retained.
+
+R60 expected 123/123/0, six Qwen exact comparator refs; actual [CI 52724907383](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52724907383) passed 123/123/0, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-123.json); no weights or runtime. Prior results retained.
