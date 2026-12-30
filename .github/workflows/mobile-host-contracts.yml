@@ -213,6 +213,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-historical-freshness-test-double-v1/freshness.py
           python docs/mobile-ai-super-app/prototypes/gte-signed-fixture-type-scope-v1/typescope.py
           python docs/mobile-ai-super-app/prototypes/gte-signed-wire-scope-v1/wire.py
+          python docs/mobile-ai-super-app/prototypes/gte-signed-key-expectation-scope-v1/keyscope.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
