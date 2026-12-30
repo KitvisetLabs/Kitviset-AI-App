@@ -1,0 +1,103 @@
+{
+  "evidence_class": "ACTUAL_HOST_TYPED_QUOTE_FULFILLMENT",
+  "rows": [
+    {
+      "case": "pickup",
+      "synthetic_subtotal_minor": 332,
+      "synthetic_total_minor": 332,
+      "reason": "synthetic pickup",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "pickup-unknown",
+      "synthetic_subtotal_minor": 332,
+      "synthetic_total_minor": null,
+      "reason": "fulfillment evidence unknown",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "included",
+      "synthetic_subtotal_minor": 332,
+      "synthetic_total_minor": 332,
+      "reason": "synthetic included shipping",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "included-conflict",
+      "synthetic_subtotal_minor": 332,
+      "synthetic_total_minor": null,
+      "reason": "fulfillment fee unknown/contradictory",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "separate-fixed",
+      "synthetic_subtotal_minor": 332,
+      "synthetic_total_minor": 361,
+      "reason": "synthetic separate fixed",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "separate-distance",
+      "synthetic_subtotal_minor": 332,
+      "synthetic_total_minor": 398,
+      "reason": "synthetic separate distance rate",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "missing-distance",
+      "synthetic_subtotal_minor": 332,
+      "synthetic_total_minor": null,
+      "reason": "fulfillment fee unknown/contradictory",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "wrong-distance-unit",
+      "synthetic_subtotal_minor": 332,
+      "synthetic_total_minor": null,
+      "reason": "fulfillment fee unknown/contradictory",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "wrong-mode",
+      "synthetic_subtotal_minor": 332,
+      "synthetic_total_minor": null,
+      "reason": "fulfillment scope mismatch",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "volatile-price",
+      "synthetic_subtotal_minor": null,
+      "synthetic_total_minor": null,
+      "reason": "price must be checked",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "phone-check-price",
+      "synthetic_subtotal_minor": null,
+      "synthetic_total_minor": null,
+      "reason": "price must be checked",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "unknown-price",
+      "synthetic_subtotal_minor": null,
+      "synthetic_total_minor": null,
+      "reason": "price must be checked",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "phone-check-delivery",
+      "synthetic_subtotal_minor": 332,
+      "synthetic_total_minor": null,
+      "reason": "fulfillment fee unknown/contradictory",
+      "real_quote_authorized": false
+    }
+  ],
+  "fictional_currency": "TEST",
+  "invented_units": true,
+  "actual_shop_inputs": 0,
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "real_funds": 0,
+  "private_records": 0
+}
