@@ -1,0 +1,12 @@
+{
+  "evidence_class": "ACTUAL_HOST_REPLAY_TRANSITION_PAIRED_SOURCE_SCOPE",
+  "independent_old_overlay_new_scope_false_accept": true,
+  "independent_pair_pin_denies_mix": true,
+  "epoch_consistency_denies_self_rehashed_mix": true,
+  "paired_fresh_valid": true,
+  "paired_old_nonce_denied": true,
+  "protected_transition_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
