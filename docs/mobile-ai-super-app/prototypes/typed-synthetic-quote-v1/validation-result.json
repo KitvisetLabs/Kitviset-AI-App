@@ -1,0 +1,88 @@
+{
+  "evidence_class": "ACTUAL_HOST_TYPED_SYNTHETIC_QUOTE",
+  "rows": [
+    {
+      "case": "exact-fixed",
+      "synthetic_subtotal_minor": 525,
+      "synthetic_total_minor": 565,
+      "reason": "synthetic known fixed delivery",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "explicit-included",
+      "synthetic_subtotal_minor": 525,
+      "synthetic_total_minor": 525,
+      "reason": "synthetic included delivery",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "unknown-delivery",
+      "synthetic_subtotal_minor": 525,
+      "synthetic_total_minor": null,
+      "reason": "delivery unknown",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "unknown-not-zero",
+      "synthetic_subtotal_minor": 525,
+      "synthetic_total_minor": null,
+      "reason": "delivery unknown or invalid",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "zero-explicit",
+      "synthetic_subtotal_minor": 525,
+      "synthetic_total_minor": 525,
+      "reason": "synthetic known fixed delivery",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "different-currency",
+      "synthetic_subtotal_minor": 525,
+      "synthetic_total_minor": null,
+      "reason": "delivery scope/freshness mismatch",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "price-stale",
+      "synthetic_subtotal_minor": null,
+      "synthetic_total_minor": null,
+      "reason": "price freshness unavailable",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "quantity-unit-mismatch",
+      "synthetic_subtotal_minor": null,
+      "synthetic_total_minor": null,
+      "reason": "price scope/units mismatch",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "quantity-bool",
+      "synthetic_subtotal_minor": null,
+      "synthetic_total_minor": null,
+      "reason": "invalid exact integer input",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "unknown-freshness",
+      "synthetic_subtotal_minor": null,
+      "synthetic_total_minor": null,
+      "reason": "price freshness unavailable",
+      "real_quote_authorized": false
+    },
+    {
+      "case": "separate-subject",
+      "synthetic_subtotal_minor": 525,
+      "synthetic_total_minor": null,
+      "reason": "delivery scope/freshness mismatch",
+      "real_quote_authorized": false
+    }
+  ],
+  "fictional_currency": "TEST",
+  "manual_generation_fixture": true,
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "real_funds": 0,
+  "private_records": 0
+}
