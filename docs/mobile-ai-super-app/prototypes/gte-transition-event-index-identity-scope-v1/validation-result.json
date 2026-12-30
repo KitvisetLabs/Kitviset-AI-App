@@ -1,0 +1,14 @@
+{
+  "evidence_class": "ACTUAL_HOST_EVENT_INDEX_IDENTITY_SCOPE",
+  "event_count": 2,
+  "serialized_bytes": 20,
+  "equal_count_size_replacement": true,
+  "independent_index_identity_denies_replacement": true,
+  "independent_index_identity_denies_reorder": true,
+  "unchanged_second_event_pin_matches": true,
+  "caller_replaced_pins_accept": true,
+  "protected_event_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
