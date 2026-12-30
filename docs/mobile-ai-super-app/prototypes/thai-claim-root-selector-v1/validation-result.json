@@ -1,0 +1,64 @@
+{
+  "evidence_class": "ACTUAL_HOST_THAI_CLAIM_ROOT_SELECTOR",
+  "rows": [
+    {
+      "case": "exact",
+      "synthetic_value": "synthetic storefront",
+      "reason": "synthetic verified signature only",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "altered-source-key",
+      "synthetic_value": null,
+      "reason": "selector signature",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "new-untrusted-root",
+      "synthetic_value": null,
+      "reason": "selector signature",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "old-signed-current-epoch",
+      "synthetic_value": null,
+      "reason": "selector scope/epoch",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "missing-freshness",
+      "synthetic_value": null,
+      "reason": "independent root or freshness absent",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "missing-root",
+      "synthetic_value": null,
+      "reason": "independent root or freshness absent",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "signed-expanded-missing-source",
+      "synthetic_value": null,
+      "reason": "incomplete source set",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "ordinary-highwater-co-rollback",
+      "synthetic_value": "synthetic storefront",
+      "reason": "synthetic verified signature only",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "root-substitution-boundary",
+      "synthetic_value": "synthetic forged",
+      "reason": "synthetic verified signature only",
+      "real_answer_authorized": false
+    }
+  ],
+  "ephemeral_keys": true,
+  "protected_root_or_highwater": false,
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "private_records": 0
+}
