@@ -1,0 +1,6 @@
+# Setup-inclusive reusable row routes — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R78 paired streamed overlap crossover](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/6b345cb45d6af809370a69a40cc84b0c70de89a2) timed preencoded records. Here include document encoding (if sparse), file write and ID-bound digest setup once, then per-query encode/write/pin and exact full streamed dot, alternating matched/disjoint queries. Width768, k64 or380, query counts1/4/16, three alternating route pairs. Raw dense generation excluded, cache uncontrolled, no native device or full application model. Setup cost may amortize differently; report actual result without forcing expected timing transition.
+
+Proposed until immutable CI. Run `python docs/mobile-ai-super-app/prototypes/gte-setup-inclusive-row-reuse-v1/reuse.py`. Raw after execution. [R60 external GTE/MIRACL scope](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/1f6411ed508ec6700a7d07f9005c200714ba927f) remains separate. No actual model inference/corpus/funds. Abhidhamma conditional lens: repeated workload and preparation costs dependent, preserve no-amortization cases. Doctrine not proof. Next: independent predeclared route choice under actual verified workload and setup scope; mobile local-only and quant separate.
