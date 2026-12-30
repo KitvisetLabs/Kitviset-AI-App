@@ -1,0 +1,130 @@
+{
+  "evidence_class": "ACTUAL_HOST_FP16_ROUNDING_CELL_TOP1_ADMISSION",
+  "rows": [
+    {
+      "case": "clear",
+      "rounded_order": [
+        "b",
+        "c",
+        "a"
+      ],
+      "reference_order": [
+        "b",
+        "c",
+        "a"
+      ],
+      "bounds": {
+        "a": [
+          "2457/4096",
+          "2459/4096"
+        ],
+        "b": [
+          "2907/4096",
+          "2909/4096"
+        ],
+        "c": [
+          "2661/4096",
+          "2663/4096"
+        ]
+      },
+      "top1_certified": true,
+      "certified_id": "b",
+      "gap_lower_bound": "61/1024"
+    },
+    {
+      "case": "near",
+      "rounded_order": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reference_order": [
+        "b",
+        "a",
+        "c"
+      ],
+      "bounds": {
+        "a": [
+          "2867/4096",
+          "2869/4096"
+        ],
+        "b": [
+          "2867/4096",
+          "2869/4096"
+        ],
+        "c": [
+          "2661/4096",
+          "2663/4096"
+        ]
+      },
+      "top1_certified": false,
+      "certified_id": null,
+      "gap_lower_bound": "-1/2048"
+    },
+    {
+      "case": "reverse",
+      "rounded_order": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reference_order": [
+        "a",
+        "b",
+        "c"
+      ],
+      "bounds": {
+        "a": [
+          "2867/4096",
+          "2869/4096"
+        ],
+        "b": [
+          "2867/4096",
+          "2869/4096"
+        ],
+        "c": [
+          "2661/4096",
+          "2663/4096"
+        ]
+      },
+      "top1_certified": false,
+      "certified_id": null,
+      "gap_lower_bound": "-1/2048"
+    },
+    {
+      "case": "adjacent",
+      "rounded_order": [
+        "b",
+        "a",
+        "c"
+      ],
+      "reference_order": [
+        "b",
+        "a",
+        "c"
+      ],
+      "bounds": {
+        "a": [
+          "2865/4096",
+          "2867/4096"
+        ],
+        "b": [
+          "2867/4096",
+          "2869/4096"
+        ],
+        "c": [
+          "2661/4096",
+          "2663/4096"
+        ]
+      },
+      "top1_certified": false,
+      "certified_id": null,
+      "gap_lower_bound": "0"
+    }
+  ],
+  "conservative_closed_intervals": true,
+  "original_scores_not_recovered": true,
+  "model_inference": 0,
+  "actual_miracl_benchmark": false,
+  "native_devices": 0
+}
