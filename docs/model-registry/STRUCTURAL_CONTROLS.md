@@ -58,3 +58,5 @@ R69 actual host [run 52739418950](https://github.com/KitvisetLabs/Kitviset-AI-Ap
 
 ## R70 official revision intake
 187 full references (179+8). NVIDIA Sigma 8B/3B and Qwen FP4 metadata custom rights; Alibaba E2Rank 4B Apache label and embedding variants unknown; DeepSeek OCR MIT label and Wan generation Apache label. Exact source and terms per row; no execution or weight transfer. Structural host evidence pending; do not infer native capability.
+
+R70 actual host [run 52741556874](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52741556874) verified 187/187 full, 12 code references, 2 unknown code license fields, 9 negative controls. The initial host failed stale count 179 before experiment, corrected at 8bc43704f3c36f4b98cbdd747a5312fbfdd3c05d; no reduced validation. [Archived actual artifact](structural-validation-result-187.json); no weights or native device.
