@@ -1,0 +1,6 @@
+# Cache logical file bytes versus host reported blocks — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R82 logical cache quota](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/5764a1d3acd1d9207248d49e957561ae3d4eb758) counts wire + metadata bytes, not disk/RAM. On CI Linux host, write+fsync six separate original synthetic files (three wire and three ID/width/pin metadata), then one packed KCP1 file with header8 and three length-pair records8 each. Verify exact metadata/wire bytes and digest on read, sparse decoder checks. Record actual st_size and st_blocks*512 per representation, no assumption about file allocation policy; directory metadata and filesystem overhead not counted, not physical device usage/RAM. Three density/representation trials, no user files.
+
+Proposed until immutable CI. Run `python docs/mobile-ai-super-app/prototypes/gte-cache-file-block-scope-v1/blocks.py`. Raw after execution. [R60 external GTE/MIRACL scope](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/1f6411ed508ec6700a7d07f9005c200714ba927f) separate. No native model/device/finance. Abhidhamma conditional lens: logical quota differs from host filesystem-reported allocation, verify rather than conflate. Doctrine not proof. Next: packed indexed random-access validation and scoped quota with explicit headers/old+new files. Mobile local-only and quant separate.
