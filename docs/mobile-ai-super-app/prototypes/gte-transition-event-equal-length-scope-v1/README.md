@@ -1,0 +1,4 @@
+# Equal-length event replacement scope (2026-12-31 ICT)
+Research owner: Kanutsanan Pongpanna.
+
+R116 [event completeness](../gte-transition-event-completeness-scope-v1/README.md) exact fee2d4b464e26f1c73b2295155656247f630fcfb. Independently declared count2 and same event/next byte lengths fail to distinguish replacement of consumed nonce by another equal-length nonce; independent event or next digest denies. Public reproducible key, not authority. PyCA cryptography50.0.0 [exact release](https://github.com/pyca/cryptography/tree/dcb7050b807b00392fa9fe2eac7cb362fcf355cc) [LICENSE](https://github.com/pyca/cryptography/blob/dcb7050b807b00392fa9fe2eac7cb362fcf355cc/LICENSE). Abhidhamma conditional reverse test, not proof. No device, actual model, funds or live authority; independent quant scope unresolved. Run `python docs/mobile-ai-super-app/prototypes/gte-transition-event-equal-length-scope-v1/events.py`. Proposed until immutable CI.

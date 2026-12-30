@@ -553,3 +553,6 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 ### 2026-12-31 ICT — R116 (Kanutsanan Pongpanna)
 [Event completeness scope](mobile-ai-super-app/prototypes/gte-transition-event-completeness-scope-v1/README.md) independent event and next pins. Mobile host only; quant scope and native proof unresolved. Actual immutable host CI52826157189 passed; raw linked above. Omitted event plus next self-rehash revives; independent event or next pin denies.
+
+### 2026-12-31 ICT — R117 (Kanutsanan Pongpanna)
+[Equal-length event scope](mobile-ai-super-app/prototypes/gte-transition-event-equal-length-scope-v1/README.md) count/length vs content pins. Mobile host only; quant scope and native proof unresolved. Source staged for actual host CI; no result yet.
