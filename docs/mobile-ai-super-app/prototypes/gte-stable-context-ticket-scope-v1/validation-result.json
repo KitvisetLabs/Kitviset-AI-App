@@ -1,0 +1,12 @@
+{
+  "evidence_class": "ACTUAL_HOST_STABLE_CONTEXT_TICKET_SCOPE",
+  "stable_scope_accepts_new_nonce_expiry": true,
+  "exact_ticket_pin_rejects_new_ticket": true,
+  "wrong_purpose_denied": true,
+  "public_fixture_key_can_extend_expiry": true,
+  "stable_context_not_freshness": true,
+  "protected_freshness_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
