@@ -392,3 +392,5 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Synthetic Thai claim scope gate](mobile-ai-super-app/prototypes/thai-claim-scope-gate-v1/README.md). Actual CI52705007930 passed: 1 synthetic scoped pickup, all6 adverse cases denied despite lexical hits, no factual authority; source/currentness manual fixtures. Raw linked. Canonical scope unchanged.
 
 - 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Synthetic claim source binding](mobile-ai-super-app/prototypes/thai-claim-source-binding-v1/README.md). Actual CI52706452757 passed: exact synthetic claim accepted; six negatives deny, public fixture key forgery accepts synthetic forged value, falsifies real authenticity assumption. All real answer authority false. Raw linked. Canonical scope unchanged.
+
+- 2026-12-30 ICT Research owner: Kanutsanan Pongpanna. [Synthetic asymmetric claim proof](mobile-ai-super-app/prototypes/thai-claim-asymmetric-proof-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.

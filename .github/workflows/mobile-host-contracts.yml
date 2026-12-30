@@ -168,6 +168,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/thai-retrieval-transfer-v1/transfer.py
           python docs/mobile-ai-super-app/prototypes/thai-claim-scope-gate-v1/gate.py
           python docs/mobile-ai-super-app/prototypes/thai-claim-source-binding-v1/binding.py
+          python docs/mobile-ai-super-app/prototypes/thai-claim-asymmetric-proof-v1/proof.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
