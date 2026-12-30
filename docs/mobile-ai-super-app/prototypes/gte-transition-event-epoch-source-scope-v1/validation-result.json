@@ -1,0 +1,11 @@
+{
+  "evidence_class": "ACTUAL_HOST_EVENT_EPOCH_SOURCE_SCOPE",
+  "event_count": 2,
+  "unscoped_event_pins_alias": true,
+  "independent_epoch_source_pin_denies": true,
+  "caller_replaced_pins_accept": true,
+  "protected_event_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
