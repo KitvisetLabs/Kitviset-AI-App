@@ -1,0 +1,40 @@
+{
+  "evidence_class": "ACTUAL_HOST_CACHE_FILE_BLOCK_SCOPE",
+  "rows": [
+    {
+      "kind": "sparse",
+      "nonzero_each": 32,
+      "separate_files": 6,
+      "separate_logical_bytes": 547,
+      "separate_reported_block_bytes": 24576,
+      "packed_logical_bytes": 579,
+      "packed_reported_block_bytes": 4096,
+      "exact_wire_and_metadata_roundtrip": true
+    },
+    {
+      "kind": "sparse",
+      "nonzero_each": 128,
+      "separate_files": 6,
+      "separate_logical_bytes": 1699,
+      "separate_reported_block_bytes": 24576,
+      "packed_logical_bytes": 1731,
+      "packed_reported_block_bytes": 4096,
+      "exact_wire_and_metadata_roundtrip": true
+    },
+    {
+      "kind": "dense",
+      "nonzero_each": 380,
+      "separate_files": 6,
+      "separate_logical_bytes": 4735,
+      "separate_reported_block_bytes": 24576,
+      "packed_logical_bytes": 4767,
+      "packed_reported_block_bytes": 8192,
+      "exact_wire_and_metadata_roundtrip": true
+    }
+  ],
+  "fsync_before_stat": true,
+  "reported_blocks_not_physical_device_or_process_ram": true,
+  "directory_metadata_and_fs_overhead_not_counted": true,
+  "fixture_pin_not_external_authority": true,
+  "no_native_or_model_inference": true
+}
