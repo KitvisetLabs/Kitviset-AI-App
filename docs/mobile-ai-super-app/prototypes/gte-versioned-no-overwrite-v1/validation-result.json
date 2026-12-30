@@ -1,0 +1,14 @@
+{
+  "evidence_class": "ACTUAL_HOST_VERSIONED_NO_OVERWRITE_SCOPE",
+  "new_versions": 2,
+  "idempotent_existing": true,
+  "wrong_existing_collision_denied": true,
+  "stale_selector_denied": true,
+  "invalid_version_selector_denied": true,
+  "old_version_retained": true,
+  "selected_mutation_detected_not_prevented": true,
+  "selector_generation": 2,
+  "protected_namespace_or_crash_durability_not_established": true,
+  "native_devices": 0,
+  "model_inference": 0
+}
