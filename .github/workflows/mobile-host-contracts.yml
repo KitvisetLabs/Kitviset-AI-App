@@ -223,6 +223,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-stable-context-expiry-policy-pin-v1/policy.py
           python docs/mobile-ai-super-app/prototypes/gte-expiry-policy-source-scope-v1/source.py
           python docs/mobile-ai-super-app/prototypes/gte-policy-source-challenge-scope-v1/challenge.py
+          python docs/mobile-ai-super-app/prototypes/gte-replay-namespace-scope-v1/namespace.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
