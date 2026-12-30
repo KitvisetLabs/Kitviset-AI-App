@@ -4,6 +4,7 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 ## R81 current intake — 266/266 full revision refs
+Actual host structure [archived result](structural-validation-result-266.json), [CI](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52758973448): 9 adverse controls rejected. No weight or device benchmark.
 Six historical model variants, not new releases: [Qwen/Qwen3.5-2B-Base](https://huggingface.co/Qwen/Qwen3.5-2B-Base/tree/b1485b2fa6dfa1287294f269f5fb618e03d52d7c) — apache-2.0; [Qwen/Qwen3.5-4B-Base](https://huggingface.co/Qwen/Qwen3.5-4B-Base/tree/1001bb4d826a52d1f399e183466143f4da7b741b) — apache-2.0; [Qwen/Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B/tree/2fc06364715b967f1860aea9cf38778875588b17) — apache-2.0; [Qwen/Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B/tree/15852e8c16360a2fea060d615a32b45270f8a8fc) — apache-2.0; [Qwen/Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a) — apache-2.0; [deepseek-ai/DeepSeek-Coder-V2-Instruct-0724](https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Instruct-0724/tree/80378f79777fd4d713ecc3e387de5512d84f1b87) — deepseek-license. Five exact tree candidates unavailable, held in [intake audit](r81-publisher-intake-audit.json). Four license pages retrieved but terms not validated; rights and dependency review required. All five publisher listings reopened. No weight bytes, execution or device benchmark.
 
 ## R80 historical intake — 260/260 full revision refs
