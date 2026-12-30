@@ -1,0 +1,6 @@
+# Verified zero-term execution envelope — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R73 dimension transfer](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/f5abfda0ade043b54b9e5b8820582d12d2d9ad11) preserved a falsified FP16 certification prediction: holds at all widths. Keep exactly those original padded vectors. In stored emulation only, skip a product term if either stored operand exactly zero; compare full and skipped sums for two orders/dimensions8/128/768. Conservative dot and squared-norm envelope computed on three active products, not all padded terms. Original prequantized cell uncertainty for every zero remains in original cosine hull. Joint rank requires separation. No predicted rank transition forced. Not native sparse kernel implementation or original-zero claim.
+
+Proposed until immutable CI. Run `python docs/mobile-ai-super-app/prototypes/gte-verified-zero-term-envelope-v1/zero.py`. Raw after actual execution. [R60 external GTE/MIRACL source](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/1f6411ed508ec6700a7d07f9005c200714ba927f) remains distinct. Abhidhamma conditional lens: exact stored zero and uncertain original zero are distinct conditions; preserve adverse results. Doctrine not proof. Next: verified packed sparse metadata/ID and actual route costs only under host permission. Mobile local-only and quant separate.
