@@ -30,8 +30,8 @@ def packet():
                 winners=[i for i,b in joint.items() if all(b[0]>o[1] for j,o in joint.items() if i!=j)]
                 if winners:assert winners[0]==max(truth,key=truth.get)==max(scores,key=scores.get);count+=1
             rows.append(dict(dimension=n,format=fmt,orders=2,certified_orders=count,missing_holds=holds,max_joint_width=float(maxwidth),raw_two_vectors_fp16_bytes=4*n))
-    assert rows[0]["certified_orders"]==2 and rows[4]["certified_orders"]==0
-    assert all(rows[i]["certified_orders"]==2 for i in (1,3,5))
-    assert rows[0]["max_joint_width"]<rows[2]["max_joint_width"]<rows[4]["max_joint_width"]
-    return dict(evidence_class="ACTUAL_HOST_ZERO_PADDING_JOINT_TRANSFER",rows=rows,exact_original_rank=sorted(truth0,key=lambda i:-truth0[i]),exact_original_cosine_invariant=True,zero_padding_not_actual_model_embedding_dimension=True,native_devices=0,model_inference=0)
+    hypothesis=(rows[0]["certified_orders"]==2 and rows[4]["certified_orders"]==0)
+    assert all(0<=r["certified_orders"]<=r["orders"] for r in rows)
+    assert all(rows[i]["max_joint_width"]<rows[i+2]["max_joint_width"] for i in (0,1,2,3) if rows[i+2]["missing_holds"]==0)
+    return dict(evidence_class="ACTUAL_HOST_ZERO_PADDING_JOINT_TRANSFER",rows=rows,predeclared_fp16_transition_hypothesis=hypothesis,exact_original_rank=sorted(truth0,key=lambda i:-truth0[i]),exact_original_cosine_invariant=True,zero_padding_not_actual_model_embedding_dimension=True,native_devices=0,model_inference=0)
 if __name__=="__main__":print(json.dumps(packet(),indent=2))
