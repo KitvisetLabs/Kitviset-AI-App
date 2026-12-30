@@ -1,0 +1,82 @@
+{
+  "evidence_class": "ACTUAL_HOST_CACHE_LOGICAL_QUOTA_SCOPE",
+  "rows": [
+    {
+      "k": 32,
+      "queries": 2,
+      "duplicate_payload_distinct_ids": false,
+      "logical_cap_bytes": 1000,
+      "preferred": "dense",
+      "dense_total_bytes": 4735,
+      "sparse_total_bytes": 547,
+      "selected": "sparse",
+      "actual_retained_logical_bytes": 547,
+      "exact_results_verified": true
+    },
+    {
+      "k": 32,
+      "queries": 2,
+      "duplicate_payload_distinct_ids": true,
+      "logical_cap_bytes": 1000,
+      "preferred": "dense",
+      "dense_total_bytes": 4735,
+      "sparse_total_bytes": 547,
+      "selected": "sparse",
+      "actual_retained_logical_bytes": 547,
+      "exact_results_verified": true
+    },
+    {
+      "k": 128,
+      "queries": 8,
+      "duplicate_payload_distinct_ids": false,
+      "logical_cap_bytes": 1000,
+      "preferred": "dense",
+      "dense_total_bytes": 4735,
+      "sparse_total_bytes": 1699,
+      "selected": null,
+      "actual_retained_logical_bytes": null,
+      "exact_results_verified": false
+    },
+    {
+      "k": 128,
+      "queries": 8,
+      "duplicate_payload_distinct_ids": false,
+      "logical_cap_bytes": 2000,
+      "preferred": "dense",
+      "dense_total_bytes": 4735,
+      "sparse_total_bytes": 1699,
+      "selected": "sparse",
+      "actual_retained_logical_bytes": 1699,
+      "exact_results_verified": true
+    },
+    {
+      "k": 32,
+      "queries": 8,
+      "duplicate_payload_distinct_ids": false,
+      "logical_cap_bytes": 5000,
+      "preferred": "sparse",
+      "dense_total_bytes": 4735,
+      "sparse_total_bytes": 547,
+      "selected": "sparse",
+      "actual_retained_logical_bytes": 547,
+      "exact_results_verified": true
+    },
+    {
+      "k": 380,
+      "queries": 8,
+      "duplicate_payload_distinct_ids": false,
+      "logical_cap_bytes": 5000,
+      "preferred": "dense",
+      "dense_total_bytes": 4735,
+      "sparse_total_bytes": 4723,
+      "selected": "dense",
+      "actual_retained_logical_bytes": 4735,
+      "exact_results_verified": true
+    }
+  ],
+  "full_per_use_digest": true,
+  "logical_bytes_wire_plus_explicit_metadata": true,
+  "duplicate_ids_not_deduplicated": true,
+  "physical_disk_or_ram_not_claimed": true,
+  "no_native_or_model_inference": true
+}
