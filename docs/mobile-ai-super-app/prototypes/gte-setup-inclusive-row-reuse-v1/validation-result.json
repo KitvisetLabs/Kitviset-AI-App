@@ -1,0 +1,82 @@
+{
+  "evidence_class": "ACTUAL_HOST_SETUP_INCLUSIVE_ROW_REUSE",
+  "rows": [
+    {
+      "width": 768,
+      "nonzero_each": 64,
+      "queries": 1,
+      "matched_queries": 1,
+      "disjoint_queries": 0,
+      "dense_setup_median_ns": 89313,
+      "sparse_setup_median_ns": 328525,
+      "dense_total_median_ns": 867642,
+      "sparse_total_median_ns": 1034035,
+      "all_exact_dots_equal": true
+    },
+    {
+      "width": 768,
+      "nonzero_each": 64,
+      "queries": 4,
+      "matched_queries": 2,
+      "disjoint_queries": 2,
+      "dense_setup_median_ns": 85809,
+      "sparse_setup_median_ns": 326566,
+      "dense_total_median_ns": 2792140,
+      "sparse_total_median_ns": 2982719,
+      "all_exact_dots_equal": true
+    },
+    {
+      "width": 768,
+      "nonzero_each": 64,
+      "queries": 16,
+      "matched_queries": 8,
+      "disjoint_queries": 8,
+      "dense_setup_median_ns": 89662,
+      "sparse_setup_median_ns": 326054,
+      "dense_total_median_ns": 10785999,
+      "sparse_total_median_ns": 11115442,
+      "all_exact_dots_equal": true
+    },
+    {
+      "width": 768,
+      "nonzero_each": 380,
+      "queries": 1,
+      "matched_queries": 1,
+      "disjoint_queries": 0,
+      "dense_setup_median_ns": 99439,
+      "sparse_setup_median_ns": 364472,
+      "dense_total_median_ns": 1917095,
+      "sparse_total_median_ns": 2798812,
+      "all_exact_dots_equal": true
+    },
+    {
+      "width": 768,
+      "nonzero_each": 380,
+      "queries": 4,
+      "matched_queries": 2,
+      "disjoint_queries": 2,
+      "dense_setup_median_ns": 105020,
+      "sparse_setup_median_ns": 362202,
+      "dense_total_median_ns": 4859877,
+      "sparse_total_median_ns": 8957350,
+      "all_exact_dots_equal": true
+    },
+    {
+      "width": 768,
+      "nonzero_each": 380,
+      "queries": 16,
+      "matched_queries": 8,
+      "disjoint_queries": 8,
+      "dense_setup_median_ns": 103770,
+      "sparse_setup_median_ns": 365922,
+      "dense_total_median_ns": 19059914,
+      "sparse_total_median_ns": 34946367,
+      "all_exact_dots_equal": true
+    }
+  ],
+  "raw_dense_fixture_generation_excluded": true,
+  "document_once_query_encode_write_pin_each": true,
+  "three_alternating_pairs": true,
+  "cache_uncontrolled": true,
+  "no_native_or_model_inference": true
+}
