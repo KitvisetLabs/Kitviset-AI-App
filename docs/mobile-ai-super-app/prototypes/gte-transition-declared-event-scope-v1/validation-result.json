@@ -1,0 +1,11 @@
+{
+  "evidence_class": "ACTUAL_HOST_TRANSITION_DECLARED_EVENT_SCOPE",
+  "monotone_only_omission_revives": true,
+  "independent_declared_event_denies_missing": true,
+  "correct_next_fresh_valid_old_denied": true,
+  "co_replaced_event_revives": true,
+  "protected_event_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
