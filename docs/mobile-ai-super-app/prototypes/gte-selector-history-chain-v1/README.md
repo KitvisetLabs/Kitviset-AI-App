@@ -1,0 +1,6 @@
+# Toy selector history-chain scope — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R88 current selector pin](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/361ae523e70b000f5f809b1c4eca7c240922fe88) denied self-hashed forged state only under independent current expectation, co-rollback revived. Here three original local versions, canonical generation/previous-head/version digest chain, expected head and generation plus selector. Verify every link and referenced exact version; caller-rehashed history and co-rollback still accept under caller-provided expectations while independent current head denies. Broken link, inconsistent selector and mutated historical version deny. Chain not protected append-only storage or real authorization; no actual signing/secure hardware.
+
+Proposed until immutable CI. Run `python docs/mobile-ai-super-app/prototypes/gte-selector-history-chain-v1/history.py`. Raw after execution. [R60 external GTE/MIRACL metadata](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/1f6411ed508ec6700a7d07f9005c200714ba927f) remains separate. No native model, live finance or external deployment. Abhidhamma conditional lens: linked history integrity independent of current trustworthy freshness. Doctrine not proof. Next: explicitly separate available external anchor capability or hold unknown; mobile local-only/quant separate.
