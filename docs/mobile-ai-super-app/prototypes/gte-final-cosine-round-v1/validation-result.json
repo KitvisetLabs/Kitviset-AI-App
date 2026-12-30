@@ -1,0 +1,122 @@
+{
+  "evidence_class": "ACTUAL_HOST_FINAL_COSINE_ROUNDING_SCOPE",
+  "rows": [
+    {
+      "case": "near",
+      "format": "e",
+      "exact_signed_squared_scores": {
+        "a": "4194304/4194305",
+        "b": "16777216/16777217"
+      },
+      "exact_rank": [
+        "b",
+        "a"
+      ],
+      "direct_final_round_scores": {
+        "a": 1.0,
+        "b": 1.0
+      },
+      "direct_rank": [
+        "a",
+        "b"
+      ],
+      "staged_root_mul_div_scores": {
+        "a": 1.0,
+        "b": 1.0
+      },
+      "staged_rank": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "case": "near",
+      "format": "f",
+      "exact_signed_squared_scores": {
+        "a": "4194304/4194305",
+        "b": "16777216/16777217"
+      },
+      "exact_rank": [
+        "b",
+        "a"
+      ],
+      "direct_final_round_scores": {
+        "a": 0.9999998807907104,
+        "b": 1.0
+      },
+      "direct_rank": [
+        "b",
+        "a"
+      ],
+      "staged_root_mul_div_scores": {
+        "a": 0.9999998807907104,
+        "b": 1.0
+      },
+      "staged_rank": [
+        "b",
+        "a"
+      ]
+    },
+    {
+      "case": "clear",
+      "format": "e",
+      "exact_signed_squared_scores": {
+        "a": "1/2",
+        "b": "16/17"
+      },
+      "exact_rank": [
+        "b",
+        "a"
+      ],
+      "direct_final_round_scores": {
+        "a": 0.70703125,
+        "b": 0.97021484375
+      },
+      "direct_rank": [
+        "b",
+        "a"
+      ],
+      "staged_root_mul_div_scores": {
+        "a": 0.70703125,
+        "b": 0.9697265625
+      },
+      "staged_rank": [
+        "b",
+        "a"
+      ]
+    },
+    {
+      "case": "clear",
+      "format": "f",
+      "exact_signed_squared_scores": {
+        "a": "1/2",
+        "b": "16/17"
+      },
+      "exact_rank": [
+        "b",
+        "a"
+      ],
+      "direct_final_round_scores": {
+        "a": 0.7071067690849304,
+        "b": 0.9701424837112427
+      },
+      "direct_rank": [
+        "b",
+        "a"
+      ],
+      "staged_root_mul_div_scores": {
+        "a": 0.7071067690849304,
+        "b": 0.9701425433158875
+      },
+      "staged_rank": [
+        "b",
+        "a"
+      ]
+    }
+  ],
+  "all_local_rounding_cells_verified": true,
+  "exact_stored_sums_only": true,
+  "double_rounding_not_generalized": true,
+  "native_devices": 0,
+  "model_inference": 0
+}
