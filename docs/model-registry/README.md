@@ -4,6 +4,7 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 ## R86 current intake — 286/286 full revision refs unchanged
+Actual host structure [archived result](structural-validation-result-286-r86.json), [CI](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52767334568): 9 adverse controls rejected. No weight or native benchmark.
 Five publisher lists refreshed; [Qwen release note](https://huggingface.co/blog/qwen4), safe December family already registered. Two existing Qwen exact trees reopened; five registered refs currently inaccessible; prior nineteen source holds retained. [Intake audit](r86-publisher-intake-audit.json). No novel exact revision or weights/runtime.
 
 
