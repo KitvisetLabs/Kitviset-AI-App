@@ -59,3 +59,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Model Manager lifecycle reference v1](docs/mobile-ai-super-app/prototypes/model-manager-lifecycle-v1/README.md) — host-side software prototype, no mobile production implementation.
 
 - [Abhidhamma-informed research bridge / พระอภิธรรม](docs/ABHIDHAMMA_RESEARCH_BRIDGE.md): mobile and independent quantitative-research methods, no theological technical claims.
+
+- [Official model registry (2026-12-30 ICT)](docs/model-registry/README.md): publisher provenance, revision and distinct model/code terms; research-reference only. Research owner: Kanutsanan Pongpanna.
