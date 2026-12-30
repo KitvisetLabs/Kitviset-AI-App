@@ -4,6 +4,7 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 ## R87 current intake — 291/291 full revision refs
+Actual host structure [archived result](structural-validation-result-291.json), [CI](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52769028339): 9 adverse controls rejected. No weight or device benchmark.
 Historical comparison metadata (not new releases): [Alibaba-NLP/WebSailor-7B](https://huggingface.co/Alibaba-NLP/WebSailor-7B/tree/872291b4f961d013e5dccc6a60d565f19e4657c3) — apache-2.0; [Alibaba-NLP/WebSailor-3B](https://huggingface.co/Alibaba-NLP/WebSailor-3B/tree/b317a15261674d83d851f0a14761840583bb9dce) — apache-2.0; [Qwen/Qwen-Image-Bench](https://huggingface.co/Qwen/Qwen-Image-Bench/tree/1b77ff83564ac4e4e8140769eacff7ff73f35f3c) — apache-2.0; [Qwen/WebWorld-14B](https://huggingface.co/Qwen/WebWorld-14B/tree/0212f4ed8a4bcd3e299d902f0dbf48b2255611d4) — apache-2.0; [Qwen/WebWorld-8B](https://huggingface.co/Qwen/WebWorld-8B/tree/26c65891f0a59c9b1dcc435eaadcc08ce6102a94) — apache-2.0. [Intake audit](r87-publisher-intake-audit.json), 5 exact trees unavailable. No usage authority, weights, execution, deployment or benchmark results.
 
 
