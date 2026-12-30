@@ -1,0 +1,13 @@
+{
+  "evidence_class": "ACTUAL_HOST_SELECTOR_CURRENT_PIN_SCOPE",
+  "active_current_accept": true,
+  "forged_generation_same_version_scope_independent_pin_denies": true,
+  "caller_self_rehash_wrong_version_accepts": true,
+  "rollback_current_pin_denies": true,
+  "co_rollback_expected_pin_and_generation_accepts": true,
+  "wrong_generation_and_boolean_denied": true,
+  "selected_version_mutation_denied": true,
+  "fixture_expected_pin_not_protected_authority": true,
+  "native_devices": 0,
+  "model_inference": 0
+}
