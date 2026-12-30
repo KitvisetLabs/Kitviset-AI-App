@@ -1,0 +1,101 @@
+{
+  "evidence_class": "ACTUAL_HOST_EMULATED_DOT_ACCUMULATION_SCOPE",
+  "exact_stored_dot": {
+    "a": "1/16384",
+    "b": "1/8192"
+  },
+  "exact_stored_rank": [
+    "b",
+    "a"
+  ],
+  "rows": [
+    {
+      "accumulator_format": "e",
+      "reduction_order": [
+        0,
+        1,
+        2
+      ],
+      "dot": {
+        "a": "0",
+        "b": "0"
+      },
+      "signed_squared_cosine": {
+        "a": "0",
+        "b": "0"
+      },
+      "rank": [
+        "a",
+        "b"
+      ],
+      "rank_matches_exact": false
+    },
+    {
+      "accumulator_format": "e",
+      "reduction_order": [
+        0,
+        2,
+        1
+      ],
+      "dot": {
+        "a": "1/16384",
+        "b": "1/8192"
+      },
+      "signed_squared_cosine": {
+        "a": "1/100663299",
+        "b": "1/25165827"
+      },
+      "rank": [
+        "b",
+        "a"
+      ],
+      "rank_matches_exact": true
+    },
+    {
+      "accumulator_format": "f",
+      "reduction_order": [
+        0,
+        1,
+        2
+      ],
+      "dot": {
+        "a": "1/16384",
+        "b": "1/8192"
+      },
+      "signed_squared_cosine": {
+        "a": "1/100663299",
+        "b": "1/25165827"
+      },
+      "rank": [
+        "b",
+        "a"
+      ],
+      "rank_matches_exact": true
+    },
+    {
+      "accumulator_format": "f",
+      "reduction_order": [
+        0,
+        2,
+        1
+      ],
+      "dot": {
+        "a": "1/16384",
+        "b": "1/8192"
+      },
+      "signed_squared_cosine": {
+        "a": "1/100663299",
+        "b": "1/25165827"
+      },
+      "rank": [
+        "b",
+        "a"
+      ],
+      "rank_matches_exact": true
+    }
+  ],
+  "exact_norms_isolate_dot_error": true,
+  "rounding_via_python_struct_not_native_kernel": true,
+  "model_inference": 0,
+  "native_devices": 0
+}
