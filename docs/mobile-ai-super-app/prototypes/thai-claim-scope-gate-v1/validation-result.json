@@ -1,0 +1,101 @@
+{
+  "evidence_class": "ACTUAL_HOST_THAI_CLAIM_SCOPE_GATE",
+  "rows": [
+    {
+      "case": "pickup",
+      "query": "มารับหญ้าสดเอง",
+      "retrieved": [
+        "fresh-pickup",
+        "dry-delivery"
+      ],
+      "subject": "fresh-grass",
+      "field": "pickup",
+      "value": "synthetic storefront",
+      "reason": "synthetic scoped claim only",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "parcel",
+      "query": "ส่งพัสดุไปไร่",
+      "retrieved": [
+        "dry-delivery"
+      ],
+      "subject": "parcel",
+      "field": "delivery",
+      "value": null,
+      "reason": "no current scoped record",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "price",
+      "query": "รับหญ้าสดราคาเท่าไร",
+      "retrieved": [
+        "fresh-pickup",
+        "dry-delivery"
+      ],
+      "subject": "fresh-grass",
+      "field": "price",
+      "value": null,
+      "reason": "no current scoped record",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "fee",
+      "query": "ค่าขนส่งไม่แน่นอน",
+      "retrieved": [
+        "fee-unknown",
+        "fee-known",
+        "dry-delivery"
+      ],
+      "subject": "transport",
+      "field": "fee",
+      "value": null,
+      "reason": "unknown/conflicting/non-concrete",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "scope-missing",
+      "query": "มารับหญ้าสดเอง",
+      "retrieved": [
+        "fresh-pickup",
+        "dry-delivery"
+      ],
+      "subject": "fresh-grass",
+      "field": "pickup",
+      "value": null,
+      "reason": "missing independently specified scope",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "stale-source",
+      "query": "มารับหญ้าสดเอง",
+      "retrieved": [
+        "fresh-pickup",
+        "dry-delivery"
+      ],
+      "subject": "fresh-grass",
+      "field": "pickup",
+      "value": null,
+      "reason": "no current scoped record",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "wrong-subject",
+      "query": "ไม่รับหญ้าสด",
+      "retrieved": [
+        "fresh-pickup",
+        "dry-delivery"
+      ],
+      "subject": "dry-grass",
+      "field": "pickup",
+      "value": null,
+      "reason": "no current scoped record",
+      "real_answer_authorized": false
+    }
+  ],
+  "scope_externally_supplied_fixture": true,
+  "source_currentness_fixture_only": true,
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "private_records": 0
+}
