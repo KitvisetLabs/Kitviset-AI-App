@@ -49,3 +49,5 @@ R64 actual host [run 52731488702](https://github.com/KitvisetLabs/Kitviset-AI-Ap
 R65 actual host [run 52732948168](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52732948168), job 163206812908: 150 full exact revisions, 12 code, 2 unknown code licenses; nine structural negative controls. [Raw result](structural-validation-result-150.json). No weights or native model runs.
 
 R66 actual host [run 52734490031](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52734490031), job 163212014286: 156 full exact revisions, 12 code, 2 unknown code licenses; nine structural negative controls. [Raw result](structural-validation-result-156.json). No weights or native model runs.
+
+R67 actual host [run 52736821325](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52736821325), job 163219912810: 164 full exact revisions,12 code,2 unknown code licenses, nine structural controls. [Raw](structural-validation-result-164.json). No weights/native run.
