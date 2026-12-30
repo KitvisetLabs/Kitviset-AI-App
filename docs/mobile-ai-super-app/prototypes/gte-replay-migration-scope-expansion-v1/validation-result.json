@@ -1,0 +1,12 @@
+{
+  "evidence_class": "ACTUAL_HOST_REPLAY_MIGRATION_SCOPE_EXPANSION",
+  "old_tombstones_count": 2,
+  "scope_expansion_tombstone_only_revives": true,
+  "retained_global_overlay_denies_old_nonce_new_scope": true,
+  "fresh_nonce_valid": true,
+  "prior_scopes_still_deny": true,
+  "protected_migration_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
