@@ -1,0 +1,56 @@
+{
+  "evidence_class": "ACTUAL_HOST_SPARSE_FP16_ROW_WIRE",
+  "rows": [
+    {
+      "width": 8,
+      "nonzero": 3,
+      "dense_bytes": 16,
+      "sparse_wire_bytes": 24,
+      "exact_bytes": true,
+      "sparse_smaller": false,
+      "wrong_id_denied": true
+    },
+    {
+      "width": 128,
+      "nonzero": 3,
+      "dense_bytes": 256,
+      "sparse_wire_bytes": 24,
+      "exact_bytes": true,
+      "sparse_smaller": true,
+      "wrong_id_denied": true
+    },
+    {
+      "width": 768,
+      "nonzero": 3,
+      "dense_bytes": 1536,
+      "sparse_wire_bytes": 24,
+      "exact_bytes": true,
+      "sparse_smaller": true,
+      "wrong_id_denied": true
+    },
+    {
+      "width": 768,
+      "nonzero": 768,
+      "dense_bytes": 1536,
+      "sparse_wire_bytes": 3084,
+      "exact_bytes": true,
+      "sparse_smaller": false,
+      "wrong_id_denied": true
+    }
+  ],
+  "malformed_even_rehashed_denied": [
+    "duplicate",
+    "explicit-zero",
+    "nonfinite",
+    "out-of-range",
+    "reorder",
+    "short",
+    "trailing",
+    "wrong-width"
+  ],
+  "negative_zero_and_nonfinite_dense_denied": true,
+  "fixture_pin_not_external_authority": true,
+  "original_prequantized_zeros_not_inferred": true,
+  "native_devices": 0,
+  "model_inference": 0
+}
