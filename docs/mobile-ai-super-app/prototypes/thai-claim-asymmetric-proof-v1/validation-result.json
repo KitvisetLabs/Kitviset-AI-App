@@ -1,0 +1,65 @@
+{
+  "evidence_class": "ACTUAL_HOST_THAI_CLAIM_ASYMMETRIC_PROOF",
+  "rows": [
+    {
+      "case": "exact",
+      "synthetic_value": "synthetic storefront",
+      "reason": "synthetic verified signature only",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "tampered",
+      "synthetic_value": null,
+      "reason": "invalid signature",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "public-bytes-derived-signature",
+      "synthetic_value": null,
+      "reason": "invalid signature",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "wrong-source-key",
+      "synthetic_value": null,
+      "reason": "invalid signature",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "old-with-current-selector",
+      "synthetic_value": null,
+      "reason": "source/epoch mismatch",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "selector-rollback-boundary",
+      "synthetic_value": "synthetic storefront",
+      "reason": "synthetic verified signature only",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "missing-source",
+      "synthetic_value": null,
+      "reason": "incomplete source set",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "complete-conflict",
+      "synthetic_value": null,
+      "reason": "conflict",
+      "real_answer_authorized": false
+    },
+    {
+      "case": "verifier-key-substitution-boundary",
+      "synthetic_value": "public-bytes-derived fake",
+      "reason": "synthetic verified signature only",
+      "real_answer_authorized": false
+    }
+  ],
+  "ephemeral_keys": true,
+  "private_keys_exported": false,
+  "protected_key_or_selector": false,
+  "actual_model_inference": 0,
+  "native_devices": 0,
+  "private_records": 0
+}
