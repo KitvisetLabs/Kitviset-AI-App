@@ -1,0 +1,53 @@
+{
+  "evidence_class": "ACTUAL_HOST_ORDER_INDEPENDENT_DOT_ERROR_ENVELOPE",
+  "rows": [
+    {
+      "case": "cancel",
+      "format": "e",
+      "all_reduction_orders": 6,
+      "certified_orders": 0,
+      "max_actual_dot_error": "1/8192",
+      "absolute_error_envelopes": {
+        "a": "70441794282497/72057594037927936",
+        "b": "281801562042373/288230376151711744"
+      }
+    },
+    {
+      "case": "cancel",
+      "format": "f",
+      "all_reduction_orders": 6,
+      "certified_orders": 6,
+      "max_actual_dot_error": "0",
+      "absolute_error_envelopes": {
+        "a": "803567173688610897414318729572023006745423026073294589657091/6739986666787659948666753771754907668409286105635143120275902562304",
+        "b": "803665253411995324473688230210320580650795550035676913205251/6739986666787659948666753771754907668409286105635143120275902562304"
+      }
+    },
+    {
+      "case": "clear",
+      "format": "e",
+      "all_reduction_orders": 6,
+      "certified_orders": 6,
+      "max_actual_dot_error": "0",
+      "absolute_error_envelopes": {
+        "a": "316942942499843/288230376151711744",
+        "b": "316942942499843/288230376151711744"
+      }
+    },
+    {
+      "case": "clear",
+      "format": "f",
+      "all_reduction_orders": 6,
+      "certified_orders": 6,
+      "max_actual_dot_error": "0",
+      "absolute_error_envelopes": {
+        "a": "903902730710879779149317882550441111941515039590411579424771/6739986666787659948666753771754907668409286105635143120275902562304",
+        "b": "903902730710879779149317882550441111941515039590411579424771/6739986666787659948666753771754907668409286105635143120275902562304"
+      }
+    }
+  ],
+  "no_overflow_fixture_only": true,
+  "exact_norms_only": true,
+  "native_devices": 0,
+  "model_inference": 0
+}
