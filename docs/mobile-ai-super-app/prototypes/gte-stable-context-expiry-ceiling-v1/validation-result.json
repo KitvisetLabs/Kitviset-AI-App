@@ -1,0 +1,14 @@
+{
+  "evidence_class": "ACTUAL_HOST_STABLE_CONTEXT_EXPIRY_CEILING",
+  "baseline_and_ceiling_valid": true,
+  "expired_and_ceiling_plus_one_denied": true,
+  "stable_context_extension_accepted_without_ceiling": true,
+  "independent_ceiling_denies_extension": true,
+  "caller_replaced_ceiling_revives": true,
+  "float_ceiling_denied": true,
+  "public_fixture_key": true,
+  "protected_clock_or_ceiling_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
