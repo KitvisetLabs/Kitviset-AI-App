@@ -1,0 +1,61 @@
+{
+  "evidence_class": "ACTUAL_HOST_PAIRED_STREAMED_ROW_COST",
+  "rows": [
+    {
+      "width": 8,
+      "nonzero_each": 3,
+      "matched_dot": "3/8",
+      "dense_read_bytes": 32,
+      "sparse_read_bytes": 48,
+      "dense_median_ns": 30196,
+      "sparse_median_ns": 36214,
+      "exact_dot_equal": true
+    },
+    {
+      "width": 128,
+      "nonzero_each": 3,
+      "matched_dot": "3/8",
+      "dense_read_bytes": 512,
+      "sparse_read_bytes": 48,
+      "dense_median_ns": 63085,
+      "sparse_median_ns": 31067,
+      "exact_dot_equal": true
+    },
+    {
+      "width": 768,
+      "nonzero_each": 3,
+      "matched_dot": "3/8",
+      "dense_read_bytes": 3072,
+      "sparse_read_bytes": 48,
+      "dense_median_ns": 264266,
+      "sparse_median_ns": 30927,
+      "exact_dot_equal": true
+    },
+    {
+      "width": 768,
+      "nonzero_each": 384,
+      "matched_dot": "48",
+      "dense_read_bytes": 3072,
+      "sparse_read_bytes": 3096,
+      "dense_median_ns": 971209,
+      "sparse_median_ns": 1296848,
+      "exact_dot_equal": true
+    },
+    {
+      "width": 768,
+      "nonzero_each": 768,
+      "matched_dot": "96",
+      "dense_read_bytes": 3072,
+      "sparse_read_bytes": 6168,
+      "dense_median_ns": 1755757,
+      "sparse_median_ns": 2602188,
+      "exact_dot_equal": true
+    }
+  ],
+  "three_alternating_pairs": true,
+  "preencoded_inputs_only": true,
+  "cache_uncontrolled": true,
+  "physical_memory_peak": null,
+  "native_devices": 0,
+  "model_inference": 0
+}
