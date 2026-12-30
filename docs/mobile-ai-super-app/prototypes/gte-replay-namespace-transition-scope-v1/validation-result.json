@@ -1,0 +1,13 @@
+{
+  "evidence_class": "ACTUAL_HOST_REPLAY_NAMESPACE_TRANSITION_SCOPE",
+  "naive_empty_transition_revives": true,
+  "conservative_tombstones": 2,
+  "prior_nonce_denied_both_contexts": true,
+  "fresh_nonce_valid": true,
+  "independent_migration_source_denies_reset": true,
+  "co_replaced_source_revives": true,
+  "protected_migration_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
