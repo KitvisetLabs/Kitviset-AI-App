@@ -523,3 +523,6 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy replay namespace transition scope](mobile-ai-super-app/prototypes/gte-replay-namespace-transition-scope-v1/README.md). Actual immutable host CI52808464254 passed: empty transition revives, conservative two tombstones deny prior nonce in both contexts, fresh valid. Independently expected migration source denies reset, co-replaced source revives; protected migration source null. Raw linked. Canonical scope unchanged.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy replay migration scope expansion](mobile-ai-super-app/prototypes/gte-replay-migration-scope-expansion-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
