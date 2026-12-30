@@ -78,3 +78,5 @@ R73 actual host [run 52746293207](https://github.com/KitvisetLabs/Kitviset-AI-Ap
 
 ## R74 official draft/compact and tabular comparator intake
 225 full metadata refs (+8). NVIDIA Kumo tabular-language predictor OpenMDW1.1 and three speculative draft model candidates custom NVIDIA agreement, multiple underlying base terms. Alibaba simulation wiki 7B/3B config-only, unknown rights. DeepSeek R1 distill Qwen14B/32B MIT card labels not dependent artifact authorization. Top-80 publisher metadata surveyed; no weights/runtime. Host validation pending.
+
+R74 actual host [run 52747468152](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52747468152) verified 225/225 full,12 code refs,2 unknown code licenses,9 negative controls. [Archived actual artifact](structural-validation-result-225.json); no weights or native device.
