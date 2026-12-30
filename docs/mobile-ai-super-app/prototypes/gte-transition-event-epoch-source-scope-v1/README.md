@@ -1,0 +1,4 @@
+# Event epoch and source scope (2026-12-31 ICT)
+Research owner: Kanutsanan Pongpanna.
+
+R118 [event index identity](../gte-transition-event-index-identity-scope-v1/README.md) exact d15de01217cbb5fc7c9bd83945f104ff67f4ae44. Same ordered event identities and indices alias across toy epoch/source labels unless independent per-event scope pins include epoch/source. Caller replacing expected pins is not authority. Uses existing public fixture canonical encoding, PyCA cryptography50.0.0 [exact release](https://github.com/pyca/cryptography/tree/dcb7050b807b00392fa9fe2eac7cb362fcf355cc) [LICENSE](https://github.com/pyca/cryptography/blob/dcb7050b807b00392fa9fe2eac7cb362fcf355cc/LICENSE). Abhidhamma conditional reverse test, not proof. No device, actual model, funds or live authority; independent quant scope unresolved. Run `python docs/mobile-ai-super-app/prototypes/gte-transition-event-epoch-source-scope-v1/events.py`. Proposed until immutable CI.
