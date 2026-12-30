@@ -1,0 +1,60 @@
+{
+  "evidence_class": "ACTUAL_HOST_GTE_ROW_ID_METRIC_SCOPE",
+  "rows": [
+    {
+      "case": "original",
+      "bound_rows_accepted": true,
+      "diagnostic_rank": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "metrics": {
+        "ndcg_at10": 1.0,
+        "recall_at100": 1.0,
+        "diagnostic_recall_at2": 1.0
+      }
+    },
+    {
+      "case": "reordered-paired",
+      "bound_rows_accepted": true,
+      "diagnostic_rank": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "metrics": {
+        "ndcg_at10": 1.0,
+        "recall_at100": 1.0,
+        "diagnostic_recall_at2": 1.0
+      }
+    },
+    {
+      "case": "reordered-with-wrong-ids",
+      "bound_rows_accepted": false,
+      "diagnostic_rank": [
+        "d",
+        "c",
+        "a",
+        "b"
+      ],
+      "metrics": {
+        "ndcg_at10": 0.531730627995306,
+        "recall_at100": 1.0,
+        "diagnostic_recall_at2": 0.0
+      }
+    }
+  ],
+  "duplicate_and_missing_id_denied": true,
+  "fp16_tie_break_by_passage_id": true,
+  "synthetic_qrels": {
+    "a": 2,
+    "b": 1
+  },
+  "actual_miracl_benchmark": false,
+  "model_inference": 0,
+  "corpus_downloaded": 0,
+  "native_devices": 0
+}
