@@ -1,0 +1,68 @@
+{
+  "evidence_class": "ACTUAL_HOST_ZERO_PADDING_JOINT_TRANSFER",
+  "rows": [
+    {
+      "dimension": 8,
+      "format": "e",
+      "orders": 2,
+      "certified_orders": 0,
+      "missing_holds": 0,
+      "max_joint_width": 0.012539714925252349,
+      "raw_two_vectors_fp16_bytes": 32
+    },
+    {
+      "dimension": 8,
+      "format": "f",
+      "orders": 2,
+      "certified_orders": 2,
+      "missing_holds": 0,
+      "max_joint_width": 0.0017779396949114436,
+      "raw_two_vectors_fp16_bytes": 32
+    },
+    {
+      "dimension": 128,
+      "format": "e",
+      "orders": 2,
+      "certified_orders": 0,
+      "missing_holds": 0,
+      "max_joint_width": 0.16617131459481294,
+      "raw_two_vectors_fp16_bytes": 512
+    },
+    {
+      "dimension": 128,
+      "format": "f",
+      "orders": 2,
+      "certified_orders": 2,
+      "missing_holds": 0,
+      "max_joint_width": 0.0017779396952860547,
+      "raw_two_vectors_fp16_bytes": 512
+    },
+    {
+      "dimension": 768,
+      "format": "e",
+      "orders": 2,
+      "certified_orders": 0,
+      "missing_holds": 0,
+      "max_joint_width": 2.5933565792407856,
+      "raw_two_vectors_fp16_bytes": 3072
+    },
+    {
+      "dimension": 768,
+      "format": "f",
+      "orders": 2,
+      "certified_orders": 2,
+      "missing_holds": 0,
+      "max_joint_width": 0.0017779396972839806,
+      "raw_two_vectors_fp16_bytes": 3072
+    }
+  ],
+  "predeclared_fp16_transition_hypothesis": false,
+  "exact_original_rank": [
+    "b",
+    "a"
+  ],
+  "exact_original_cosine_invariant": true,
+  "zero_padding_not_actual_model_embedding_dimension": true,
+  "native_devices": 0,
+  "model_inference": 0
+}
