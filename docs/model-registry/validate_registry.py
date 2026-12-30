@@ -23,7 +23,7 @@ def validate(record):
     for c in record["code_repositories"]:
         if c["id"] in code_ids or not re.fullmatch(r"[0-9a-f]{40}",c["sha"]) or c["source"]!=f'https://github.com/{c["id"]}/tree/{c["sha"]}':raise ValueError("code scope")
         code_ids.add(c["id"])
-    return dict(models=len(seen),full=full,abbreviated=short,code=len(code_ids),code_license_unknown=sum(c["license"] is None for c in record["code_repositories"]))
+    return dict(models=len(seen),full=full,abbreviated=short,code=len(code_ids),code_license_unknown=sum(c.get("license") is None for c in record["code_repositories"]))
 def packet():
     r=json.loads((ROOT/"open-model-registry-2026-12-30.json").read_text());observed=validate(r)
     assert observed==dict(models=35,full=26,abbreviated=9,code=12,code_license_unknown=2)
