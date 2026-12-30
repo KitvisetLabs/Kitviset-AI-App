@@ -161,6 +161,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gguf-staged-preflight-identity-v1/preflight_stage.py
           python docs/mobile-ai-super-app/prototypes/gguf-transient-preflight-binding-v1/transient.py
           python docs/mobile-ai-super-app/prototypes/gguf-sealed-preflight-snapshot-v1/sealed.py
+          python docs/mobile-ai-super-app/prototypes/gguf-private-map-preflight-v1/private_map.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
