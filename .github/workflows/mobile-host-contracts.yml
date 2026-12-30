@@ -188,6 +188,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-fp16-dot-accumulation-v1/accum.py
           python docs/mobile-ai-super-app/prototypes/gte-dot-error-envelope-v1/envelope.py
           python docs/mobile-ai-super-app/prototypes/gte-dot-norm-envelope-v1/norm.py
+          python docs/mobile-ai-super-app/prototypes/gte-final-cosine-round-v1/final.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
