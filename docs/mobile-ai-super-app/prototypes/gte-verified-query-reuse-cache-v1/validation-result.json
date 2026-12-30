@@ -1,0 +1,89 @@
+{
+  "evidence_class": "ACTUAL_HOST_VERIFIED_QUERY_REUSE_CACHE",
+  "rows": [
+    {
+      "width": 768,
+      "nonzero_each": 64,
+      "queries": 1,
+      "unique_queries": 1,
+      "dense_setup_median_ns": 344373,
+      "sparse_setup_median_ns": 726482,
+      "dense_total_median_ns": 899990,
+      "sparse_total_median_ns": 1097424,
+      "dense_cache_bytes": 3072,
+      "sparse_cache_bytes": 536,
+      "all_exact_dots_equal": true
+    },
+    {
+      "width": 768,
+      "nonzero_each": 64,
+      "queries": 4,
+      "unique_queries": 2,
+      "dense_setup_median_ns": 498101,
+      "sparse_setup_median_ns": 1060530,
+      "dense_total_median_ns": 2229279,
+      "sparse_total_median_ns": 2219727,
+      "dense_cache_bytes": 4608,
+      "sparse_cache_bytes": 804,
+      "all_exact_dots_equal": true
+    },
+    {
+      "width": 768,
+      "nonzero_each": 64,
+      "queries": 16,
+      "unique_queries": 2,
+      "dense_setup_median_ns": 515678,
+      "sparse_setup_median_ns": 1125125,
+      "dense_total_median_ns": 7277889,
+      "sparse_total_median_ns": 5575854,
+      "dense_cache_bytes": 4608,
+      "sparse_cache_bytes": 804,
+      "all_exact_dots_equal": true
+    },
+    {
+      "width": 768,
+      "nonzero_each": 380,
+      "queries": 1,
+      "unique_queries": 1,
+      "dense_setup_median_ns": 390501,
+      "sparse_setup_median_ns": 809055,
+      "dense_total_median_ns": 1695235,
+      "sparse_total_median_ns": 2603097,
+      "dense_cache_bytes": 3072,
+      "sparse_cache_bytes": 3064,
+      "all_exact_dots_equal": true
+    },
+    {
+      "width": 768,
+      "nonzero_each": 380,
+      "queries": 4,
+      "unique_queries": 2,
+      "dense_setup_median_ns": 525373,
+      "sparse_setup_median_ns": 1174198,
+      "dense_total_median_ns": 3803836,
+      "sparse_total_median_ns": 7125783,
+      "dense_cache_bytes": 4608,
+      "sparse_cache_bytes": 4596,
+      "all_exact_dots_equal": true
+    },
+    {
+      "width": 768,
+      "nonzero_each": 380,
+      "queries": 16,
+      "unique_queries": 2,
+      "dense_setup_median_ns": 584971,
+      "sparse_setup_median_ns": 1250402,
+      "dense_total_median_ns": 13677349,
+      "sparse_total_median_ns": 24829618,
+      "dense_cache_bytes": 4608,
+      "sparse_cache_bytes": 4596,
+      "all_exact_dots_equal": true
+    }
+  ],
+  "setup_all_unique_query_bytes_included": true,
+  "per_use_full_digest_validation": true,
+  "raw_dense_fixture_generation_excluded": true,
+  "cache_uncontrolled": true,
+  "three_alternating_pairs": true,
+  "no_native_or_model_inference": true
+}
