@@ -41,3 +41,5 @@ R60 expected 123/123/0, six Qwen exact comparator refs; actual [CI 52724907383](
 R61 expected 128/128/0, five NVIDIA refs; actual [CI 52726464730](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52726464730) passed 128/128/0, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-128.json); no weights or runtime. Prior results retained.
 
 R62 expected 134/134/0, six Alibaba NLP refs; actual [CI 52728151796](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52728151796) passed 134/134/0, 12 code refs/2 unknown, nine adverse controls. [Raw JSON](structural-validation-result-134.json); no weights or runtime. Prior results retained.
+
+R63 actual host [run 52729890523](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52729890523), job 163196456530: 139 full exact revisions, 12 code, 2 unknown code licenses; nine structural negative controls. [Raw result](structural-validation-result-139.json). No weights or native model runs.
