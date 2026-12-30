@@ -1,0 +1,12 @@
+{
+  "evidence_class": "ACTUAL_HOST_EXPIRY_POLICY_SOURCE_SCOPE",
+  "baseline_valid": true,
+  "independent_source_pin_denies_altered_policy": true,
+  "co_replaced_source_pin_revives": true,
+  "rehashed_noncanonical_and_nonmap_denied": true,
+  "public_fixture_key": true,
+  "actual_protected_source": null,
+  "actual_live_authority": false,
+  "native_devices": 0,
+  "model_inference": 0
+}
