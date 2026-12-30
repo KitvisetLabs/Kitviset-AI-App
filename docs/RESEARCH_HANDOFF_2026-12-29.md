@@ -544,3 +544,6 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy transition declared event scope](mobile-ai-super-app/prototypes/gte-transition-declared-event-scope-v1/README.md). Actual immutable host CI52820890578 passed: monotone-only omission revives, independently declared event denies missing delta, correct next fresh valid/old denied, co-replaced event revives. Protected event source null. Raw linked. Canonical scope unchanged.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy transition event list scope](mobile-ai-super-app/prototypes/gte-transition-event-list-scope-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
