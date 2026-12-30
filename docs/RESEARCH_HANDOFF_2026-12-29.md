@@ -517,3 +517,6 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 
 
 - 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy replay namespace scope](mobile-ai-super-app/prototypes/gte-replay-namespace-scope-v1/README.md). Actual immutable host CI52805140556 passed: global nonce blocks second declared context, scoped namespace admits both and denies per-context replay; rollback revives. Namespace policies distinct, protected replay source null. Raw linked. Canonical scope unchanged.
+
+
+- 2026-12-31 ICT Research owner: Kanutsanan Pongpanna. [Toy replay namespace policy pin](mobile-ai-super-app/prototypes/gte-replay-namespace-policy-pin-v1/README.md). Source staged for actual host CI; no result yet. Canonical scope unchanged.
