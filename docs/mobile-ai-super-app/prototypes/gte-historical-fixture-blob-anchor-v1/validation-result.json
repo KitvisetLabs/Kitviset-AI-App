@@ -1,0 +1,17 @@
+{
+  "evidence_class": "ACTUAL_HOST_HISTORICAL_FIXTURE_BLOB_ANCHOR",
+  "source_commit": "441e8c1a1f0ac69770e69228932309d935267855",
+  "source_git_blob": "3e07a5648b8987d7092c793a97591c34d8d0a123",
+  "observed_version_pins": {
+    "128": "1d10359b2d2e28018d237d3cf88a38bdd94c52bd7ffa6c69646688411c9e7ddc",
+    "64": "787a129e026ffd5d8442feba7b7a01e4993ef38355597b55792cd9140aa5fbc8"
+  },
+  "new_declared_history_head": "cc48cede6734953795625e080e7d19b38aa81cc54f7e825781a4a23dbb56d7aa",
+  "actual_version_bytes_reproduced": true,
+  "altered_prior_blob_denied": true,
+  "independent_declared_head_denies_reorder": true,
+  "caller_rehash_alternate_accepts": true,
+  "historical_blob_not_live_freshness_or_external_authority": true,
+  "native_devices": 0,
+  "model_inference": 0
+}
