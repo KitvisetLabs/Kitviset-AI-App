@@ -1,0 +1,58 @@
+{
+  "evidence_class": "ACTUAL_HOST_COOPERATIVE_PACK_LOCK",
+  "paired_process_rows": [
+    {
+      "worker_results": [
+        {
+          "kind": "64",
+          "status": "stale"
+        },
+        {
+          "kind": "128",
+          "status": "published",
+          "candidate_sha256": "1d10359b2d2e28018d237d3cf88a38bdd94c52bd7ffa6c69646688411c9e7ddc",
+          "bypass_injected": false
+        }
+      ],
+      "final_matches_winner": true,
+      "stages_remaining": 0
+    },
+    {
+      "worker_results": [
+        {
+          "kind": "64",
+          "status": "stale"
+        },
+        {
+          "kind": "128",
+          "status": "published",
+          "candidate_sha256": "1d10359b2d2e28018d237d3cf88a38bdd94c52bd7ffa6c69646688411c9e7ddc",
+          "bypass_injected": false
+        }
+      ],
+      "final_matches_winner": true,
+      "stages_remaining": 0
+    },
+    {
+      "worker_results": [
+        {
+          "kind": "64",
+          "status": "published",
+          "candidate_sha256": "787a129e026ffd5d8442feba7b7a01e4993ef38355597b55792cd9140aa5fbc8",
+          "bypass_injected": false
+        },
+        {
+          "kind": "128",
+          "status": "stale"
+        }
+      ],
+      "final_matches_winner": true,
+      "stages_remaining": 0
+    }
+  ],
+  "noncooperative_bypass_overwritten": true,
+  "advisory_lock_only": true,
+  "no_crash_powerloss_or_protected_authority": true,
+  "native_devices": 0,
+  "model_inference": 0
+}
