@@ -1,0 +1,83 @@
+{
+  "evidence_class": "ACTUAL_HOST_SPARSE_JOINT_ROW_ID_BINDING",
+  "rows": [
+    {
+      "case": "clear",
+      "format": "e",
+      "orders": 3,
+      "certified_joint_orders": 3,
+      "swapped_stored_rows_pass": false,
+      "original_rank": [
+        "b",
+        "a"
+      ],
+      "raw_vector_bytes": 32
+    },
+    {
+      "case": "clear",
+      "format": "f",
+      "orders": 3,
+      "certified_joint_orders": 3,
+      "swapped_stored_rows_pass": false,
+      "original_rank": [
+        "b",
+        "a"
+      ],
+      "raw_vector_bytes": 32
+    },
+    {
+      "case": "near",
+      "format": "e",
+      "orders": 3,
+      "certified_joint_orders": 0,
+      "swapped_stored_rows_pass": true,
+      "original_rank": [
+        "b",
+        "a"
+      ],
+      "raw_vector_bytes": 32
+    },
+    {
+      "case": "near",
+      "format": "f",
+      "orders": 3,
+      "certified_joint_orders": 0,
+      "swapped_stored_rows_pass": true,
+      "original_rank": [
+        "b",
+        "a"
+      ],
+      "raw_vector_bytes": 32
+    },
+    {
+      "case": "reverse",
+      "format": "e",
+      "orders": 3,
+      "certified_joint_orders": 0,
+      "swapped_stored_rows_pass": true,
+      "original_rank": [
+        "a",
+        "b"
+      ],
+      "raw_vector_bytes": 32
+    },
+    {
+      "case": "reverse",
+      "format": "f",
+      "orders": 3,
+      "certified_joint_orders": 0,
+      "swapped_stored_rows_pass": true,
+      "original_rank": [
+        "a",
+        "b"
+      ],
+      "raw_vector_bytes": 32
+    }
+  ],
+  "dimension": 8,
+  "near_reverse_same_pins": true,
+  "fixture_pins_not_external_authority": true,
+  "duplicate_and_wrong_width_denied": true,
+  "model_inference": 0,
+  "native_devices": 0
+}
