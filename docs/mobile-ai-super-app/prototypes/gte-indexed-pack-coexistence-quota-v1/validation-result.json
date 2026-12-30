@@ -1,0 +1,51 @@
+{
+  "evidence_class": "ACTUAL_HOST_INDEXED_PACK_COEXISTENCE_QUOTA",
+  "rows": [
+    {
+      "candidate_k": 32,
+      "logical_cap_bytes": 1000,
+      "old_bytes": 723,
+      "candidate_bytes": 723,
+      "coexistence_peak_bytes": 1446,
+      "admitted": false,
+      "actual_coexistence_bytes": null,
+      "old_retained": true
+    },
+    {
+      "candidate_k": 32,
+      "logical_cap_bytes": 2000,
+      "old_bytes": 723,
+      "candidate_bytes": 723,
+      "coexistence_peak_bytes": 1446,
+      "admitted": true,
+      "actual_coexistence_bytes": 1446,
+      "old_retained": true
+    },
+    {
+      "candidate_k": 128,
+      "logical_cap_bytes": 2000,
+      "old_bytes": 723,
+      "candidate_bytes": 1875,
+      "coexistence_peak_bytes": 2598,
+      "admitted": false,
+      "actual_coexistence_bytes": null,
+      "old_retained": true
+    },
+    {
+      "candidate_k": 128,
+      "logical_cap_bytes": 4000,
+      "old_bytes": 723,
+      "candidate_bytes": 1875,
+      "coexistence_peak_bytes": 2598,
+      "admitted": true,
+      "actual_coexistence_bytes": 2598,
+      "old_retained": true
+    }
+  ],
+  "full_pack_digest_and_all_records_validated": true,
+  "wrong_id_unselected_mutation_rehashed_index_trailing_denied": true,
+  "logical_bytes_not_physical_allocation": true,
+  "publication_not_tested": true,
+  "native_devices": 0,
+  "model_inference": 0
+}
