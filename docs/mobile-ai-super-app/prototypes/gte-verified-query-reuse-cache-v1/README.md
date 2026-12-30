@@ -1,0 +1,6 @@
+# Verified query reuse cache — 2026-12-30 ICT
+Research owner: Kanutsanan Pongpanna.
+
+[R79 setup-inclusive row reuse](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/c82caee515cf0b1ab35c78ff33e8c205f213c537) encoded each repeated query and dense was faster all six cases. Same synthetic width768 k64/380 and query counts1/4/16, now encode/write/pin each of one/two unique query rows once during setup and reuse files, full per-use identity/digest validation retained. Document setup included, raw dense generation excluded. Three alternating host timing pairs, exact matched/disjoint dots, retained cache bytes. Observe actual amortization or not without forced timing hypothesis; no model runtime/corpus/native memory claim.
+
+Proposed until immutable CI. Run `python docs/mobile-ai-super-app/prototypes/gte-verified-query-reuse-cache-v1/cache.py`. Raw after execution. [R60 external GTE/MIRACL scope](https://github.com/KitvisetLabs/Kitviset-AI-App/tree/1f6411ed508ec6700a7d07f9005c200714ba927f) distinct. Abhidhamma conditional lens: verified query identity and repeated setup conditions affect choice, not universal performance. Doctrine not proof. Next: cache identity mutation, version and limited retained-byte quota paired workload. Mobile local-only and unresolved quant separate.

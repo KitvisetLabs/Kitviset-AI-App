@@ -199,6 +199,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-paired-streamed-row-cost-v1/cost.py
           python docs/mobile-ai-super-app/prototypes/gte-streamed-overlap-crossover-v1/crossover.py
           python docs/mobile-ai-super-app/prototypes/gte-setup-inclusive-row-reuse-v1/reuse.py
+          python docs/mobile-ai-super-app/prototypes/gte-verified-query-reuse-cache-v1/cache.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
