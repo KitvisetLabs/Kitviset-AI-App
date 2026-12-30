@@ -13,3 +13,5 @@ First run 52699541393 failed because two code license metadata keys are absent r
 R47 expected 55/43/12; exact variant separation, source rights gate. Actual [CI 52705685523](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52705685523) passed 55/43/12, 12 code refs/2 unknown, nine negatives. [Raw result](structural-validation-result-55.json), no weights or native device; 50-row prior snapshot retained.
 
 R48 expected 55/53/2 after 10 prior short→exact resolution; two source access holds and Janus-Pro license discrepancy. Actual [CI 52706822249](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52706822249) passed 55/53/2, 12 code refs/2 unknown, nine adverse controls. [Raw resolution result](structural-validation-result-55-resolved.json); no model/weight/device. Old 55-row result retained.
+
+R49 expected 61/59/2 with six exact new comparator/variant refs; actual CI pending, prior resolved55 result retained.
