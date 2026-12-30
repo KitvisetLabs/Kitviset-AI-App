@@ -1,0 +1,65 @@
+{
+  "evidence_class": "ACTUAL_HOST_TOY_PACK_ATOMIC_REPLACE",
+  "rows": [
+    {
+      "case": "quota",
+      "cap_bytes": 2000,
+      "outcome": "quota-hold",
+      "current_visible": "old",
+      "stage_exists": false,
+      "logical_current_bytes": 723,
+      "old_new_peak_bytes": 2598
+    },
+    {
+      "case": "before",
+      "cap_bytes": 4000,
+      "outcome": "staged-not-published",
+      "current_visible": "old",
+      "stage_exists": true,
+      "logical_current_bytes": 723,
+      "old_new_peak_bytes": 2598
+    },
+    {
+      "case": "normal",
+      "cap_bytes": 4000,
+      "outcome": "directory-fsync-observed",
+      "current_visible": "new",
+      "stage_exists": false,
+      "logical_current_bytes": 1875,
+      "old_new_peak_bytes": 2598
+    },
+    {
+      "case": "after",
+      "cap_bytes": 4000,
+      "outcome": "visible-durability-unknown",
+      "current_visible": "new",
+      "stage_exists": false,
+      "logical_current_bytes": 1875,
+      "old_new_peak_bytes": 2598
+    },
+    {
+      "case": "stale",
+      "cap_bytes": 4000,
+      "outcome": "stale-old-hold",
+      "current_visible": "other",
+      "stage_exists": true,
+      "logical_current_bytes": 1107,
+      "old_new_peak_bytes": 2598
+    },
+    {
+      "case": "race",
+      "cap_bytes": 4000,
+      "outcome": "directory-fsync-observed",
+      "current_visible": "new",
+      "stage_exists": false,
+      "logical_current_bytes": 1875,
+      "old_new_peak_bytes": 2598
+    }
+  ],
+  "check_to_replace_race_overwrites_other": true,
+  "no_crash_or_powerloss_test": true,
+  "protected_namespace_or_external_authority": false,
+  "logical_quota_not_physical_allocation": true,
+  "native_devices": 0,
+  "model_inference": 0
+}
