@@ -225,6 +225,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-policy-source-challenge-scope-v1/challenge.py
           python docs/mobile-ai-super-app/prototypes/gte-replay-namespace-scope-v1/namespace.py
           python docs/mobile-ai-super-app/prototypes/gte-replay-namespace-policy-pin-v1/namespacepolicy.py
+          python docs/mobile-ai-super-app/prototypes/gte-replay-namespace-transition-scope-v1/transition.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
