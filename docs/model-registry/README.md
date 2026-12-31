@@ -623,3 +623,5 @@ R185 [publisher watch](r185-publisher-watch.json); [actual structural check](str
 R186 [publisher watch](r186-publisher-watch.json); [actual structural check](structural-validation-result-364-r186.json) 364/16/2, no model runs.
 
 R187 [publisher watch](r187-publisher-watch.json); [actual structural check](structural-validation-result-364-r187.json) 364/16/2, no model runs.
+
+R188 [publisher watch](r188-publisher-watch.json); [actual structural check](structural-validation-result-364-r188.json) 364/16/2, no model runs.

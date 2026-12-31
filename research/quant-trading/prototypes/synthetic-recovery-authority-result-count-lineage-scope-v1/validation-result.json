@@ -1,0 +1,335 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_RECOVERY_AUTHORITY_RESULT_COUNT_LINEAGE_SCOPE",
+  "rows": [
+    {
+      "case": "valid",
+      "result": "accepted",
+      "epoch_after": 43,
+      "counter_after": 34,
+      "cap_after": 35,
+      "history_count": 2,
+      "state_unchanged": false
+    },
+    {
+      "case": "replay",
+      "result": "prior-hold",
+      "epoch_after": 43,
+      "counter_after": 34,
+      "cap_after": 35,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "self_authority",
+      "result": "authority-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "self_cap",
+      "result": "authority-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_lineage",
+      "result": "authority-lineage-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "expired",
+      "result": "authority-expiry-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "premature",
+      "result": "authority-expiry-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_scope",
+      "result": "authority-scope-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_history",
+      "result": "authority-history-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_receipt",
+      "result": "authority-receipt-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_receipt_lineage",
+      "result": "receipt-lineage-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_state_scope",
+      "result": "state-scope-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_count",
+      "result": "authority-count-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "bool_authority_count",
+      "result": "authority-count-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_count_binding",
+      "result": "authority-count-binding-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_continuity",
+      "result": "authority-continuity-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_continuity_scope",
+      "result": "continuity-scope-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_continuity_result",
+      "result": "continuity-result-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_result_scope",
+      "result": "result-scope-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_result_count_scope",
+      "result": "result-count-scope-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "bool_result_count_scope",
+      "result": "result-count-scope-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_result_count",
+      "result": "result-count-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_count_lineage",
+      "result": "result-count-lineage-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_result_expected",
+      "result": "result-expected-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_expected_lineage",
+      "result": "expected-lineage-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_expected_scope",
+      "result": "expected-scope-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_expected_ancestry",
+      "result": "expected-ancestry-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_ancestry_scope",
+      "result": "ancestry-scope-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_ancestry_chain",
+      "result": "ancestry-chain-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_chain_scope",
+      "result": "chain-scope-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_chain_lineage",
+      "result": "chain-lineage-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_lineage_scope",
+      "result": "lineage-scope-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrap",
+      "result": "counter-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "history",
+      "result": "history-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "scope",
+      "result": "scope-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "stale_epoch",
+      "result": "epoch-hold",
+      "epoch_after": 42,
+      "counter_after": 33,
+      "cap_after": 34,
+      "history_count": 2,
+      "state_unchanged": true
+    }
+  ],
+  "market_data_access": false,
+  "broker_connection": false,
+  "orders_submitted": 0,
+  "real_money": false,
+  "actual_model_runs": 0,
+  "native_devices": 0
+}
