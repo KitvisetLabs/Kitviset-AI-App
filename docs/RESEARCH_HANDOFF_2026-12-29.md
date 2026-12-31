@@ -818,3 +818,5 @@ A [authority](research/quant-trading/prototypes/synthetic-recovery-authority-res
 
 ### R201 independent lanes
 A [authority](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-next-ancestry-chain-v1/README.md); additional [Thai](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-next-ancestry-chain-v1/README.md); [watch](docs/model-registry/r201-publisher-watch.json). Prior R173 failure preserved. Corrected source 0cc1226d751fcd4723417f143d13de444c474107, run53035308227 job164221379058 success; each 1 accepted, 32 held; R185 historical source restored, new paths separate.
+
+R202: Original A independent toy authority and Thai local mobile ancestry-scope controls. Actual results pending. No broker, funds, runtime, device or inference. Preserve R173/R201 failure history and exact source pins.
