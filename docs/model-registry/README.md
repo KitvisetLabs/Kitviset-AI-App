@@ -607,3 +607,5 @@ Two short references remain held (Qwen3.6-27B and NVIDIA Nemotron 3 Super FP8); 
 R178 [publisher watch](r178-publisher-watch.json); [actual structural check](structural-validation-result-364-r178.json) 364/16/2, no model runs.
 
 R179 [publisher watch](r179-publisher-watch.json); [actual structural check](structural-validation-result-364-r179.json) 364/16/2, no model runs.
+
+R180 [publisher watch](r180-publisher-watch.json); [actual structural check](structural-validation-result-364-r180.json) 364/16/2, no model runs.
