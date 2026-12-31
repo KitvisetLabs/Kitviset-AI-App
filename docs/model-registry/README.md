@@ -4,6 +4,9 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R131 publisher watch
+Five catalogs reopened. [Qwen3.6-35B-A3B API](https://huggingface.co/api/models/Qwen/Qwen3.6-35B-A3B) exact `345d467b117d1fd5eda9b879a5988de9ae5f47a7` matches prior Apache-2.0 card; [DeepSeek V4.1 Flash API](https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash) exact `314113f8a7dadb388215396ba5fbee2c610a04d6` matches prior. Two Qwen FP8 API rechecks unavailable. [Audit](r131-publisher-watch.json), byte-identical registry `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b`, no new weights/rights. [Actual Kit host CI52932278249](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52932278249) 364/364,16 code,2 unknown,9 negatives. [Raw](structural-validation-result-364-r131.json).
+
 ## R130 publisher watch
 Five publisher catalogs reopened. [Qwen3.6-27B API](https://huggingface.co/api/models/Qwen/Qwen3.6-27B) exact `1cda14dd71a3f47115850eb790f416f165da1cb5` matches prior, Apache-2.0 model card label. Three ASR/Aligner exact API rechecks unavailable; prior refs preserved. [Audit](r130-publisher-watch.json), byte-identical registry `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b`; no new release/diff/weights/rights. [Actual Kit host CI52930743309](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52930743309) 364/364,16 code,2 unknown,9 negatives. [Raw](structural-validation-result-364-r130.json), zero weights/native.
 
