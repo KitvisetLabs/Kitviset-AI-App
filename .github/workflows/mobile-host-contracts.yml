@@ -255,6 +255,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-event-checkpoint-subset-cardinality-v1/events.py
           python docs/mobile-ai-super-app/prototypes/gte-event-uncertain-changed-suffix-v1/events.py
           python docs/mobile-ai-super-app/prototypes/gte-event-declared-drift-set-v1/events.py
+          python docs/mobile-ai-super-app/prototypes/gte-event-outside-drift-scope-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

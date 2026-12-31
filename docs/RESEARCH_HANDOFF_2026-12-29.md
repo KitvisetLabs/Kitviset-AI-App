@@ -612,3 +612,6 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 
 ### R135 — 2026-12-31 ICT
 [Declared drift set](mobile-ai-super-app/prototypes/gte-event-declared-drift-set-v1/README.md), actual host CI52937547531 passed, raw linked; [publisher watch](model-registry/r135-publisher-watch.json). No actual model/device/trading.
+
+### R136 — 2026-12-31 ICT
+[Outside drift scope](mobile-ai-super-app/prototypes/gte-event-outside-drift-scope-v1/README.md), actual host source CI pending; [publisher watch](model-registry/r136-publisher-watch.json). No actual model/device/trading.
