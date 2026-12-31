@@ -259,6 +259,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-event-outside-drift-weighting-v1/events.py
           python docs/mobile-ai-super-app/prototypes/gte-event-outside-drift-scheme-mixture-v1/events.py
           python docs/mobile-ai-super-app/prototypes/gte-event-drift-mixture-support-v1/events.py
+          python docs/mobile-ai-super-app/prototypes/gte-event-drift-group-support-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
