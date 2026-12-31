@@ -91,3 +91,8 @@ R155 original [synthetic receipt epoch](research/quant-trading/prototypes/synthe
 - [Original recovery sequence](research/quant-trading/prototypes/synthetic-recovery-sequence-v1/README.md)
 - [Additional Thai queue order](docs/mobile-ai-super-app/prototypes/local-thai-queue-order-v1/README.md)
 - [Shared publisher watch](docs/model-registry/r157-publisher-watch.json) reference only; no duplicate credit.
+
+## R158 independent hosts
+- [Original recovery checkpoint](research/quant-trading/prototypes/synthetic-recovery-checkpoint-v1/README.md)
+- [Additional local Thai context](docs/mobile-ai-super-app/prototypes/local-thai-queue-context-v1/README.md)
+- [Shared publisher watch](docs/model-registry/r158-publisher-watch.json) reference only; no duplicate credit.

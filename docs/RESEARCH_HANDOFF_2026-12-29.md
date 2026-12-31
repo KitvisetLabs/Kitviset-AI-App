@@ -686,3 +686,6 @@ Independent original receipt recovery and additional Thai local next-state fixtu
 
 ## R157
 Independent original recovery sequence and additional Thai queue order. Actual host [CI success](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52968034956); both independent packets archived. Next exact state lineage and context integrity. Registry dependency unchanged.
+
+## R158
+Independent original recovery checkpoint and additional local Thai context controls. Actual host source CI pending. Next independent checkpoint counter and context versions. Registry unchanged.
