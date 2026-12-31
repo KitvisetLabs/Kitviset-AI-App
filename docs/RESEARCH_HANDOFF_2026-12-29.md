@@ -648,3 +648,6 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 
 ### R147 — 2026-12-31 ICT
 [Drift coupled rate scenarios](mobile-ai-super-app/prototypes/gte-event-drift-coupled-rate-scenarios-v1/README.md), actual host CI52954244409 passed, raw linked; [publisher watch](model-registry/r147-publisher-watch.json). No actual model/device/trading.
+
+### R148 — 2026-12-31 ICT
+[Drift latent interpolation](mobile-ai-super-app/prototypes/gte-event-drift-latent-interpolation-v1/README.md), actual host source CI pending; [publisher watch](model-registry/r148-publisher-watch.json). No actual model/device/trading.
