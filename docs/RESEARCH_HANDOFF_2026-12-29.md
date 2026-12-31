@@ -582,3 +582,6 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 
 ### R125 — 2026-12-31 ICT
 [Source revision](mobile-ai-super-app/prototypes/gte-event-declaration-source-revision-v1/README.md), actual host CI52924292927 passed, raw linked; [publisher watch](model-registry/r125-publisher-watch.json). No actual model/device/trading.
+
+### R126 — 2026-12-31 ICT
+[Source revision continuity](mobile-ai-super-app/prototypes/gte-event-source-revision-continuity-v1/README.md), host CI pending; [publisher watch](model-registry/r126-publisher-watch.json). No actual model/device/trading.
