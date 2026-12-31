@@ -828,3 +828,5 @@ R203: Original A independent toy authority and Thai local mobile ancestry-scope-
 R203 actual independent quant and mobile raw outputs with unique evidence classes archived. Provenance docs/r203-host-evidence-provenance.json.
 
 R204: Original A independent toy authority and Thai local mobile next lineage declaration controls. Actual results pending. No broker, funds, runtime, device or inference. Preserve R173/R201 failure history and exact source pins.
+
+R204 actual independent quant and mobile raw outputs with unique evidence classes archived. Provenance docs/r204-host-evidence-provenance.json.
