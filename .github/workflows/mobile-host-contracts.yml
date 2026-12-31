@@ -312,6 +312,8 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/local-thai-context-token-state-binding-v1/events.py
           python research/quant-trading/prototypes/synthetic-recovery-authority-count-v1/events.py
           python docs/mobile-ai-super-app/prototypes/local-thai-context-token-declaration-v1/events.py
+          python research/quant-trading/prototypes/synthetic-recovery-authority-count-binding-v1/events.py
+          python docs/mobile-ai-super-app/prototypes/local-thai-context-token-declaration-lineage-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
