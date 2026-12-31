@@ -191,3 +191,6 @@ R155 original [synthetic receipt epoch](research/quant-trading/prototypes/synthe
 - [Original authority result count](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-v1/README.md)
 - [Additional Thai token result count](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-v1/README.md)
 - [Shared publisher watch](docs/model-registry/r177-publisher-watch.json) reference only; no duplicate credit.
+
+### R178 — independent lanes
+- A [authority result count scope](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-scope-v1/README.md); additional [local Thai result count scope](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-scope-v1/README.md); [publisher watch](docs/model-registry/r178-publisher-watch.json). Prior R173 failed/ corrected provenance retained. Actual host source CI pending.
