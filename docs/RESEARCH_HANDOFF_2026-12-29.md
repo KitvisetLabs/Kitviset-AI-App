@@ -671,3 +671,6 @@ Original [synthetic event receipt](../research/quant-trading/prototypes/syntheti
 
 ### R152 — 2026-12-31 ICT
 Original [synthetic receipt chain](../research/quant-trading/prototypes/synthetic-receipt-chain-v1/README.md), additional [Thai manifest revision](mobile-ai-super-app/prototypes/local-thai-manifest-revision-v1/README.md), actual host CI52961337468 passed, raw linked; [publisher watch](model-registry/r152-publisher-watch.json). Separate from UQ and SCM; no real trading, native device or model claims.
+
+### R153 — 2026-12-31 ICT
+Original [synthetic atomic receipt batch](../research/quant-trading/prototypes/synthetic-atomic-receipt-batch-v1/README.md), additional [Thai task context](mobile-ai-super-app/prototypes/local-thai-task-context-v1/README.md), actual host source CI pending; [publisher watch](model-registry/r153-publisher-watch.json). Separate from UQ and SCM; no real trading, native device or inference claims.

@@ -75,3 +75,5 @@ Maintain all sixteen primary queues separately: original eleven repositories plu
 R151 original [synthetic event receipt](research/quant-trading/prototypes/synthetic-event-receipt-v1/README.md) and separate additional [Thai routing prototype](docs/mobile-ai-super-app/prototypes/local-thai-task-routing-v1/README.md); no actual orders or native/model evidence.
 
 R152 original [synthetic receipt chain](research/quant-trading/prototypes/synthetic-receipt-chain-v1/README.md) and additional [Thai manifest revision](docs/mobile-ai-super-app/prototypes/local-thai-manifest-revision-v1/README.md); no actual orders or native/model evidence.
+
+R153 original [synthetic atomic receipt batch](research/quant-trading/prototypes/synthetic-atomic-receipt-batch-v1/README.md) and additional [Thai task context](docs/mobile-ai-super-app/prototypes/local-thai-task-context-v1/README.md); no actual orders or native/model evidence.
