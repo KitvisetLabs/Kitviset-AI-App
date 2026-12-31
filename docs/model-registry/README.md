@@ -4,6 +4,10 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R136 publisher watch
+
+[Read-only audit](r136-publisher-watch.json) checked five catalogs; Qwen Flash Next, DeepSeek Flash1214, NVIDIA Parse exact matches; four unavailable APIs held. [Actual structural host packet](structural-validation-result-364-r136.json) 364 full/16 code/2 unknown, nine controls. No weights/native claims.
+
 ## R135 publisher watch
 
 [Read-only audit](r135-publisher-watch.json) checked five catalogs; BF16 exact unchanged, NVFP4-GGUF ambiguous held. [Actual structural host packet](structural-validation-result-364-r135.json) 364 full/16 code/2 unknown, nine controls. No weights/native claims.
