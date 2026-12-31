@@ -77,3 +77,5 @@ R151 original [synthetic event receipt](research/quant-trading/prototypes/synthe
 R152 original [synthetic receipt chain](research/quant-trading/prototypes/synthetic-receipt-chain-v1/README.md) and additional [Thai manifest revision](docs/mobile-ai-super-app/prototypes/local-thai-manifest-revision-v1/README.md); no actual orders or native/model evidence.
 
 R153 original [synthetic atomic receipt batch](research/quant-trading/prototypes/synthetic-atomic-receipt-batch-v1/README.md) and additional [Thai task context](docs/mobile-ai-super-app/prototypes/local-thai-task-context-v1/README.md); no actual orders or native/model evidence.
+
+R154 original [synthetic batch declaration](research/quant-trading/prototypes/synthetic-batch-declaration-v1/README.md) and additional [Thai queue admission](docs/mobile-ai-super-app/prototypes/local-thai-queue-admission-v1/README.md); no actual orders or native/model evidence.
