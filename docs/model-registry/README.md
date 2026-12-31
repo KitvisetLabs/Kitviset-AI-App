@@ -4,6 +4,9 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R125 publisher watch
+All five publisher catalog lists reopened. Four candidate exact metadata APIs unavailable; preserved prior pins and byte-identical registry `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b`. [Audit](r125-publisher-watch.json) records attempted sources, held exact rechecks. No new exact verified release asserted. [Actual Kit host CI52924292927](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52924292927) confirms 364/364,16 code,2 unknown,9 negatives, zero weights/devices. [Raw](structural-validation-result-364-r125.json), structure only.
+
 ## R124 publisher watch
 Five publisher lists reopened. [NVIDIA Nemotron-3.5-Parse metadata API](https://huggingface.co/api/models/nvidia/Nemotron-3.5-Parse) exact revision `ea4498684b9dcd862e3b5a38275ba9532b73ca8f` reports OpenMDW1.1 and custom code flag; LICENSE file listed, exact revision diff unavailable, no code or weights acquired and rights held. Two other metadata APIs inaccessible, preserved prior references. [Audit](r124-publisher-watch.json). [Actual Kit host CI52922776992](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52922776992) confirms 364/364,16 code,2 unknown,9 negatives rejected, no actual weight/device. [Raw](structural-validation-result-364-r124.json).
 
