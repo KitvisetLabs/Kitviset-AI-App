@@ -121,3 +121,8 @@ R155 original [synthetic receipt epoch](research/quant-trading/prototypes/synthe
 - [Original authority lineage](research/quant-trading/prototypes/synthetic-recovery-authority-lineage-v1/README.md)
 - [Additional Thai batch token](docs/mobile-ai-super-app/prototypes/local-thai-context-batch-token-v1/README.md)
 - [Shared publisher watch](docs/model-registry/r163-publisher-watch.json) reference only; no duplicate credit.
+
+## R164 independent hosts
+- [Original authority expiry](research/quant-trading/prototypes/synthetic-recovery-authority-expiry-v1/README.md)
+- [Additional Thai token lineage](docs/mobile-ai-super-app/prototypes/local-thai-context-token-lineage-v1/README.md)
+- [Shared publisher watch](docs/model-registry/r164-publisher-watch.json) reference only; no duplicate credit.

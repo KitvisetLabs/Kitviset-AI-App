@@ -704,3 +704,6 @@ Independent original cap provenance and additional Thai batch scope. Actual host
 
 ## R163
 Independent original authority lineage and additional Thai batch token. Actual host [CI success](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52978111644); both independent packets archived. Next source expiry and token lineage. Registry unchanged.
+
+## R164
+Independent original authority expiry and additional Thai token lineage. Actual host source CI pending. Next declared expiry scope and token consumption. Registry unchanged.
