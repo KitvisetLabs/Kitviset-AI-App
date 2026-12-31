@@ -4,6 +4,9 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R129 publisher watch
+Five publisher catalogs reopened. [Qwen3Guard-Stream-8B API](https://huggingface.co/api/models/Qwen/Qwen3Guard-Stream-8B) exact `d3438047616e8d782834268cdadecc34064fe4d9` matches prior, Apache-2.0 card label. Other four candidate metadata APIs unavailable, prior pins retained. [Audit](r129-publisher-watch.json), registry remains byte-identical `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b`, no new release/weight/diff/rights claim. [Actual Kit host CI52929123528](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52929123528) 364/364,16 code,2 unknown,9 negatives. [Raw](structural-validation-result-364-r129.json), zero weights/native.
+
 ## R128 publisher watch
 All five publisher catalogs reopened. Four candidate exact metadata API attempts unavailable; prior refs preserved, byte-identical shared registry `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b`. [Audit](r128-publisher-watch.json) lists attempted URLs/pins. No newly verified release/diff/weights. [Actual Kit host CI52928120168](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52928120168) 364/364,16 code,2 unknown,9 negatives. [Raw](structural-validation-result-364-r128.json), zero weights/native/rights.
 
