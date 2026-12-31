@@ -116,3 +116,8 @@ R155 original [synthetic receipt epoch](research/quant-trading/prototypes/synthe
 - [Original cap provenance](research/quant-trading/prototypes/synthetic-recovery-cap-provenance-v1/README.md)
 - [Additional Thai batch scope](docs/mobile-ai-super-app/prototypes/local-thai-context-batch-scope-v1/README.md)
 - [Shared publisher watch](docs/model-registry/r162-publisher-watch.json) reference only; no duplicate credit.
+
+## R163 independent hosts
+- [Original authority lineage](research/quant-trading/prototypes/synthetic-recovery-authority-lineage-v1/README.md)
+- [Additional Thai batch token](docs/mobile-ai-super-app/prototypes/local-thai-context-batch-token-v1/README.md)
+- [Shared publisher watch](docs/model-registry/r163-publisher-watch.json) reference only; no duplicate credit.

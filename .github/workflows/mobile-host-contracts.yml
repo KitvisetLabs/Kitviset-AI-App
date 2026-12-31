@@ -294,6 +294,8 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/local-thai-context-batch-order-v1/events.py
           python research/quant-trading/prototypes/synthetic-recovery-cap-provenance-v1/events.py
           python docs/mobile-ai-super-app/prototypes/local-thai-context-batch-scope-v1/events.py
+          python research/quant-trading/prototypes/synthetic-recovery-authority-lineage-v1/events.py
+          python docs/mobile-ai-super-app/prototypes/local-thai-context-batch-token-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
