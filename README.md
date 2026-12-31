@@ -63,3 +63,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Abhidhamma-informed research bridge / พระอภิธรรม](docs/ABHIDHAMMA_RESEARCH_BRIDGE.md): mobile and independent quantitative-research methods, no theological technical claims.
 
 - [Official model registry (2026-12-31 ICT)](docs/model-registry/README.md): publisher provenance, revision and distinct model/code terms; research-reference only. Research owner: Kanutsanan Pongpanna.
+
+## Owner-directed dual research processing — 2026-12-31
+
+Kanutsanan Pongpanna directs two independently tracked parallel processing sets: the original eleven-repository research program and a separate five-lane priority set (SCM, atmospheric water generation, fertilizer from air, biomass-to-gasoline/diesel, Pangola-to-food-flour). Neither replaces nor substitutes for progress in the other. Keep distinct substantive outputs, evidence classes, exact paths and status per set; shared dependency or identical cross-repository fixture is not double-counted. Kit’s original local-only software lane is distinct from SCM; reference-only model watch supports original model research without inference/native claims. No physical efficacy claims. ทั้งสองชุดต้องเดินหน้าคู่ขนาน แยกผลงานและหลักฐาน ไม่รวมยอดซ้ำ.

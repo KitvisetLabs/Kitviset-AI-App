@@ -656,4 +656,8 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 [Drift latent moment bounds](mobile-ai-super-app/prototypes/gte-event-drift-latent-moment-bounds-v1/README.md), actual host CI52957212216 passed, raw linked; [publisher watch](model-registry/r149-publisher-watch.json). No actual model/device/trading.
 
 ### R150 — 2026-12-31 ICT
-[Drift latent realized support](mobile-ai-super-app/prototypes/gte-event-drift-latent-realized-support-v1/README.md), actual host source CI pending; [publisher watch](model-registry/r150-publisher-watch.json). No actual model/device/trading.
+[Drift latent realized support](mobile-ai-super-app/prototypes/gte-event-drift-latent-realized-support-v1/README.md), actual host CI52958249291 passed, raw linked; [publisher watch](model-registry/r150-publisher-watch.json). No actual model/device/trading.
+
+## Owner-directed dual research processing — 2026-12-31
+
+Kanutsanan Pongpanna directs two independently tracked parallel processing sets: the original eleven-repository research program and a separate five-lane priority set (SCM, atmospheric water generation, fertilizer from air, biomass-to-gasoline/diesel, Pangola-to-food-flour). Neither replaces nor substitutes for progress in the other. Keep distinct substantive outputs, evidence classes, exact paths and status per set; shared dependency or identical cross-repository fixture is not double-counted. Kit’s original local-only software lane is distinct from SCM; reference-only model watch supports original model research without inference/native claims. No physical efficacy claims. ทั้งสองชุดต้องเดินหน้าคู่ขนาน แยกผลงานและหลักฐาน ไม่รวมยอดซ้ำ.
