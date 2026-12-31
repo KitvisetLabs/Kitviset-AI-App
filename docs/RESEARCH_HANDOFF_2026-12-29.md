@@ -600,3 +600,6 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 
 ### R131 — 2026-12-31 ICT
 [Checkpoint coverage](mobile-ai-super-app/prototypes/gte-event-checkpoint-coverage-scope-v1/README.md), actual host CI52932278249 passed, raw linked; [publisher watch](model-registry/r131-publisher-watch.json). No actual model/device/trading.
+
+### R132 — 2026-12-31 ICT
+[Checkpoint subset expectation](mobile-ai-super-app/prototypes/gte-event-checkpoint-subset-expectation-v1/README.md), host CI pending; [publisher watch](model-registry/r132-publisher-watch.json). No actual model/device/trading.
