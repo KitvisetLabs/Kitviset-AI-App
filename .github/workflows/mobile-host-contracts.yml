@@ -250,6 +250,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-event-source-history-expectation-v1/events.py
           python docs/mobile-ai-super-app/prototypes/gte-event-partial-history-checkpoint-v1/events.py
           python docs/mobile-ai-super-app/prototypes/gte-event-interior-checkpoint-scope-v1/events.py
+          python docs/mobile-ai-super-app/prototypes/gte-event-checkpoint-coverage-scope-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
