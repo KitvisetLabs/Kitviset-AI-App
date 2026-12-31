@@ -572,4 +572,4 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 R121 registry reconciliation: [current registry](model-registry/README.md) mirrors 364 full-length source refs and 16 code refs (2 unknown terms); actual host CI52919350443 passed 364/364 full rows and nine adverse controls, raw archived, upstream exact tree check held for three imported rows. No use authorization.
 
 ### R122 — 2026-12-31 ICT
-[Event expected pair](mobile-ai-super-app/prototypes/gte-event-expectation-pair-scope-v1/README.md), host CI pending; [publisher survey](model-registry/r122-publisher-watch.json). No actual model/device/trading.
+[Event expected pair](mobile-ai-super-app/prototypes/gte-event-expectation-pair-scope-v1/README.md), actual host CI52920443586 passed, raw linked; [publisher survey](model-registry/r122-publisher-watch.json). No actual model/device/trading.

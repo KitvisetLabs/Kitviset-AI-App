@@ -4,6 +4,9 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R122 publisher watch and host result
+All five publisher lists reopened; NVIDIA Dory2.0 GGUF [official metadata](https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF) points to `6bdd132240c02cf2ba0c922079eb65a6532bf627`, exact commit/tree/history unavailable; OpenMDW 1.1 label, no bytes/diff or rights clearance. Prior BF16 discrepancy retained. [Intake audit](r122-publisher-watch.json). Actual [Kit host CI52920443586](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52920443586) confirms 364/364 refs, 16 code, two unknown terms; nine adverse controls denied. [Raw](structural-validation-result-364-r122.json), structure only.
+
 ## R121 reconciliation — 364 exact-length references, 16 code refs, 2 code terms unknown
 
 Reconciled divergence between Kit snapshot `edb38810e8582b253d97675fa4f1b1602d4127cb` (361) and UQ snapshot `470e86fc58778a3fc724a83872ba54a7067b1585` (364). Three historical NVIDIA model rows and four code repository rows already source-pinned in UQ are mirrored, not claimed newly released or independently exact-tree verified in this check. Current model card metadata for both CodonFM rows reopened; all three exact tree opens failed, hold exact terms/dependencies and any use. Literature references only, no biological or vehicle control application. Preserved nine prior same-revision provenance/license caveats, including README-only revision limits and noncommercial/restricted rights.
