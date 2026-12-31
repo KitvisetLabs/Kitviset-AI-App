@@ -428,6 +428,10 @@ jobs:
         run: |
           python research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r203-next-ancestry-scope-lineage-v1/events.py
           python docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r203-next-ancestry-scope-lineage-v1/events.py
+      - name: R204 independent lineage declaration controls
+        run: |
+          python research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r204-next-lineage-declaration-v1/events.py
+          python docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r204-next-lineage-declaration-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
