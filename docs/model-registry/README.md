@@ -4,6 +4,9 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R132 publisher watch / การติดตามโมเดล
+Five official publisher catalogs reopened; [Qwen3.8-27B API](https://huggingface.co/api/models/Qwen/Qwen3.8-27B) exact `37561816e66b5b9153b1b64c10968c18c1e6f4a0` Apache-2.0 card, [Qwen3.8-Flash-Next API](https://huggingface.co/api/models/Qwen/Qwen3.8-Flash-Next) exact `812d96e10a0dd82b69d749e68693698cf6c36daa` Qwen Community 1.0 card; both match existing prior. Two FP8 APIs unavailable. [Audit](r132-publisher-watch.json), byte-identical registry, distinct terms, no weights or rights. [Actual Kit host CI52933253204](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52933253204) 364/364,16 code,2 unknown,9 negatives. [Raw](structural-validation-result-364-r132.json).
+
 ## R131 publisher watch
 Five catalogs reopened. [Qwen3.6-35B-A3B API](https://huggingface.co/api/models/Qwen/Qwen3.6-35B-A3B) exact `345d467b117d1fd5eda9b879a5988de9ae5f47a7` matches prior Apache-2.0 card; [DeepSeek V4.1 Flash API](https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash) exact `314113f8a7dadb388215396ba5fbee2c610a04d6` matches prior. Two Qwen FP8 API rechecks unavailable. [Audit](r131-publisher-watch.json), byte-identical registry `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b`, no new weights/rights. [Actual Kit host CI52932278249](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52932278249) 364/364,16 code,2 unknown,9 negatives. [Raw](structural-validation-result-364-r131.json).
 
