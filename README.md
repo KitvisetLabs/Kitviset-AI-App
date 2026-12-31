@@ -131,3 +131,8 @@ R155 original [synthetic receipt epoch](research/quant-trading/prototypes/synthe
 - [Original authority window](research/quant-trading/prototypes/synthetic-recovery-authority-window-v1/README.md)
 - [Additional Thai token consumption](docs/mobile-ai-super-app/prototypes/local-thai-context-token-consumption-v1/README.md)
 - [Shared publisher watch](docs/model-registry/r165-publisher-watch.json) reference only; no duplicate credit.
+
+## R166 independent hosts
+- [Original authority scope](research/quant-trading/prototypes/synthetic-recovery-authority-scope-v1/README.md)
+- [Additional Thai token history](docs/mobile-ai-super-app/prototypes/local-thai-context-token-history-v1/README.md)
+- [Shared publisher watch](docs/model-registry/r166-publisher-watch.json) reference only; no duplicate credit.
