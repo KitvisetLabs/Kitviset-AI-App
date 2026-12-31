@@ -269,6 +269,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-event-drift-coupled-rate-scenarios-v1/events.py
           python docs/mobile-ai-super-app/prototypes/gte-event-drift-latent-interpolation-v1/events.py
           python docs/mobile-ai-super-app/prototypes/gte-event-drift-latent-moment-bounds-v1/events.py
+          python docs/mobile-ai-super-app/prototypes/gte-event-drift-latent-realized-support-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |

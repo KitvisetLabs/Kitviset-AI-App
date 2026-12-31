@@ -654,3 +654,6 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 
 ### R149 — 2026-12-31 ICT
 [Drift latent moment bounds](mobile-ai-super-app/prototypes/gte-event-drift-latent-moment-bounds-v1/README.md), actual host CI52957212216 passed, raw linked; [publisher watch](model-registry/r149-publisher-watch.json). No actual model/device/trading.
+
+### R150 — 2026-12-31 ICT
+[Drift latent realized support](mobile-ai-super-app/prototypes/gte-event-drift-latent-realized-support-v1/README.md), actual host source CI pending; [publisher watch](model-registry/r150-publisher-watch.json). No actual model/device/trading.
