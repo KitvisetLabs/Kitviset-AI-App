@@ -4,6 +4,9 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R126 publisher watch
+All five publisher catalogs reopened. Five Alibaba embedding/MLM exact metadata API attempts unavailable; prior pins and byte-identical registry `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b` preserved. [Audit](r126-publisher-watch.json) lists prior pins and source URLs. No newly verified release claim. [Actual Kit host CI52925421718](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52925421718) 364/364,16 code,2 unknown,9 negatives denied. [Raw](structural-validation-result-364-r126.json); zero weights/native/rights.
+
 ## R125 publisher watch
 All five publisher catalog lists reopened. Four candidate exact metadata APIs unavailable; preserved prior pins and byte-identical registry `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b`. [Audit](r125-publisher-watch.json) records attempted sources, held exact rechecks. No new exact verified release asserted. [Actual Kit host CI52924292927](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52924292927) confirms 364/364,16 code,2 unknown,9 negatives, zero weights/devices. [Raw](structural-validation-result-364-r125.json), structure only.
 
