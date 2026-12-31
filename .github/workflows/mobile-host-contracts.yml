@@ -278,6 +278,8 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/local-thai-task-context-v1/events.py
           python research/quant-trading/prototypes/synthetic-batch-declaration-v1/events.py
           python docs/mobile-ai-super-app/prototypes/local-thai-queue-admission-v1/events.py
+          python research/quant-trading/prototypes/synthetic-receipt-epoch-v1/events.py
+          python docs/mobile-ai-super-app/prototypes/local-thai-queue-cancel-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
