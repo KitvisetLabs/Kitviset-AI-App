@@ -4,6 +4,10 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R135 publisher watch
+
+[Read-only audit](r135-publisher-watch.json) checked five catalogs; BF16 exact unchanged, NVFP4-GGUF ambiguous held. [Actual structural host packet](structural-validation-result-364-r135.json) 364 full/16 code/2 unknown, nine controls. No weights/native claims.
+
 ## R134 publisher watch / การติดตามโมเดล
 Five official catalogs reopened. Exact API prior matches [Qwen Image 2.1](https://huggingface.co/api/models/Qwen/Qwen-Image-2.1), [PE-T2I](https://huggingface.co/api/models/Qwen/Qwen-Image-2.1-PE-T2I), [PE-I2I](https://huggingface.co/api/models/Qwen/Qwen-Image-2.1-PE-I2I), qwen-research card label (not assumed commercial or general open source). Turbo API unavailable, preserved existing pin. [Audit](r134-publisher-watch.json), byte-identical registry, no new weights or license clearance. [Actual Kit host CI52936236290](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52936236290) 364/364,16 code,2 unknown,9 negatives. [Raw](structural-validation-result-364-r134.json), zero weights/native.
 

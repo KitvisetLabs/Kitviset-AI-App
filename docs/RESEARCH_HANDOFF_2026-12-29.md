@@ -611,4 +611,4 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 [Uncertain changed suffix](mobile-ai-super-app/prototypes/gte-event-uncertain-changed-suffix-v1/README.md), actual host CI52936236290 passed, raw linked; [publisher watch](model-registry/r134-publisher-watch.json). No actual model/device/trading.
 
 ### R135 — 2026-12-31 ICT
-[Declared drift set](mobile-ai-super-app/prototypes/gte-event-declared-drift-set-v1/README.md), actual host source CI pending; [publisher watch](model-registry/r135-publisher-watch.json). No actual model/device/trading.
+[Declared drift set](mobile-ai-super-app/prototypes/gte-event-declared-drift-set-v1/README.md), actual host CI52937547531 passed, raw linked; [publisher watch](model-registry/r135-publisher-watch.json). No actual model/device/trading.
