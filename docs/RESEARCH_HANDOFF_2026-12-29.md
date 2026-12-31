@@ -725,3 +725,6 @@ Independent original receipt lineage and additional Thai token identity binding.
 
 ## R170
 Independent original authority state scope and additional Thai token state binding. Actual host [CI success](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52989861115); both independent packets archived. Next state continuation count and explicit context scope. Registry unchanged.
+
+## R171
+Independent original authority count and additional Thai context declaration. Actual host source CI pending. Next independent context lineage/authority count consistency. Registry unchanged.
