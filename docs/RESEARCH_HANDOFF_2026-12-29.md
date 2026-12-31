@@ -668,3 +668,6 @@ Maintain all sixteen primary queues separately: original eleven repositories plu
 
 ### R151 — 2026-12-31 ICT
 Original [synthetic event receipt](../research/quant-trading/prototypes/synthetic-event-receipt-v1/README.md), additional [Thai routing](mobile-ai-super-app/prototypes/local-thai-task-routing-v1/README.md), actual host CI52959674881 passed, raw linked; [publisher watch](model-registry/r151-publisher-watch.json). Separate from UQ and SCM; no model/device/trading.
+
+### R152 — 2026-12-31 ICT
+Original [synthetic receipt chain](../research/quant-trading/prototypes/synthetic-receipt-chain-v1/README.md), additional [Thai manifest revision](mobile-ai-super-app/prototypes/local-thai-manifest-revision-v1/README.md), actual host source CI pending; [publisher watch](model-registry/r152-publisher-watch.json). Separate from UQ and SCM; no real trading, native device or model claims.
