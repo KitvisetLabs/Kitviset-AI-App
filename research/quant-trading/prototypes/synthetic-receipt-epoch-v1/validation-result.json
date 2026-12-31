@@ -1,0 +1,60 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_RECEIPT_EPOCH",
+  "rows": [
+    {
+      "case": "first",
+      "result": "accepted",
+      "epoch_after": 8,
+      "state_unchanged": false
+    },
+    {
+      "case": "next",
+      "result": "accepted",
+      "epoch_after": 9,
+      "state_unchanged": false
+    },
+    {
+      "case": "replay",
+      "result": "replay-hold",
+      "epoch_after": 8,
+      "state_unchanged": true
+    },
+    {
+      "case": "stale",
+      "result": "epoch-hold",
+      "epoch_after": 8,
+      "state_unchanged": true
+    },
+    {
+      "case": "future",
+      "result": "epoch-hold",
+      "epoch_after": 8,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_previous",
+      "result": "previous-hold",
+      "epoch_after": 8,
+      "state_unchanged": true
+    },
+    {
+      "case": "changed_payload",
+      "result": "declaration-hold",
+      "epoch_after": 8,
+      "state_unchanged": true
+    },
+    {
+      "case": "live",
+      "result": "scope-hold",
+      "epoch_after": 8,
+      "state_unchanged": true
+    }
+  ],
+  "initial_epoch": 7,
+  "market_data_access": false,
+  "broker_connection": false,
+  "orders_submitted": 0,
+  "real_money": false,
+  "actual_model_runs": 0,
+  "native_devices": 0
+}

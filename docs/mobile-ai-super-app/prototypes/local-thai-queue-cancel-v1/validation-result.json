@@ -1,0 +1,67 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_THAI_QUEUE_CANCEL",
+  "rows": [
+    {
+      "case": "base",
+      "result": "accepted",
+      "queue_before": 2,
+      "queue_after": 1,
+      "revision_after": 6
+    },
+    {
+      "case": "replay",
+      "result": "state-hold",
+      "queue_before": 1,
+      "queue_after": 1,
+      "revision_after": 6
+    },
+    {
+      "case": "stale_revision",
+      "result": "state-hold",
+      "queue_before": 2,
+      "queue_after": 2,
+      "revision_after": 5
+    },
+    {
+      "case": "wrong_context",
+      "result": "request-hold",
+      "queue_before": 2,
+      "queue_after": 2,
+      "revision_after": 5
+    },
+    {
+      "case": "cloud",
+      "result": "policy-hold",
+      "queue_before": 2,
+      "queue_after": 2,
+      "revision_after": 5
+    },
+    {
+      "case": "permission",
+      "result": "policy-hold",
+      "queue_before": 2,
+      "queue_after": 2,
+      "revision_after": 5
+    },
+    {
+      "case": "missing_id",
+      "result": "identity-hold",
+      "queue_before": 2,
+      "queue_after": 2,
+      "revision_after": 5
+    },
+    {
+      "case": "changed_action",
+      "result": "action-hold",
+      "queue_before": 2,
+      "queue_after": 2,
+      "revision_after": 5
+    }
+  ],
+  "expected_policy_pin": "80e9ab21b0df284037a9a931056c84b42b80c27489386330ad4e6c4c4878237f",
+  "expected_request_pin": "b76d14a57160d174efbad3ab9b4462affd9ae21faed8bbd37ff49ab18aa604e4",
+  "network_requests": 0,
+  "native_devices": 0,
+  "model_inference": 0,
+  "actual_models": 0
+}
