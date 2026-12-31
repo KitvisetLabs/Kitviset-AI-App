@@ -181,3 +181,8 @@ R155 original [synthetic receipt epoch](research/quant-trading/prototypes/synthe
 - [Original continuity result](research/quant-trading/prototypes/synthetic-recovery-authority-continuity-result-v1/README.md)
 - [Additional Thai token result lineage](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-lineage-v1/README.md)
 - [Shared publisher watch](docs/model-registry/r175-publisher-watch.json) reference only; no duplicate credit.
+
+## R176 independent hosts
+- [Original authority result scope](research/quant-trading/prototypes/synthetic-recovery-authority-result-scope-v1/README.md)
+- [Additional Thai token result state](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-state-v1/README.md)
+- [Shared publisher watch](docs/model-registry/r176-publisher-watch.json) reference only; no duplicate credit.
