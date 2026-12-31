@@ -1,0 +1,11 @@
+{
+  "initial_source": "b344fe1c760c99dc56737c9cd36807feb895a6af",
+  "initial_run": 52994051179,
+  "initial_job": 164083589535,
+  "initial_status": "failure",
+  "reason": "stale prior token in independent lineage expectation; guard retained",
+  "corrected_source": "a616892adf90d837bdd500aca995b1e92a31d57d",
+  "corrected_run": 52994224372,
+  "corrected_job": 164084180893,
+  "corrected_status": "success"
+}
