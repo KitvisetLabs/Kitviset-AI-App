@@ -745,4 +745,4 @@ Independent original authority continuity result and additional Thai token resul
 Independent original authority result scope and additional Thai token result state. Actual host [CI success](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52998760878); both independent packets archived. R173 failure provenance retained. Registry unchanged.
 
 ## R177
-Independent original authority result count and additional Thai token result count. Actual host source CI pending. R173 failed provenance retained. Registry unchanged.
+Independent original authority result count and additional Thai token result count. Actual host [CI success](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/53000711574); both independent packets archived. R173 failed provenance retained. Registry unchanged.
