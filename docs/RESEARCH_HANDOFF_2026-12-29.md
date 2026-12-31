@@ -573,3 +573,6 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 
 ### R122 — 2026-12-31 ICT
 [Event expected pair](mobile-ai-super-app/prototypes/gte-event-expectation-pair-scope-v1/README.md), actual host CI52920443586 passed, raw linked; [publisher survey](model-registry/r122-publisher-watch.json). No actual model/device/trading.
+
+### R123 — 2026-12-31 ICT
+[Task context](mobile-ai-super-app/prototypes/gte-event-task-context-scope-v1/README.md), host CI pending; [publisher watch](model-registry/r123-publisher-watch.json). No actual model/device/trading.

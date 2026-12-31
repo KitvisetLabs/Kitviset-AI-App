@@ -242,6 +242,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-transition-event-revision-continuity-scope-v1/events.py
           python docs/mobile-ai-super-app/prototypes/gte-transition-event-predecessor-content-scope-v1/events.py
           python docs/mobile-ai-super-app/prototypes/gte-event-expectation-pair-scope-v1/events.py
+          python docs/mobile-ai-super-app/prototypes/gte-event-task-context-scope-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
