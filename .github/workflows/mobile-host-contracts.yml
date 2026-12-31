@@ -318,6 +318,8 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-binding-v1/events.py
           python research/quant-trading/prototypes/synthetic-recovery-authority-continuity-scope-v1/events.py
           python docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-scope-v1/events.py
+          python research/quant-trading/prototypes/synthetic-recovery-authority-continuity-result-v1/events.py
+          python docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-lineage-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
