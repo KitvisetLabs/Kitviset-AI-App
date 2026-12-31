@@ -4,6 +4,9 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R130 publisher watch
+Five publisher catalogs reopened. [Qwen3.6-27B API](https://huggingface.co/api/models/Qwen/Qwen3.6-27B) exact `1cda14dd71a3f47115850eb790f416f165da1cb5` matches prior, Apache-2.0 model card label. Three ASR/Aligner exact API rechecks unavailable; prior refs preserved. [Audit](r130-publisher-watch.json), byte-identical registry `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b`; no new release/diff/weights/rights. [Actual Kit host CI52930743309](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52930743309) 364/364,16 code,2 unknown,9 negatives. [Raw](structural-validation-result-364-r130.json), zero weights/native.
+
 ## R129 publisher watch
 Five publisher catalogs reopened. [Qwen3Guard-Stream-8B API](https://huggingface.co/api/models/Qwen/Qwen3Guard-Stream-8B) exact `d3438047616e8d782834268cdadecc34064fe4d9` matches prior, Apache-2.0 card label. Other four candidate metadata APIs unavailable, prior pins retained. [Audit](r129-publisher-watch.json), registry remains byte-identical `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b`, no new release/weight/diff/rights claim. [Actual Kit host CI52929123528](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52929123528) 364/364,16 code,2 unknown,9 negatives. [Raw](structural-validation-result-364-r129.json), zero weights/native.
 
