@@ -1,0 +1,218 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_RECOVERY_AUTHORITY_RESULT_SCOPE",
+  "rows": [
+    {
+      "case": "valid",
+      "result": "accepted",
+      "epoch_after": 31,
+      "counter_after": 22,
+      "cap_after": 23,
+      "history_count": 2,
+      "state_unchanged": false
+    },
+    {
+      "case": "replay",
+      "result": "prior-hold",
+      "epoch_after": 31,
+      "counter_after": 22,
+      "cap_after": 23,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "self_authority",
+      "result": "authority-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "self_cap",
+      "result": "authority-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_lineage",
+      "result": "authority-lineage-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "expired",
+      "result": "authority-expiry-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "premature",
+      "result": "authority-expiry-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_scope",
+      "result": "authority-scope-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_history",
+      "result": "authority-history-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_receipt",
+      "result": "authority-receipt-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_receipt_lineage",
+      "result": "receipt-lineage-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_state_scope",
+      "result": "state-scope-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_count",
+      "result": "authority-count-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "bool_authority_count",
+      "result": "authority-count-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_count_binding",
+      "result": "authority-count-binding-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_continuity",
+      "result": "authority-continuity-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_continuity_scope",
+      "result": "continuity-scope-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_continuity_result",
+      "result": "continuity-result-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_result_scope",
+      "result": "result-scope-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrap",
+      "result": "counter-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "history",
+      "result": "history-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "scope",
+      "result": "scope-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "stale_epoch",
+      "result": "epoch-hold",
+      "epoch_after": 30,
+      "counter_after": 21,
+      "cap_after": 22,
+      "history_count": 2,
+      "state_unchanged": true
+    }
+  ],
+  "market_data_access": false,
+  "broker_connection": false,
+  "orders_submitted": 0,
+  "real_money": false,
+  "actual_model_runs": 0,
+  "native_devices": 0
+}
