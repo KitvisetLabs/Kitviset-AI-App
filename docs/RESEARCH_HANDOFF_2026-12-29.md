@@ -692,3 +692,6 @@ Independent original recovery checkpoint and additional local Thai context contr
 
 ## R159
 Independent original recovery counter and additional Thai context version. Actual host [CI success](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52970797342); both independent packets archived. Next counter wrap/replay and version transition integrity. Registry unchanged.
+
+## R160
+Independent original recovery cap and additional Thai context batch. Actual host source CI pending. Next cap succession and ordered batch declaration. Registry unchanged.
