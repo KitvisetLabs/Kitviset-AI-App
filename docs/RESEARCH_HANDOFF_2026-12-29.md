@@ -752,3 +752,6 @@ Independent original authority result count and additional Thai token result cou
 
 ### R179 — independent lanes
 - A [authority result count lineage](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-lineage-v1/README.md); additional [local Thai result count lineage](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-lineage-v1/README.md); [publisher watch](docs/model-registry/r179-publisher-watch.json). Prior R173 failed/corrected provenance retained. Actual source 46a942af73020c4c934db02d7d68c30cc48fedda, host run [53003209576](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/53003209576), job 164114334400 succeeded; each independent fixture 1 accepted, 26 held.
+
+### R180 — independent lanes
+- A [authority expected count](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-expected-v1/README.md); additional [local Thai expected count](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-expected-v1/README.md); [publisher watch](docs/model-registry/r180-publisher-watch.json). Prior R173 failed/corrected provenance retained. Actual host source CI pending.
