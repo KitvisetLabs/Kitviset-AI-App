@@ -251,3 +251,6 @@ R155 original [synthetic receipt epoch](research/quant-trading/prototypes/synthe
 
 ### R197 — independent lanes
 - A [authority anchor ancestry](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-anchor-ancestry-v1/README.md); additional [local Thai anchor ancestry](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-anchor-ancestry-v1/README.md); [publisher watch](docs/model-registry/r197-publisher-watch.json). Prior R173 failed/corrected provenance retained. R196 source checks successful. Actual source 1bb173dca1d0499207aaceb8de87cc2412f2b4b1, host run [53028579942](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/53028579942), job 164199090521 succeeded; each independent fixture 1 accepted, 44 held.
+
+### R198 independent lanes
+A [authority](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-anchor-ancestry-scope-v1/README.md); additional [Thai](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-anchor-ancestry-scope-v1/README.md); [watch](docs/model-registry/r198-publisher-watch.json). Prior R173 failure preserved. Actual host source CI pending.
