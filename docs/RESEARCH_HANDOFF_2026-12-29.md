@@ -709,4 +709,4 @@ Independent original authority lineage and additional Thai batch token. Actual h
 Independent original authority expiry and additional Thai token lineage. Actual host [CI success](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52979507774); both independent packets archived. Next declared expiry scope and token consumption. Registry unchanged.
 
 ## R165
-Independent original authority window and additional Thai token consumption. Actual host source CI pending. Next scope and consumed-history count. Registry unchanged.
+Independent original authority window and additional Thai token consumption. Actual host [CI success](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52981054924); both independent packets archived. Next scope and consumed-history count. Registry unchanged.

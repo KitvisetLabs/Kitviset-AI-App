@@ -1,0 +1,110 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_RECOVERY_AUTHORITY_WINDOW",
+  "rows": [
+    {
+      "case": "valid",
+      "result": "accepted",
+      "epoch_after": 20,
+      "counter_after": 11,
+      "cap_after": 12,
+      "history_count": 2,
+      "state_unchanged": false
+    },
+    {
+      "case": "replay",
+      "result": "prior-hold",
+      "epoch_after": 20,
+      "counter_after": 11,
+      "cap_after": 12,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "self_authority",
+      "result": "authority-hold",
+      "epoch_after": 19,
+      "counter_after": 10,
+      "cap_after": 11,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "self_cap",
+      "result": "authority-hold",
+      "epoch_after": 19,
+      "counter_after": 10,
+      "cap_after": 11,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_lineage",
+      "result": "authority-lineage-hold",
+      "epoch_after": 19,
+      "counter_after": 10,
+      "cap_after": 11,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "expired",
+      "result": "authority-expiry-hold",
+      "epoch_after": 19,
+      "counter_after": 10,
+      "cap_after": 11,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "premature",
+      "result": "authority-expiry-hold",
+      "epoch_after": 19,
+      "counter_after": 10,
+      "cap_after": 11,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrap",
+      "result": "counter-hold",
+      "epoch_after": 19,
+      "counter_after": 10,
+      "cap_after": 11,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "history",
+      "result": "history-hold",
+      "epoch_after": 19,
+      "counter_after": 10,
+      "cap_after": 11,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "scope",
+      "result": "scope-hold",
+      "epoch_after": 19,
+      "counter_after": 10,
+      "cap_after": 11,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "stale_epoch",
+      "result": "epoch-hold",
+      "epoch_after": 19,
+      "counter_after": 10,
+      "cap_after": 11,
+      "history_count": 2,
+      "state_unchanged": true
+    }
+  ],
+  "market_data_access": false,
+  "broker_connection": false,
+  "orders_submitted": 0,
+  "real_money": false,
+  "actual_model_runs": 0,
+  "native_devices": 0
+}
