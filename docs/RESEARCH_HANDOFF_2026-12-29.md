@@ -587,4 +587,4 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 [Source revision continuity](mobile-ai-super-app/prototypes/gte-event-source-revision-continuity-v1/README.md), actual host CI52925421718 passed, raw linked; [publisher watch](model-registry/r126-publisher-watch.json). No actual model/device/trading.
 
 ### R127 — 2026-12-31 ICT
-[Source rollback scope](mobile-ai-super-app/prototypes/gte-event-source-rollback-scope-v1/README.md), host CI pending; [publisher watch](model-registry/r127-publisher-watch.json). No actual model/device/trading.
+[Source rollback scope](mobile-ai-super-app/prototypes/gte-event-source-rollback-scope-v1/README.md), actual host CI52926570666 passed, raw linked; [publisher watch](model-registry/r127-publisher-watch.json). No actual model/device/trading.
