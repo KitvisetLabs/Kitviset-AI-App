@@ -81,3 +81,8 @@ R153 original [synthetic atomic receipt batch](research/quant-trading/prototypes
 R154 original [synthetic batch declaration](research/quant-trading/prototypes/synthetic-batch-declaration-v1/README.md) and additional [Thai queue admission](docs/mobile-ai-super-app/prototypes/local-thai-queue-admission-v1/README.md); no actual orders or native/model evidence.
 
 R155 original [synthetic receipt epoch](research/quant-trading/prototypes/synthetic-receipt-epoch-v1/README.md) and additional [Thai queue cancel](docs/mobile-ai-super-app/prototypes/local-thai-queue-cancel-v1/README.md); no actual orders or native/model evidence.
+
+## R156 original and additional independent hosts
+- [Original receipt recovery](research/quant-trading/prototypes/synthetic-receipt-recovery-v1/README.md)
+- [Additional Thai local transition](docs/mobile-ai-super-app/prototypes/local-thai-queue-transition-v1/README.md)
+- [Shared publisher watch](docs/model-registry/r156-publisher-watch.json) reference only; no duplicate credit.
