@@ -1,0 +1,47 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_THAI_TASK_CONTEXT",
+  "rows": [
+    {
+      "case": "base",
+      "result": "thai-summary-v3"
+    },
+    {
+      "case": "unknown",
+      "result": "unknown-task"
+    },
+    {
+      "case": "cloud",
+      "result": "policy-hold"
+    },
+    {
+      "case": "invalid_rights",
+      "result": "policy-hold"
+    },
+    {
+      "case": "extra_permission",
+      "result": "permission-hold"
+    },
+    {
+      "case": "old_revision",
+      "result": "manifest-hold"
+    },
+    {
+      "case": "wrong_scope",
+      "result": "context-scope-hold"
+    },
+    {
+      "case": "wrong_task",
+      "result": "task-context-hold"
+    },
+    {
+      "case": "wrong_context",
+      "result": "context-pin-hold"
+    }
+  ],
+  "expected_manifest_pin": "581e30d5be370def3b8d7682435a3511607f8858c7ae3f8c44e91e3d4c200125",
+  "expected_context_pin": "16b2e486e774b555928eb8bdbced4bae47fe5af69b91e4e1ed2f9c312eb60408",
+  "network_requests": 0,
+  "native_devices": 0,
+  "model_inference": 0,
+  "actual_models": 0
+}

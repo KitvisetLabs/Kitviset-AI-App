@@ -1,0 +1,61 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_ATOMIC_RECEIPT_BATCH",
+  "rows": [
+    {
+      "case": "base",
+      "result": "accepted",
+      "state_after": "c859a40373e9d9923c44c42793057dcc8068c7a7b374d77f39f0885be8852873",
+      "state_unchanged": false
+    },
+    {
+      "case": "short",
+      "result": "length",
+      "state_after": "e8c43d1cc3fc62a8e5572df059cead3b2cfe60dff41855cfe331f5e098a84cce",
+      "state_unchanged": true
+    },
+    {
+      "case": "replay",
+      "result": "duplicate",
+      "state_after": "e8c43d1cc3fc62a8e5572df059cead3b2cfe60dff41855cfe331f5e098a84cce",
+      "state_unchanged": true
+    },
+    {
+      "case": "reversed",
+      "result": "sequence",
+      "state_after": "e8c43d1cc3fc62a8e5572df059cead3b2cfe60dff41855cfe331f5e098a84cce",
+      "state_unchanged": true
+    },
+    {
+      "case": "late_wrong_pin",
+      "result": "expected-pin",
+      "state_after": "e8c43d1cc3fc62a8e5572df059cead3b2cfe60dff41855cfe331f5e098a84cce",
+      "state_unchanged": true
+    },
+    {
+      "case": "late_wrong_prior",
+      "result": "predecessor",
+      "state_after": "e8c43d1cc3fc62a8e5572df059cead3b2cfe60dff41855cfe331f5e098a84cce",
+      "state_unchanged": true
+    },
+    {
+      "case": "late_wrong_time",
+      "result": "timestamp",
+      "state_after": "e8c43d1cc3fc62a8e5572df059cead3b2cfe60dff41855cfe331f5e098a84cce",
+      "state_unchanged": true
+    },
+    {
+      "case": "live_scope",
+      "result": "scope",
+      "state_after": "e8c43d1cc3fc62a8e5572df059cead3b2cfe60dff41855cfe331f5e098a84cce",
+      "state_unchanged": true
+    }
+  ],
+  "initial_state_pin": "e8c43d1cc3fc62a8e5572df059cead3b2cfe60dff41855cfe331f5e098a84cce",
+  "expected_final_pin": "c859a40373e9d9923c44c42793057dcc8068c7a7b374d77f39f0885be8852873",
+  "market_data_access": false,
+  "broker_connection": false,
+  "orders_submitted": 0,
+  "real_money": false,
+  "actual_model_runs": 0,
+  "native_devices": 0
+}
