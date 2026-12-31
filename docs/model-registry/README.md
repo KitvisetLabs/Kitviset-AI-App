@@ -4,6 +4,9 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R123 official watch
+Five publisher lists reopened. Dory2 BF16 API exact `ce8aed8438f7c3a6987c39e6fe1f75744dbc2d36` matches prior abbreviated head; NVFP4 API `4372c0487ff53c11668c3bffafb5832121974767`. [BF16](https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) · [NVFP4](https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4). OpenMDW1.1 labels; exact commit diff unavailable, NVFP4 GGUF API unavailable; no weight/use rights or latest-all guarantee. [Audit](r123-publisher-watch.json). [Actual host CI52921436044](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52921436044) confirms 364/364, 16 code, two unknown, nine controls rejected. [Raw](structural-validation-result-364-r123.json). Zero weights/devices; structural result only.
+
 ## R122 publisher watch and host result
 All five publisher lists reopened; NVIDIA Dory2.0 GGUF [official metadata](https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF) points to `6bdd132240c02cf2ba0c922079eb65a6532bf627`, exact commit/tree/history unavailable; OpenMDW 1.1 label, no bytes/diff or rights clearance. Prior BF16 discrepancy retained. [Intake audit](r122-publisher-watch.json). Actual [Kit host CI52920443586](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52920443586) confirms 364/364 refs, 16 code, two unknown terms; nine adverse controls denied. [Raw](structural-validation-result-364-r122.json), structure only.
 
