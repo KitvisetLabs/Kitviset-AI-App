@@ -4,6 +4,9 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R133 publisher watch / การติดตามโมเดล
+Five catalogs reopened; [Qwen3.8-2.4T-A95B API](https://huggingface.co/api/models/Qwen/Qwen3.8-2.4T-A95B) exact `4f885e51d6bbfee5866446d56d3f96f336c39723` matches prior. Three other candidate APIs unavailable; prior refs and byte-identical registry maintained. [Audit](r133-publisher-watch.json), no new rights/weights/claims. [Actual Kit host CI52934714589](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52934714589) 364/364,16 code,2 unknown,9 negatives. [Raw](structural-validation-result-364-r133.json).
+
 ## R132 publisher watch / การติดตามโมเดล
 Five official publisher catalogs reopened; [Qwen3.8-27B API](https://huggingface.co/api/models/Qwen/Qwen3.8-27B) exact `37561816e66b5b9153b1b64c10968c18c1e6f4a0` Apache-2.0 card, [Qwen3.8-Flash-Next API](https://huggingface.co/api/models/Qwen/Qwen3.8-Flash-Next) exact `812d96e10a0dd82b69d749e68693698cf6c36daa` Qwen Community 1.0 card; both match existing prior. Two FP8 APIs unavailable. [Audit](r132-publisher-watch.json), byte-identical registry, distinct terms, no weights or rights. [Actual Kit host CI52933253204](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52933253204) 364/364,16 code,2 unknown,9 negatives. [Raw](structural-validation-result-364-r132.json).
 
