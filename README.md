@@ -254,3 +254,6 @@ R155 original [synthetic receipt epoch](research/quant-trading/prototypes/synthe
 
 ### R198 independent lanes
 A [authority](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-anchor-ancestry-scope-v1/README.md); additional [Thai](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-anchor-ancestry-scope-v1/README.md); [watch](docs/model-registry/r198-publisher-watch.json). Prior R173 failure preserved. Actual source 9ff578a002039dac7e5c788fd47efbe40c9cb4aa, run53031166988 job164207671334 success; each 1 accepted, 45 held.
+
+### R199 independent lanes
+A [authority](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-anchor-ancestry-lineage-v1/README.md); additional [Thai](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-anchor-ancestry-lineage-v1/README.md); [watch](docs/model-registry/r199-publisher-watch.json). Prior R173 failure preserved. Actual host source CI pending.
