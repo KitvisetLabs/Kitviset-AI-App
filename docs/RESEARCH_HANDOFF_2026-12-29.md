@@ -623,4 +623,4 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 [Outside drift scheme mixture](mobile-ai-super-app/prototypes/gte-event-outside-drift-scheme-mixture-v1/README.md), actual host CI52941577423 passed, raw linked; [publisher watch](model-registry/r138-publisher-watch.json). No actual model/device/trading.
 
 ### R139 — 2026-12-31 ICT
-[Drift mixture support](mobile-ai-super-app/prototypes/gte-event-drift-mixture-support-v1/README.md), actual host source CI pending; [publisher watch](model-registry/r139-publisher-watch.json). No actual model/device/trading.
+[Drift mixture support](mobile-ai-super-app/prototypes/gte-event-drift-mixture-support-v1/README.md), actual host CI52943021977 passed, raw linked; [publisher watch](model-registry/r139-publisher-watch.json). No actual model/device/trading.
