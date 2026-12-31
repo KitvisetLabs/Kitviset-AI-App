@@ -4,6 +4,10 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R144 publisher watch
+
+[Read-only audit](r144-publisher-watch.json) checked five catalogs; four exact revision matches and one unavailable API held. [Actual structural host packet](structural-validation-result-364-r144.json) 364 full/16 code/2 unknown, nine controls. No weights/native claims.
+
 ## R143 publisher watch
 
 [Read-only audit](r143-publisher-watch.json) checked five catalogs; four exact revision matches and one incomplete API held. [Actual structural host packet](structural-validation-result-364-r143.json) 364 full/16 code/2 unknown, nine controls. No weights/native claims.

@@ -638,4 +638,4 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 [Drift pooled error ceiling](mobile-ai-super-app/prototypes/gte-event-drift-pooled-error-ceiling-v1/README.md), actual host CI52948776611 passed, raw linked; [publisher watch](model-registry/r143-publisher-watch.json). No actual model/device/trading.
 
 ### R144 — 2026-12-31 ICT
-[Drift uncertain error ceiling](mobile-ai-super-app/prototypes/gte-event-drift-uncertain-error-ceiling-v1/README.md), actual host source CI pending; [publisher watch](model-registry/r144-publisher-watch.json). No actual model/device/trading.
+[Drift uncertain error ceiling](mobile-ai-super-app/prototypes/gte-event-drift-uncertain-error-ceiling-v1/README.md), actual host CI52949982504 passed, raw linked; [publisher watch](model-registry/r144-publisher-watch.json). No actual model/device/trading.
