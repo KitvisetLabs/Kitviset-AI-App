@@ -1,0 +1,75 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_RECEIPT_RECOVERY",
+  "rows": [
+    {
+      "case": "valid",
+      "result": "accepted",
+      "epoch_before": 9,
+      "epoch_after": 10,
+      "history_count": 2,
+      "state_unchanged": false
+    },
+    {
+      "case": "replay",
+      "result": "prior-hold",
+      "epoch_before": 10,
+      "epoch_after": 10,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "stale",
+      "result": "epoch-hold",
+      "epoch_before": 9,
+      "epoch_after": 9,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "clear_seen",
+      "result": "history-hold",
+      "epoch_before": 9,
+      "epoch_after": 9,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "change_receipt",
+      "result": "history-hold",
+      "epoch_before": 9,
+      "epoch_after": 9,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "live",
+      "result": "scope-hold",
+      "epoch_before": 9,
+      "epoch_after": 9,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "reset",
+      "result": "action-hold",
+      "epoch_before": 9,
+      "epoch_after": 9,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "extra",
+      "result": "declaration-hold",
+      "epoch_before": 9,
+      "epoch_after": 9,
+      "history_count": 2,
+      "state_unchanged": true
+    }
+  ],
+  "market_data_access": false,
+  "broker_connection": false,
+  "orders_submitted": 0,
+  "real_money": false,
+  "actual_model_runs": 0,
+  "native_devices": 0
+}

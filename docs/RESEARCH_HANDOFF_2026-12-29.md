@@ -682,4 +682,4 @@ Original [synthetic batch declaration](../research/quant-trading/prototypes/synt
 Original [synthetic receipt epoch](../research/quant-trading/prototypes/synthetic-receipt-epoch-v1/README.md), additional [Thai queue cancel](mobile-ai-super-app/prototypes/local-thai-queue-cancel-v1/README.md), actual host CI52965631617 passed, raw linked; [publisher watch](model-registry/r155-publisher-watch.json). Separate from UQ and SCM; no real trading, native device or inference claims.
 
 ## R156
-Independent original receipt recovery and additional Thai local next-state fixtures. Actual host source CI pending. Next recovery sequence and queue reordering control. Registry dependency unchanged.
+Independent original receipt recovery and additional Thai local next-state fixtures. Actual host [CI success](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52966505625); both independent packets archived. Next recovery sequence and queue reordering control. Registry dependency unchanged.
