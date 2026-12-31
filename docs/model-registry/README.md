@@ -576,3 +576,6 @@ Two short references remain held (Qwen3.6-27B and NVIDIA Nemotron 3 Super FP8); 
 
 ## R168 publisher audit
 [Official audit](r168-publisher-watch.json) and [actual structure](structural-validation-result-364-r168.json); unchanged 364/16/2, Alibaba API held; no model/native runs.
+
+## R169 publisher audit
+[Official audit](r169-publisher-watch.json) and [actual structure](structural-validation-result-364-r169.json); unchanged 364/16/2, Alibaba API held; no model/native runs.

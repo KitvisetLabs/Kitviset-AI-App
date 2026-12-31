@@ -1,0 +1,201 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_THAI_CONTEXT_TOKEN_IDENTITY_BINDING",
+  "rows": [
+    {
+      "case": "valid",
+      "result": "accepted",
+      "revision_after": 20,
+      "versions_after": [
+        12,
+        3,
+        10
+      ],
+      "history_after": 2,
+      "consumed_after": 6
+    },
+    {
+      "case": "replay",
+      "result": "prior-hold",
+      "revision_after": 20,
+      "versions_after": [
+        12,
+        3,
+        10
+      ],
+      "history_after": 2,
+      "consumed_after": 6
+    },
+    {
+      "case": "wrong_context",
+      "result": "scope-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    },
+    {
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    },
+    {
+      "case": "jump_second",
+      "result": "version-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    },
+    {
+      "case": "reverse_repin",
+      "result": "scope-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    },
+    {
+      "case": "next_forged",
+      "result": "next-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    },
+    {
+      "case": "cloud",
+      "result": "policy-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    },
+    {
+      "case": "wrong_token",
+      "result": "token-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    },
+    {
+      "case": "wrong_lineage",
+      "result": "token-lineage-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    },
+    {
+      "case": "used_token",
+      "result": "consumed-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    },
+    {
+      "case": "wrong_history_pin",
+      "result": "consumed-history-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    },
+    {
+      "case": "wrong_count",
+      "result": "consumed-count-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    },
+    {
+      "case": "bool_count",
+      "result": "consumed-count-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    },
+    {
+      "case": "wrong_binding",
+      "result": "count-binding-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    },
+    {
+      "case": "wrong_identity_binding",
+      "result": "identity-binding-hold",
+      "revision_after": 19,
+      "versions_after": [
+        11,
+        3,
+        9
+      ],
+      "history_after": 2,
+      "consumed_after": 5
+    }
+  ],
+  "network_requests": 0,
+  "native_devices": 0,
+  "model_inference": 0,
+  "actual_models": 0
+}

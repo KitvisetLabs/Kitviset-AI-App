@@ -1,0 +1,146 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_RECOVERY_AUTHORITY_RECEIPT_LINEAGE",
+  "rows": [
+    {
+      "case": "valid",
+      "result": "accepted",
+      "epoch_after": 24,
+      "counter_after": 15,
+      "cap_after": 16,
+      "history_count": 2,
+      "state_unchanged": false
+    },
+    {
+      "case": "replay",
+      "result": "prior-hold",
+      "epoch_after": 24,
+      "counter_after": 15,
+      "cap_after": 16,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "self_authority",
+      "result": "authority-hold",
+      "epoch_after": 23,
+      "counter_after": 14,
+      "cap_after": 15,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "self_cap",
+      "result": "authority-hold",
+      "epoch_after": 23,
+      "counter_after": 14,
+      "cap_after": 15,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_lineage",
+      "result": "authority-lineage-hold",
+      "epoch_after": 23,
+      "counter_after": 14,
+      "cap_after": 15,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "expired",
+      "result": "authority-expiry-hold",
+      "epoch_after": 23,
+      "counter_after": 14,
+      "cap_after": 15,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "premature",
+      "result": "authority-expiry-hold",
+      "epoch_after": 23,
+      "counter_after": 14,
+      "cap_after": 15,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_scope",
+      "result": "authority-scope-hold",
+      "epoch_after": 23,
+      "counter_after": 14,
+      "cap_after": 15,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_history",
+      "result": "authority-history-hold",
+      "epoch_after": 23,
+      "counter_after": 14,
+      "cap_after": 15,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_receipt",
+      "result": "authority-receipt-hold",
+      "epoch_after": 23,
+      "counter_after": 14,
+      "cap_after": 15,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_receipt_lineage",
+      "result": "receipt-lineage-hold",
+      "epoch_after": 23,
+      "counter_after": 14,
+      "cap_after": 15,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrap",
+      "result": "counter-hold",
+      "epoch_after": 23,
+      "counter_after": 14,
+      "cap_after": 15,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "history",
+      "result": "history-hold",
+      "epoch_after": 23,
+      "counter_after": 14,
+      "cap_after": 15,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "scope",
+      "result": "scope-hold",
+      "epoch_after": 23,
+      "counter_after": 14,
+      "cap_after": 15,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "stale_epoch",
+      "result": "epoch-hold",
+      "epoch_after": 23,
+      "counter_after": 14,
+      "cap_after": 15,
+      "history_count": 2,
+      "state_unchanged": true
+    }
+  ],
+  "market_data_access": false,
+  "broker_connection": false,
+  "orders_submitted": 0,
+  "real_money": false,
+  "actual_model_runs": 0,
+  "native_devices": 0
+}
