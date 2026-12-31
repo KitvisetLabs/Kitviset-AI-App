@@ -1,0 +1,2 @@
+# Mobile host toy partial history checkpoint, R129
+Research owner: Kanutsanan Pongpanna. [R128](../gte-event-source-history-expectation-v1/README.md) exact 64c2b77b66d632639c7f87cdda9d724e467f7655. Initial revision+current revision/content partial projection aliases alternate valid histories; independently expected full history denies. No protected history/native/model/financial authority. Run `python docs/mobile-ai-super-app/prototypes/gte-event-partial-history-checkpoint-v1/events.py`, host CI pending. Next independent interior checkpoint selection; quant scope unresolved.
