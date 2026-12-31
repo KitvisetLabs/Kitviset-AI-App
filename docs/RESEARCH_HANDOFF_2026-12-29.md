@@ -730,4 +730,4 @@ Independent original authority state scope and additional Thai token state bindi
 Independent original authority count and additional Thai context declaration. Actual host [CI success](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52991889575); both independent packets archived. Next independent context lineage/authority count consistency. Registry unchanged.
 
 ## R172
-Independent original authority count binding and additional Thai context declaration lineage. Actual host source CI pending. Next continuity scope and independent expected result. Registry unchanged.
+Independent original authority count binding and additional Thai context declaration lineage. Actual host [CI success](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52992823588); both independent packets archived. Next continuity scope and independent expected result. Registry unchanged.
