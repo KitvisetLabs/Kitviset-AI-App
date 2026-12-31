@@ -4,6 +4,9 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R124 publisher watch
+Five publisher lists reopened. [NVIDIA Nemotron-3.5-Parse metadata API](https://huggingface.co/api/models/nvidia/Nemotron-3.5-Parse) exact revision `ea4498684b9dcd862e3b5a38275ba9532b73ca8f` reports OpenMDW1.1 and custom code flag; LICENSE file listed, exact revision diff unavailable, no code or weights acquired and rights held. Two other metadata APIs inaccessible, preserved prior references. [Audit](r124-publisher-watch.json). [Actual Kit host CI52922776992](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52922776992) confirms 364/364,16 code,2 unknown,9 negatives rejected, no actual weight/device. [Raw](structural-validation-result-364-r124.json).
+
 ## R123 official watch
 Five publisher lists reopened. Dory2 BF16 API exact `ce8aed8438f7c3a6987c39e6fe1f75744dbc2d36` matches prior abbreviated head; NVFP4 API `4372c0487ff53c11668c3bffafb5832121974767`. [BF16](https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) · [NVFP4](https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4). OpenMDW1.1 labels; exact commit diff unavailable, NVFP4 GGUF API unavailable; no weight/use rights or latest-all guarantee. [Audit](r123-publisher-watch.json). [Actual host CI52921436044](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52921436044) confirms 364/364, 16 code, two unknown, nine controls rejected. [Raw](structural-validation-result-364-r123.json). Zero weights/devices; structural result only.
 

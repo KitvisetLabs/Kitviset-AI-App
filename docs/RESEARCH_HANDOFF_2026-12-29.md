@@ -578,4 +578,4 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 [Task context](mobile-ai-super-app/prototypes/gte-event-task-context-scope-v1/README.md), actual host CI52921436044 passed, raw linked; [publisher watch](model-registry/r123-publisher-watch.json). No actual model/device/trading.
 
 ### R124 — 2026-12-31 ICT
-[Declaration pin](mobile-ai-super-app/prototypes/gte-event-task-declaration-pin-v1/README.md), host CI pending; [publisher watch](model-registry/r124-publisher-watch.json). No actual model/device/trading.
+[Declaration pin](mobile-ai-super-app/prototypes/gte-event-task-declaration-pin-v1/README.md), actual host CI52922776992 passed, raw linked; [publisher watch](model-registry/r124-publisher-watch.json). No actual model/device/trading.
