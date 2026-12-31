@@ -1,3 +1,3 @@
 # R196 additional Thai local anchor lineage scope
 
-ขอบเขตสายสืบทอดจุดอ้างอิงในข้อมูลจำลองเท่านั้น. Actual host source CI pending.
+ขอบเขตสายสืบทอดจุดอ้างอิงในข้อมูลจำลองเท่านั้น. Actual source 5f5e42a345bf87ceb94b29c7a55f7c4d5af2618c, host run [53027286051](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/53027286051), job 164194831631 succeeded; each independent fixture 1 accepted, 43 held.
