@@ -1,0 +1,97 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_THAI_QUEUE_ORDER",
+  "rows": [
+    {
+      "case": "valid",
+      "result": "accepted",
+      "revision_after": 8,
+      "order_after": [
+        "ไทย-e",
+        "ไทย-c",
+        "ไทย-d"
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "replay",
+      "result": "prior-hold",
+      "revision_after": 8,
+      "order_after": [
+        "ไทย-e",
+        "ไทย-c",
+        "ไทย-d"
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "missing",
+      "result": "identity-hold",
+      "revision_after": 7,
+      "order_after": [
+        "ไทย-c",
+        "ไทย-d",
+        "ไทย-e"
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "duplicate",
+      "result": "identity-hold",
+      "revision_after": 7,
+      "order_after": [
+        "ไทย-c",
+        "ไทย-d",
+        "ไทย-e"
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "unknown",
+      "result": "identity-hold",
+      "revision_after": 7,
+      "order_after": [
+        "ไทย-c",
+        "ไทย-d",
+        "ไทย-e"
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "different",
+      "result": "request-hold",
+      "revision_after": 7,
+      "order_after": [
+        "ไทย-c",
+        "ไทย-d",
+        "ไทย-e"
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "next_forged",
+      "result": "next-hold",
+      "revision_after": 7,
+      "order_after": [
+        "ไทย-c",
+        "ไทย-d",
+        "ไทย-e"
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "cloud",
+      "result": "policy-hold",
+      "revision_after": 7,
+      "order_after": [
+        "ไทย-c",
+        "ไทย-d",
+        "ไทย-e"
+      ],
+      "history_after": 2
+    }
+  ],
+  "network_requests": 0,
+  "native_devices": 0,
+  "model_inference": 0,
+  "actual_models": 0
+}

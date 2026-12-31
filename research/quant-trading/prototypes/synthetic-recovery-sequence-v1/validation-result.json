@@ -1,0 +1,67 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_RECOVERY_SEQUENCE",
+  "rows": [
+    {
+      "case": "valid",
+      "result": "accepted",
+      "epoch_after": 12,
+      "history_count": 2,
+      "state_unchanged": false
+    },
+    {
+      "case": "short",
+      "result": "count-hold",
+      "epoch_after": 10,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "reverse",
+      "result": "prior-hold",
+      "epoch_after": 10,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "replay",
+      "result": "prior-hold",
+      "epoch_after": 10,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "history",
+      "result": "history-hold",
+      "epoch_after": 10,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "stale",
+      "result": "epoch-hold",
+      "epoch_after": 10,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "live",
+      "result": "scope-hold",
+      "epoch_after": 10,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "extra",
+      "result": "declaration-hold",
+      "epoch_after": 10,
+      "history_count": 2,
+      "state_unchanged": true
+    }
+  ],
+  "market_data_access": false,
+  "broker_connection": false,
+  "orders_submitted": 0,
+  "real_money": false,
+  "actual_model_runs": 0,
+  "native_devices": 0
+}
