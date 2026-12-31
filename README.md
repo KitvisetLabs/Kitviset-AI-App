@@ -203,3 +203,6 @@ R155 original [synthetic receipt epoch](research/quant-trading/prototypes/synthe
 
 ### R181 — independent lanes
 - A [authority expected count lineage](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-expected-lineage-v1/README.md); additional [local Thai expected count lineage](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-expected-lineage-v1/README.md); [publisher watch](docs/model-registry/r181-publisher-watch.json). Prior R173 failed/corrected provenance retained. Actual source 374324b8edfd9c8b3060d012bee01b3e60cf546a, host run [53005925356](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/53005925356), job 164123475005 succeeded; each independent fixture 1 accepted, 28 held.
+
+### R182 — independent lanes
+- A [authority expected count scope](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-expected-scope-v1/README.md); additional [local Thai expected count scope](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-expected-scope-v1/README.md); [publisher watch](docs/model-registry/r182-publisher-watch.json). Prior R173 failed/corrected provenance retained. Actual host source CI pending.

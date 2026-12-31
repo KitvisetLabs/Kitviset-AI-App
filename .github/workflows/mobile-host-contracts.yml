@@ -340,6 +340,10 @@ jobs:
         run: |
           python research/quant-trading/prototypes/synthetic-recovery-authority-result-count-expected-lineage-v1/events.py
           python docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-expected-lineage-v1/events.py
+      - name: R182 independent expected scope controls
+        run: |
+          python research/quant-trading/prototypes/synthetic-recovery-authority-result-count-expected-scope-v1/events.py
+          python docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-expected-scope-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
