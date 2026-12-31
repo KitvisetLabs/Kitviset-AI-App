@@ -1,0 +1,58 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_THAI_QUEUE_ADMISSION",
+  "rows": [
+    {
+      "case": "first",
+      "result": "accepted",
+      "queue_before": 0,
+      "queue_after": 1
+    },
+    {
+      "case": "second",
+      "result": "accepted",
+      "queue_before": 1,
+      "queue_after": 2
+    },
+    {
+      "case": "full",
+      "result": "capacity-hold",
+      "queue_before": 2,
+      "queue_after": 2
+    },
+    {
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "queue_before": 1,
+      "queue_after": 1
+    },
+    {
+      "case": "context",
+      "result": "context-pin-hold",
+      "queue_before": 0,
+      "queue_after": 0
+    },
+    {
+      "case": "permission",
+      "result": "task-permission-hold",
+      "queue_before": 0,
+      "queue_after": 0
+    },
+    {
+      "case": "cloud",
+      "result": "policy-hold",
+      "queue_before": 0,
+      "queue_after": 0
+    },
+    {
+      "case": "self_capacity",
+      "result": "policy-hold",
+      "queue_before": 2,
+      "queue_after": 2
+    }
+  ],
+  "expected_policy_pin": "072ac5b70062ac5ef751e45c97e74140c235ab3a681abbe3e433e087907182a9",
+  "network_requests": 0,
+  "native_devices": 0,
+  "model_inference": 0,
+  "actual_models": 0
+}

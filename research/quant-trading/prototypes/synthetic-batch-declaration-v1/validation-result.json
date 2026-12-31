@@ -1,0 +1,57 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_BATCH_DECLARATION",
+  "rows": [
+    {
+      "case": "base",
+      "result": "accepted",
+      "unchanged": false
+    },
+    {
+      "case": "trailing",
+      "result": "count-hold",
+      "unchanged": true
+    },
+    {
+      "case": "short",
+      "result": "count-hold",
+      "unchanged": true
+    },
+    {
+      "case": "self_redeclared",
+      "result": "declaration-hold",
+      "unchanged": true
+    },
+    {
+      "case": "changed_order",
+      "result": "declaration-hold",
+      "unchanged": true
+    },
+    {
+      "case": "wrong_state",
+      "result": "state-hold",
+      "unchanged": true
+    },
+    {
+      "case": "replay",
+      "result": "duplicate-hold",
+      "unchanged": true
+    },
+    {
+      "case": "changed_event",
+      "result": "event-pin-hold",
+      "unchanged": true
+    },
+    {
+      "case": "live_scope",
+      "result": "scope-hold",
+      "unchanged": true
+    }
+  ],
+  "expected_declaration_pin": "5caa3176cf4c9ce659fe10956ef3b3e105db33f927e302c6f5ecd6dcfbb02dfd",
+  "market_data_access": false,
+  "broker_connection": false,
+  "orders_submitted": 0,
+  "real_money": false,
+  "actual_model_runs": 0,
+  "native_devices": 0
+}
