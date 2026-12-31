@@ -633,3 +633,6 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 
 ### R142 — 2026-12-31 ICT
 [Drift scheme error budget](mobile-ai-super-app/prototypes/gte-event-drift-scheme-error-budget-v1/README.md), actual host CI52947168788 passed, raw linked; [publisher watch](model-registry/r142-publisher-watch.json). No actual model/device/trading.
+
+### R143 — 2026-12-31 ICT
+[Drift pooled error ceiling](mobile-ai-super-app/prototypes/gte-event-drift-pooled-error-ceiling-v1/README.md), actual host source CI pending; [publisher watch](model-registry/r143-publisher-watch.json). No actual model/device/trading.
