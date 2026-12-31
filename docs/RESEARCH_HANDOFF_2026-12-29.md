@@ -645,3 +645,6 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 
 ### R146 — 2026-12-31 ICT
 [Drift continuous rate polytope](mobile-ai-super-app/prototypes/gte-event-drift-continuous-rate-polytope-v1/README.md), actual host CI52953021178 passed, raw linked; [publisher watch](model-registry/r146-publisher-watch.json). No actual model/device/trading.
+
+### R147 — 2026-12-31 ICT
+[Drift coupled rate scenarios](mobile-ai-super-app/prototypes/gte-event-drift-coupled-rate-scenarios-v1/README.md), actual host source CI pending; [publisher watch](model-registry/r147-publisher-watch.json). No actual model/device/trading.
