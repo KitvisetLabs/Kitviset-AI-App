@@ -567,4 +567,6 @@ Research owner: Kanutsanan Pongpanna. [Partial staging cleanup](mobile-ai-super-
 [Event membership revision continuity](mobile-ai-super-app/prototypes/gte-transition-event-revision-continuity-scope-v1/README.md) independent paired epoch/revision. Mobile host only; quant scope and native proof unresolved. Actual immutable host CI52832601018 passed; raw linked above. Continuity denies skipped epoch/wrong revision; independent prior pin denies alternate chain.
 
 ### 2026-12-31 ICT — R121 (Kanutsanan Pongpanna)
-[Event predecessor and successor content scope](mobile-ai-super-app/prototypes/gte-transition-event-predecessor-content-scope-v1/README.md), prior independent pin, declared relation, independent expected successor. Mobile host toy only; quant scope and native proof unresolved. Source staged for CI, no new host result yet.
+[Event predecessor and successor content scope](mobile-ai-super-app/prototypes/gte-transition-event-predecessor-content-scope-v1/README.md), prior independent pin, declared relation, independent expected successor. Mobile host toy only; quant scope and native proof unresolved. Actual immutable host CI52919077488 success; raw linked in dated note. Wrong predecessor denied, drift caller pin accepts and independent next denies; independent prior denies fully replaced chain.
+
+R121 registry reconciliation: [current registry](model-registry/README.md) mirrors 364 full-length source refs and 16 code refs (2 unknown terms); structural CI pending, upstream exact tree check held for three imported rows. No use authorization.

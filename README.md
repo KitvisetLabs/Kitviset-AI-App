@@ -1,7 +1,7 @@
 # Kitviset-AI-App
 Python Qaunt Trading + AI(LLM) Live Research 
 
-**R121 mobile protocol control:** [event predecessor and independently expected next content](docs/mobile-ai-super-app/prototypes/gte-transition-event-predecessor-content-scope-v1/README.md). Host-only, CI pending, no native, model or financial evidence.
+**R121 mobile protocol control:** [event predecessor and independently expected next content](docs/mobile-ai-super-app/prototypes/gte-transition-event-predecessor-content-scope-v1/README.md). [Actual host CI](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52919077488) passed; no native, model or financial evidence.
 
 **Research entry point:** [canonical two-workstream scope re-audit (2026-12-29)](docs/RESEARCH_SCOPE_AUDIT_2026-12-29.md). The original Python Quant Trading + AI/LLM Live Research and additional Mobile AI Super App remain independent. Original trading requirements are not yet detailed in this tree; mobile concept/feasibility must not substitute for them.
 
@@ -62,4 +62,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 - [Abhidhamma-informed research bridge / พระอภิธรรม](docs/ABHIDHAMMA_RESEARCH_BRIDGE.md): mobile and independent quantitative-research methods, no theological technical claims.
 
-- [Official model registry (2026-12-30 ICT)](docs/model-registry/README.md): publisher provenance, revision and distinct model/code terms; research-reference only. Research owner: Kanutsanan Pongpanna.
+- [Official model registry (2026-12-31 ICT)](docs/model-registry/README.md): publisher provenance, revision and distinct model/code terms; research-reference only. Research owner: Kanutsanan Pongpanna.
