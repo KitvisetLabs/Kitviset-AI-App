@@ -1,0 +1,477 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_THAI_CONTEXT_TOKEN_RESULT_COUNT_DECLARATION_SCOPE",
+  "rows": [
+    {
+      "case": "valid",
+      "result": "accepted",
+      "revision_after": 42,
+      "versions_after": [
+        34,
+        3,
+        32
+      ],
+      "history_after": 2,
+      "consumed_after": 28
+    },
+    {
+      "case": "replay",
+      "result": "prior-hold",
+      "revision_after": 42,
+      "versions_after": [
+        34,
+        3,
+        32
+      ],
+      "history_after": 2,
+      "consumed_after": 28
+    },
+    {
+      "case": "wrong_context",
+      "result": "scope-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "jump_second",
+      "result": "version-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "reverse_repin",
+      "result": "scope-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "next_forged",
+      "result": "next-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "cloud",
+      "result": "policy-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_token",
+      "result": "token-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_lineage",
+      "result": "token-lineage-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "used_token",
+      "result": "consumed-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_history_pin",
+      "result": "consumed-history-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_count",
+      "result": "consumed-count-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "bool_count",
+      "result": "consumed-count-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_binding",
+      "result": "count-binding-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_identity_binding",
+      "result": "identity-binding-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_state_binding",
+      "result": "state-binding-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_context_declaration",
+      "result": "context-declaration-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_declaration_lineage",
+      "result": "declaration-lineage-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_result_binding",
+      "result": "result-binding-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_result_scope",
+      "result": "result-scope-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_result_lineage",
+      "result": "result-lineage-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_result_state",
+      "result": "result-state-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_result_expected",
+      "result": "result-expected-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_expected_lineage",
+      "result": "expected-lineage-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_expected_scope",
+      "result": "expected-scope-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_expected_ancestry",
+      "result": "expected-ancestry-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_ancestry_scope",
+      "result": "ancestry-scope-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_ancestry_chain",
+      "result": "ancestry-chain-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_chain_scope",
+      "result": "chain-scope-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_chain_lineage",
+      "result": "chain-lineage-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_lineage_scope",
+      "result": "lineage-scope-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_lineage_ancestry",
+      "result": "lineage-ancestry-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_ancestry_declaration",
+      "result": "ancestry-declaration-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_declaration_scope",
+      "result": "declaration-scope-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_count_lineage",
+      "result": "result-count-lineage-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_result_count_scope",
+      "result": "result-count-scope-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "bool_result_count_scope",
+      "result": "result-count-scope-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    },
+    {
+      "case": "wrong_result_count",
+      "result": "result-count-hold",
+      "revision_after": 41,
+      "versions_after": [
+        33,
+        3,
+        31
+      ],
+      "history_after": 2,
+      "consumed_after": 27
+    }
+  ],
+  "network_requests": 0,
+  "native_devices": 0,
+  "model_inference": 0,
+  "actual_models": 0
+}
