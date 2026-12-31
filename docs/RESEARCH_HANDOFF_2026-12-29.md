@@ -588,3 +588,6 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 
 ### R127 — 2026-12-31 ICT
 [Source rollback scope](mobile-ai-super-app/prototypes/gte-event-source-rollback-scope-v1/README.md), actual host CI52926570666 passed, raw linked; [publisher watch](model-registry/r127-publisher-watch.json). No actual model/device/trading.
+
+### R128 — 2026-12-31 ICT
+[Source history expectation](mobile-ai-super-app/prototypes/gte-event-source-history-expectation-v1/README.md), host CI pending; [publisher watch](model-registry/r128-publisher-watch.json). No actual model/device/trading.
