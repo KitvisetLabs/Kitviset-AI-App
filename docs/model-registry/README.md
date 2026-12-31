@@ -4,6 +4,9 @@ Research owner: Kanutsanan Pongpanna. [Machine-readable snapshot](open-model-reg
 
 
 
+## R128 publisher watch
+All five publisher catalogs reopened. Four candidate exact metadata API attempts unavailable; prior refs preserved, byte-identical shared registry `7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b`. [Audit](r128-publisher-watch.json) lists attempted URLs/pins. No newly verified release/diff/weights. [Actual Kit host CI52928120168](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52928120168) 364/364,16 code,2 unknown,9 negatives. [Raw](structural-validation-result-364-r128.json), zero weights/native/rights.
+
 ## R127 official publisher watch
 Five publisher catalogs reopened. [DeepSeek V4.1 Flash1214 API](https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214) matched exact prior `1589ebaad349c28fa53ee02584ff0b48c1728522`; [Qwen4-35B-A3B API](https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B) matched exact prior `c93e56b88723044caa5fb44d752795e41f7a0cc8`, Apache-2.0 card label. Two Wan Diffusers metadata APIs unavailable; no newly verified release/diff/weight claim. [Audit](r127-publisher-watch.json), unchanged registry. [Actual Kit host CI52926570666](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52926570666) 364/364,16 code,2 unknown,9 controls denied; [raw](structural-validation-result-364-r127.json), no rights or inference.
 
