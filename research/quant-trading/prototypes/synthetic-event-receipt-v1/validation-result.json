@@ -1,0 +1,48 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_SYNTHETIC_EVENT_RECEIPT",
+  "rows": [
+    {
+      "case": "baseline",
+      "result": "accepted"
+    },
+    {
+      "case": "stale",
+      "result": "timestamp"
+    },
+    {
+      "case": "out_of_order",
+      "result": "sequence"
+    },
+    {
+      "case": "wrong_event",
+      "result": "event"
+    },
+    {
+      "case": "nonfinite",
+      "result": "decimal"
+    },
+    {
+      "case": "changed_quantity",
+      "result": "value"
+    },
+    {
+      "case": "number_not_text",
+      "result": "type"
+    },
+    {
+      "case": "not_toy",
+      "result": "scope"
+    },
+    {
+      "case": "injected_field",
+      "result": "schema"
+    }
+  ],
+  "accepted": 1,
+  "native_devices": 0,
+  "actual_model_runs": 0,
+  "market_data_access": false,
+  "broker_connection": false,
+  "orders_submitted": 0,
+  "real_money": false
+}
