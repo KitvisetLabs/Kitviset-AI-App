@@ -1,0 +1,97 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_THAI_CONTEXT_BATCH_ORDER",
+  "rows": [
+    {
+      "case": "valid",
+      "result": "accepted",
+      "revision_after": 12,
+      "versions_after": [
+        5,
+        2,
+        2
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "replay",
+      "result": "prior-hold",
+      "revision_after": 12,
+      "versions_after": [
+        5,
+        2,
+        2
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "wrong_context",
+      "result": "identity-hold",
+      "revision_after": 11,
+      "versions_after": [
+        4,
+        2,
+        1
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "duplicate",
+      "result": "duplicate-hold",
+      "revision_after": 11,
+      "versions_after": [
+        4,
+        2,
+        1
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "jump_second",
+      "result": "version-hold",
+      "revision_after": 11,
+      "versions_after": [
+        4,
+        2,
+        1
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "reverse_repin",
+      "result": "order-hold",
+      "revision_after": 11,
+      "versions_after": [
+        4,
+        2,
+        1
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "next_forged",
+      "result": "next-hold",
+      "revision_after": 11,
+      "versions_after": [
+        4,
+        2,
+        1
+      ],
+      "history_after": 2
+    },
+    {
+      "case": "cloud",
+      "result": "policy-hold",
+      "revision_after": 11,
+      "versions_after": [
+        4,
+        2,
+        1
+      ],
+      "history_after": 2
+    }
+  ],
+  "network_requests": 0,
+  "native_devices": 0,
+  "model_inference": 0,
+  "actual_models": 0
+}

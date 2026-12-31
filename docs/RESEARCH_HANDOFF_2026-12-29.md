@@ -697,4 +697,4 @@ Independent original recovery counter and additional Thai context version. Actua
 Independent original recovery cap and additional Thai context batch. Actual host [CI success](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52972166305); both independent packets archived. Next cap succession and ordered batch declaration. Registry unchanged.
 
 ## R161
-Independent original cap succession and additional Thai batch order. Actual host source CI pending. Next cap provenance authorization and batch scope. Registry unchanged.
+Independent original cap succession and additional Thai batch order. Actual host [CI success](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52975254071); both independent packets archived. Next cap provenance authorization and batch scope. Registry unchanged.
