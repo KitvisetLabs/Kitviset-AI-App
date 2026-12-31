@@ -246,6 +246,7 @@ jobs:
           python docs/mobile-ai-super-app/prototypes/gte-event-task-declaration-pin-v1/events.py
           python docs/mobile-ai-super-app/prototypes/gte-event-declaration-source-revision-v1/events.py
           python docs/mobile-ai-super-app/prototypes/gte-event-source-revision-continuity-v1/events.py
+          python docs/mobile-ai-super-app/prototypes/gte-event-source-rollback-scope-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
