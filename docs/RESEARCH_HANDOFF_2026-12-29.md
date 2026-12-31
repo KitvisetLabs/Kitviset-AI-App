@@ -608,4 +608,4 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 [Checkpoint subset cardinality](mobile-ai-super-app/prototypes/gte-event-checkpoint-subset-cardinality-v1/README.md), actual host CI52934714589 passed, raw linked; [publisher watch](model-registry/r133-publisher-watch.json). No actual model/device/trading.
 
 ### R134 — 2026-12-31 ICT
-[Uncertain changed suffix](mobile-ai-super-app/prototypes/gte-event-uncertain-changed-suffix-v1/README.md), host CI pending; [publisher watch](model-registry/r134-publisher-watch.json). No actual model/device/trading.
+[Uncertain changed suffix](mobile-ai-super-app/prototypes/gte-event-uncertain-changed-suffix-v1/README.md), actual host CI52936236290 passed, raw linked; [publisher watch](model-registry/r134-publisher-watch.json). No actual model/device/trading.
