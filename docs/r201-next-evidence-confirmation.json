@@ -1,0 +1,7 @@
+{
+  "unique_source": "57a78f248488f86a8289cd02a43e5a8c091fc46b",
+  "run": 53035647621,
+  "job": 164222499384,
+  "prior_correction": "docs/r201-archive-correction.json",
+  "reason": "unique NEXT evidence class for independently derived R201 output"
+}
