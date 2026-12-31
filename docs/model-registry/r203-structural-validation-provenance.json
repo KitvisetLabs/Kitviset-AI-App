@@ -1,0 +1,14 @@
+{
+  "round": 203,
+  "source_commit": "54060b57fff92c52358660feb530e6a75f9a6660",
+  "registry_path": "docs/model-registry/open-model-registry-2026-12-30.json",
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "validator_path": "docs/model-registry/validate_registry.py",
+  "validator_blob": "d0dee484e8595aef4d1999249dd6dcc0027850f2",
+  "workflow_run": 53037967687,
+  "job": 164230152017,
+  "conclusion": "success",
+  "step": "Execute all current host prototype controls",
+  "scope": "Exact unique ACTUAL_HOST_MODEL_REGISTRY_STRUCTURE packet from actual broad job log; no native or runtime evidence.",
+  "owner": "Kanutsanan Pongpanna"
+}
