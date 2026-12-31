@@ -594,3 +594,6 @@ R121 registry reconciliation: [current registry](model-registry/README.md) mirro
 
 ### R129 — 2026-12-31 ICT
 [Partial history checkpoint](mobile-ai-super-app/prototypes/gte-event-partial-history-checkpoint-v1/README.md), actual host CI52929123528 passed, raw linked; [publisher watch](model-registry/r129-publisher-watch.json). No actual model/device/trading.
+
+### R130 — 2026-12-31 ICT
+[Interior checkpoint scope](mobile-ai-super-app/prototypes/gte-event-interior-checkpoint-scope-v1/README.md), host CI pending; [publisher watch](model-registry/r130-publisher-watch.json). No actual model/device/trading.
