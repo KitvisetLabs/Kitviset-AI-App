@@ -1,0 +1,46 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_THAI_MANIFEST_REVISION",
+  "rows": [
+    {
+      "case": "base",
+      "result": "thai-summary-v2"
+    },
+    {
+      "case": "stale",
+      "result": "revision-hold"
+    },
+    {
+      "case": "extra_permission",
+      "result": "permission-hold"
+    },
+    {
+      "case": "missing_permission",
+      "result": "permission-hold"
+    },
+    {
+      "case": "remote",
+      "result": "policy-hold"
+    },
+    {
+      "case": "unknown_rights",
+      "result": "policy-hold"
+    },
+    {
+      "case": "wrong_content",
+      "result": "manifest-hold"
+    },
+    {
+      "case": "duplicate",
+      "result": "identity-hold"
+    },
+    {
+      "case": "not_available",
+      "result": "local-unavailable"
+    }
+  ],
+  "expected_manifest_pin": "ed65286908ed92d6a017d8a32642885e8bba28f3930d5ae02bf924bb9a3fe788",
+  "network_requests": 0,
+  "native_devices": 0,
+  "model_inference": 0,
+  "actual_models": 0
+}

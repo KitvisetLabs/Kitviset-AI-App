@@ -1,0 +1,48 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_SYNTHETIC_RECEIPT_CHAIN",
+  "rows": [
+    {
+      "case": "baseline",
+      "result": "accepted"
+    },
+    {
+      "case": "duplicate",
+      "result": "duplicate"
+    },
+    {
+      "case": "replay",
+      "result": "duplicate"
+    },
+    {
+      "case": "gap",
+      "result": "sequence"
+    },
+    {
+      "case": "same_time",
+      "result": "timestamp"
+    },
+    {
+      "case": "wrong_prior",
+      "result": "predecessor"
+    },
+    {
+      "case": "changed_payload",
+      "result": "expected-pin"
+    },
+    {
+      "case": "not_toy",
+      "result": "scope"
+    },
+    {
+      "case": "schema",
+      "result": "schema"
+    }
+  ],
+  "expected_pin": "bcc6488e521dce9f975db072ac3b054cf1c2d10b0755488a0d8f00bf726a79d8",
+  "market_data_access": false,
+  "broker_connection": false,
+  "orders_submitted": 0,
+  "real_money": false,
+  "actual_model_runs": 0,
+  "native_devices": 0
+}
