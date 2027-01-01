@@ -1,0 +1,19 @@
+{
+  "source_commit": "50015b09b7ac263269883546d24221653c787fe8",
+  "source_run": 53165206542,
+  "source_job": 164634556381,
+  "workflow_blob": "1a6fc649eade0b607418c5abaa71a80b58779381",
+  "outputs": [
+    {
+      "source": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r257-next-anchor-lineage-v1/events.py",
+      "source_blob": "561e79f1ebb2a760e5532773d57e672fd0e83c0a",
+      "output": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r257-next-anchor-lineage-v1/validation-result.json"
+    },
+    {
+      "source": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r257-next-anchor-lineage-v1/events.py",
+      "source_blob": "bb309c182bd19199fe7777d3b3cb698c6be5171f",
+      "output": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r257-next-anchor-lineage-v1/validation-result.json"
+    }
+  ],
+  "scope": "actual hosted Python synthetic evidence, no real finance/device/model"
+}

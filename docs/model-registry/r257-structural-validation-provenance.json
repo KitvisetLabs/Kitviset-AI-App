@@ -1,0 +1,11 @@
+{
+  "source_commit": "50015b09b7ac263269883546d24221653c787fe8",
+  "source_run": 53165206615,
+  "source_job": 164634556771,
+  "conclusion": "success",
+  "raw_status": "log transport closed; no R257 current raw claimed",
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "prior_raw": "docs/model-registry/structural-validation-result-364-r256.json",
+  "prior_blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0",
+  "scope": "actual structural metadata only"
+}
