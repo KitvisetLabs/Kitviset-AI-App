@@ -1,0 +1,20 @@
+{
+  "source_commit": "61814e76a90126c9aa636baac8d66241da985e7e",
+  "scope": "actual scoped job stdout",
+  "source_run": 53130319486,
+  "jobs": [
+    {
+      "id": 164525116455,
+      "paths": [
+        "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r231-next-scope-chain-v1/validation-result.json",
+        "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r231-next-scope-chain-v1/validation-result.json"
+      ],
+      "sources": [
+        "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r231-next-scope-chain-v1/events.py",
+        "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r231-next-scope-chain-v1/events.py"
+      ]
+    }
+  ],
+  "broad_run": 53130319450,
+  "broader_success_asserted": true
+}

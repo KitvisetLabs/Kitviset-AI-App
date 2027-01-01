@@ -960,3 +960,5 @@ R230 actual scoped source 552c946de81105c1d03903533e475100178e83fd run5312940310
 
 ## R231 separate A/B queues (source first)
 A original EXP05 W81 or distinct Kit quant and local Thai controls; B special SCM bounded clipped corridors around coupled weight/direction paths, exact piecewise quadratic edge certificates and nested bounds. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: threshold corridor width for attaining independent rectangle endpoints.
+
+R231 actual scoped source 61814e76a90126c9aa636baac8d66241da985e7e run53130319486 job164525116455: quant79 cases/1 accept (epoch86/counter77/cap78); local Thai79/1 (revision82, versions74/3/72, consumed68). Broad host registry run53130319450 job164525116555 completed success actual364/16/2 and nine negatives, zero weights/native/inference. No funds or devices. Next independently pinned lineage.
