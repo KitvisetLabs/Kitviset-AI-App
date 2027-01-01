@@ -945,3 +945,5 @@ R227 actual scoped source 289e83f30d45ef2d5b00a49a4397375ca2fa977a run5312625819
 
 ## R228 separate A/B queues (source first)
 A original EXP05 W78 or distinct Kit quant and local Thai controls; B special SCM exact independent support functions under alternative weights and all objective signs. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: support certificates under intervals in weights and objective direction.
+
+R228 actual scoped source 5ae2ae8a7c59e7c66acf3f8587aa185efdbb7a95 run53127034039 job164514866537: quant76 cases/1 accept (epoch83/counter74/cap75); local Thai76/1 (revision79, versions71/3/69, consumed65). Broad host registry run53127034071 job164514866329 completed success actual364/16/2 and nine negatives, zero weights/native/inference. No funds or devices. Next independently pinned lineage.
