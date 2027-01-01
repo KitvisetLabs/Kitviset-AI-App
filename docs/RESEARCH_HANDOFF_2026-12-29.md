@@ -933,3 +933,5 @@ R225 broad host contracts run53123922494 job164505201263 completed success; exac
 
 ## R226 separate A/B queues (source first)
 A original EXP05 W76 or distinct Kit quant and local Thai controls; B special SCM fixed population score reporting-mass extrema, exact cap knots and dual prior endpoint containment. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: explicit joint frontier breakpoints and support certificates.
+
+R226 actual scoped source d968911106b41979d7191d7e79b692d3bc8c4be8 run53124956517 job164508409228: quant74 cases/1 accept (epoch81/counter72/cap73); local Thai74/1 (revision77, versions69/3/67, consumed63). Broad host registry run53124956314 job164508408540 completed success actual364/16/2 and nine negatives, zero weights/native/inference. No funds or devices. Next independently pinned scope.
