@@ -1079,3 +1079,5 @@ R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run5313994067
 - R257 supplemental registry source35ece8a18b497339b4f0751522f46fe08fa34ceb run53165529057 job164635568510 success, actual 364/16/2 metadata; raw reference docs/model-registry/structural-validation-result-364-r257.json. Original broad raw inaccessible, preserved.
 
 - R258 independent quant/mobile lineage scope; five publisher watch exact references only. Narrow registry from outset.
+
+- R258 actual narrow53166698787/164639259133 and broad53166698781/164639259579 success; separate registry actual53166698928/164639260174 success. [Evidence](r258-host-evidence-provenance.json); 106 cases each, one accepted. Registry 364 unchanged.
