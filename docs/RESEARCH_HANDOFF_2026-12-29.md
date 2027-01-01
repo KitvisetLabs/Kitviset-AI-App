@@ -842,3 +842,5 @@ R206 exact independent quant/mobile raw outputs. Provenance docs/r206-host-evide
 R207: A independent toy authority and Thai local mobile lineage scope controls. Actual results pending; no broker, funds, native device or inference.
 
 R207 exact independent quant/mobile raw outputs. Provenance docs/r207-host-evidence-provenance.json.
+
+R208: A independent toy authority and Thai local mobile scope ancestry controls. Actual results pending; no broker, funds, native device or inference.
