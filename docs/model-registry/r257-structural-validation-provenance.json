@@ -7,5 +7,11 @@
   "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
   "prior_raw": "docs/model-registry/structural-validation-result-364-r256.json",
   "prior_blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0",
-  "scope": "actual structural metadata only"
+  "scope": "actual structural metadata only",
+  "supplemental_source": "35ece8a18b497339b4f0751522f46fe08fa34ceb",
+  "supplemental_run": 53165529057,
+  "supplemental_job": 164635568510,
+  "supplemental_workflow_blob": "9719b03b4efef45fe0ec5e130411e26054b5ea64",
+  "supplemental_output": "docs/model-registry/structural-validation-result-364-r257.json",
+  "supplemental_status": "actual narrow registry evidence retrieved; original broad raw remains unavailable"
 }
