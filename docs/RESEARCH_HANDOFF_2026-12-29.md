@@ -1002,3 +1002,6 @@ R238 actual scoped source 032757705ddb9f1b5897357f919dd188d5bc1aba run5313783112
 A original EXP05 W89 or distinct Kit quant and local Thai controls; B special SCM balanced vs unbalanced membership on identical label move budget, exact fixed-denominator slice and threshold checks. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: bounded denominator intervals between fixed and unconstrained.
 
 R239 actual scoped source 8c3cc1a600c74c533116c2ea0efcdd6816964ac6 run53139311548 job164553202267: quant87 cases/1 accept (epoch94/counter85/cap86); local Thai87/1 (revision90, versions82/3/80, consumed76). Broad host registry run53139311569 job164553202383 completed success actual364/16/2 and nine negatives, zero weights/native/inference. No funds or devices. Next independently pinned lineage.
+
+## R240 separate A/B queues (source first)
+A original EXP05 W90 or distinct Kit quant and local Thai controls; B special SCM bounded denominator deviation at fixed total move cap, exact nested joint support and possible/robust cost bands. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: asymmetric denominator deviation bands and threshold sensitivity.
