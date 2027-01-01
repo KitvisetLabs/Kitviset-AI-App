@@ -488,3 +488,5 @@ R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run5313994067
 
 - R252 independent [quant](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r252-next-anchor-scope-v1/events.py) and [Thai mobile](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r252-next-anchor-scope-v1/events.py) synthetic anchor scope; no real money/device/network. CI success; 100 cases each, one accepted, no funds or devices.
 
+
+- R253 independent [quant](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r253-next-scope-chain-v1/events.py) and [Thai mobile](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r253-next-scope-chain-v1/events.py) synthetic scope chain; no real money/device/network. CI pending.
