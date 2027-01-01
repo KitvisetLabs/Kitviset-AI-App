@@ -1,0 +1,8 @@
+{
+  "source_commit": "d2f0c20b7277d684b4606c630870777fdfe8ebd7",
+  "source_run": 53143454140,
+  "source_job": 164566210987,
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "output": "docs/model-registry/structural-validation-result-364-r242.json",
+  "scope": "actual structural metadata only"
+}
