@@ -924,3 +924,5 @@ R224 broad host contracts run53123030948 job164502367828 completed success; exac
 
 ## R225 separate A/B queues (source first)
 A original EXP05 W75 or distinct Kit quant and local Thai controls; B special SCM fixed exact aggregate mass extrema, piecewise affine knots and witnesses. Synthetic ordinary controls only; no real device/person/sensing, physical effects, communication, supernatural proof, trading or model inference. Owner Kanutsanan Pongpanna. Next: threshold mass for independent population bounds.
+
+R225 actual scoped source 07ba695ff58e1e0b3b250628686286828db59194 run53123922486 job164505201043: quant73 cases/1 accept (epoch80/counter71/cap72); local Thai73/1 (revision76, versions68/3/66, consumed62). Broad registry run53123922494 pending. No funds, devices, inference. Next independently pinned ancestry scope.
