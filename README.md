@@ -341,3 +341,5 @@ R219 actual scoped: [Quant](research/quant-trading/prototypes/synthetic-recovery
 R220 actual scoped: [Quant](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r220-next-anchor-lineage-v1/validation-result.json) and [Thai mobile](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r220-next-anchor-lineage-v1/validation-result.json) 68 cases each, one accepts per lane.
 
 - R221: A independent toy authority and Thai local mobile lineage scope controls. Actual results pending; no broker,funds,native device or inference. [Quant](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r221-next-lineage-scope-v1/README.md) | [Mobile](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r221-next-lineage-scope-v1/README.md).
+
+R221 actual scoped: [Quant](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r221-next-lineage-scope-v1/validation-result.json) and [Thai mobile](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r221-next-lineage-scope-v1/validation-result.json) 69 cases each, one accepts per lane.
