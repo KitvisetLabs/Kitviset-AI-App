@@ -1033,3 +1033,5 @@ R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run5313994067
 - R246 actual narrow53150472076/164588284494 and broad53150471996/164588284349 success. [Evidence](r246-host-evidence-provenance.json); 94 cases each, one accepted. Registry 364 unchanged; actual structural archive docs/model-registry/structural-validation-result-364-r246.json.
 
 - R247 independent quant/mobile ancestry chain; five publisher watch exact references only.
+
+- R247 actual narrow53153586191/164598069916 and broad53153586163/164598069894 success. [Evidence](r247-host-evidence-provenance.json); 95 cases each, one accepted. Registry 364 unchanged; actual structural archive docs/model-registry/structural-validation-result-364-r247.json.

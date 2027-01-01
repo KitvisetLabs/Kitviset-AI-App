@@ -471,4 +471,5 @@ R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run5313994067
 - R246 independent [quant](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r246-next-scope-ancestry-v1/events.py) and [Thai mobile](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r246-next-scope-ancestry-v1/events.py) synthetic local scope ancestry; no real money/device/network. CI success; 94 cases each, one accepted, no funds or devices.
 
 
-- R247 independent [quant](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r247-next-ancestry-chain-v1/events.py) and [Thai mobile](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r247-next-ancestry-chain-v1/events.py) synthetic ancestry chain; no real money/device/network. CI pending.
+- R247 independent [quant](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r247-next-ancestry-chain-v1/events.py) and [Thai mobile](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r247-next-ancestry-chain-v1/events.py) synthetic ancestry chain; no real money/device/network. CI success; 95 cases each, one accepted, no funds or devices.
+
