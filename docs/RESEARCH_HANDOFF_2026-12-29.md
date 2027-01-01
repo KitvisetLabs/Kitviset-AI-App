@@ -1101,3 +1101,5 @@ R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run5313994067
 R263 original independent A quant/mobile 111 each; source d822010a00b1e4033ee3cfb853796deca4c4fcb5, scoped run 53172567811, registry run53172567816. Next: separately declared lineage and local state controls. No duplicate SCM credit.
 
 R264 original independent A quant/mobile 112 each; source 1f3ead23191c76e8665294c54c1a555bbdf5cfa4, scoped run 53173965310, registry run53173965307. Next independent lineage scope and local state. No duplicate SCM credit.
+
+R265 original independent A quant/mobile 113 each; source 7778165651be60470790189a96afe39652c1c36f, scoped run 53174998483, registry run53174998589. Next independent lineage chain. No duplicate SCM credit.
