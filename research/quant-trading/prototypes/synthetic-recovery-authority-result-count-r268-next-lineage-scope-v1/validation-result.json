@@ -1,0 +1,1055 @@
+{
+  "evidence_class": "ACTUAL_HOST_KIT_QUANT_R268_NEXT_LINEAGE_SCOPE",
+  "rows": [
+    {
+      "case": "valid",
+      "result": "accepted",
+      "epoch_after": 123,
+      "counter_after": 114,
+      "cap_after": 115,
+      "history_count": 2,
+      "state_unchanged": false
+    },
+    {
+      "case": "replay",
+      "result": "prior-hold",
+      "epoch_after": 123,
+      "counter_after": 114,
+      "cap_after": 115,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "self_authority",
+      "result": "authority-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "self_cap",
+      "result": "authority-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_lineage",
+      "result": "authority-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "expired",
+      "result": "authority-expiry-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "premature",
+      "result": "authority-expiry-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_scope",
+      "result": "authority-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_history",
+      "result": "authority-history-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_receipt",
+      "result": "authority-receipt-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_receipt_lineage",
+      "result": "receipt-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_state_scope",
+      "result": "state-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_authority_count",
+      "result": "authority-count-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "bool_authority_count",
+      "result": "authority-count-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_count_binding",
+      "result": "authority-count-binding-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_continuity",
+      "result": "authority-continuity-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_continuity_scope",
+      "result": "continuity-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_continuity_result",
+      "result": "continuity-result-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_result_scope",
+      "result": "result-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_result_count_scope",
+      "result": "result-count-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "bool_result_count_scope",
+      "result": "result-count-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_result_count",
+      "result": "result-count-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_count_lineage",
+      "result": "result-count-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_result_expected",
+      "result": "result-expected-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_expected_lineage",
+      "result": "expected-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_expected_scope",
+      "result": "expected-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_expected_ancestry",
+      "result": "expected-ancestry-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_ancestry_scope",
+      "result": "ancestry-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_ancestry_chain",
+      "result": "ancestry-chain-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_chain_scope",
+      "result": "chain-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_chain_lineage",
+      "result": "chain-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_lineage_scope",
+      "result": "lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_lineage_ancestry",
+      "result": "lineage-ancestry-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_ancestry_declaration",
+      "result": "ancestry-declaration-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_declaration_scope",
+      "result": "declaration-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_declaration_lineage",
+      "result": "declaration-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_declaration_anchor",
+      "result": "declaration-anchor-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_anchor_scope",
+      "result": "anchor-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_anchor_lineage",
+      "result": "anchor-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_anchor_lineage_scope",
+      "result": "anchor-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_anchor_ancestry",
+      "result": "anchor-ancestry-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_anchor_ancestry_scope",
+      "result": "anchor-ancestry-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_anchor_ancestry_lineage",
+      "result": "anchor-ancestry-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_ancestry_lineage_scope",
+      "result": "ancestry-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_next_ancestry_chain",
+      "result": "next-ancestry-chain-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_next_ancestry_scope",
+      "result": "next-ancestry-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_next_ancestry_scope_lineage",
+      "result": "next-ancestry-scope-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_next_lineage_declaration",
+      "result": "next-lineage-declaration-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_next_declaration_scope",
+      "result": "next-declaration-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_next_declaration_lineage",
+      "result": "next-declaration-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_next_lineage_scope",
+      "result": "next-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_next_scope_ancestry",
+      "result": "next-scope-ancestry-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_next_ancestry_declaration",
+      "result": "next-ancestry-declaration-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r210_declaration_scope",
+      "result": "r210-declaration-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r211_scope_lineage",
+      "result": "r211-scope-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r212_lineage_anchor",
+      "result": "r212-lineage-anchor-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r213_anchor_scope",
+      "result": "r213-anchor-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r214_anchor_lineage",
+      "result": "r214-anchor-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r215_lineage_scope",
+      "result": "r215-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r216_scope_chain",
+      "result": "r216-scope-chain-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r217_chain_lineage",
+      "result": "r217-chain-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r218_lineage_scope",
+      "result": "r218-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r219_scope_anchor",
+      "result": "r219-scope-anchor-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r220_anchor_lineage",
+      "result": "r220-anchor-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r221_lineage_scope",
+      "result": "r221-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r222_scope_declaration",
+      "result": "r222-scope-declaration-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r223_declaration_lineage",
+      "result": "r223-declaration-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r224_lineage_scope",
+      "result": "r224-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r225_scope_ancestry",
+      "result": "r225-scope-ancestry-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r226_ancestry_declaration",
+      "result": "r226-ancestry-declaration-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r227_declaration_scope",
+      "result": "r227-declaration-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r228_scope_lineage",
+      "result": "r228-scope-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r229_lineage_anchor",
+      "result": "r229-lineage-anchor-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r230_anchor_scope",
+      "result": "r230-anchor-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r231_scope_chain",
+      "result": "r231-scope-chain-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r232_chain_lineage",
+      "result": "r232-chain-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r233_lineage_scope",
+      "result": "r233-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r234_scope_anchor",
+      "result": "r234-scope-anchor-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r235_anchor_lineage",
+      "result": "r235-anchor-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r236_lineage_anchor",
+      "result": "r236-lineage-anchor-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r237_anchor_scope",
+      "result": "r237-anchor-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r238_scope_lineage",
+      "result": "r238-scope-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r239_lineage_scope",
+      "result": "r239-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r240_scope_anchor",
+      "result": "r240-scope-anchor-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r241_anchor_lineage",
+      "result": "r241-anchor-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r242_lineage_scope",
+      "result": "r242-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r243_scope_chain",
+      "result": "r243-scope-chain-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r244_chain_lineage",
+      "result": "r244-chain-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r245_lineage_scope",
+      "result": "r245-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r246_scope_ancestry",
+      "result": "r246-scope-ancestry-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r247_ancestry_chain",
+      "result": "r247-ancestry-chain-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r248_chain_scope",
+      "result": "r248-chain-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r249_scope_lineage",
+      "result": "r249-scope-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r250_lineage_scope",
+      "result": "r250-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r251_scope_anchor",
+      "result": "r251-scope-anchor-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r252_anchor_scope",
+      "result": "r252-anchor-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r253_scope_chain",
+      "result": "r253-scope-chain-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r254_chain_lineage",
+      "result": "r254-chain-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r255_lineage_scope",
+      "result": "r255-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r256_scope_anchor",
+      "result": "r256-scope-anchor-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r257_anchor_lineage",
+      "result": "r257-anchor-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r258_lineage_scope",
+      "result": "r258-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r259_scope_chain",
+      "result": "r259-scope-chain-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r260_chain_scope",
+      "result": "r260-chain-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r261_scope_lineage",
+      "result": "r261-scope-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r262_lineage_scope",
+      "result": "r262-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r263_scope_anchor",
+      "result": "r263-scope-anchor-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r264_anchor_lineage",
+      "result": "r264-anchor-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r265_lineage_scope",
+      "result": "r265-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r266_scope_chain",
+      "result": "r266-scope-chain-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r267_chain_lineage",
+      "result": "r267-chain-lineage-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrong_r268_lineage_scope",
+      "result": "r268-lineage-scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "wrap",
+      "result": "counter-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "history",
+      "result": "history-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "scope",
+      "result": "scope-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    },
+    {
+      "case": "stale_epoch",
+      "result": "epoch-hold",
+      "epoch_after": 122,
+      "counter_after": 113,
+      "cap_after": 114,
+      "history_count": 2,
+      "state_unchanged": true
+    }
+  ],
+  "market_data_access": false,
+  "broker_connection": false,
+  "orders_submitted": 0,
+  "real_money": false,
+  "actual_model_runs": 0,
+  "native_devices": 0
+}

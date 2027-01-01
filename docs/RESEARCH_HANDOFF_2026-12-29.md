@@ -1107,3 +1107,5 @@ R265 original independent A quant/mobile 113 each; source 7778165651be6047079018
 R266 original independent A quant/mobile114 each; source 9c67b6e7c170fbe1c425193d8c3439fb75d183b0, scoped run53176161135, registry run53176161152. Next independent chain lineage. No duplicate SCM credit.
 
 R267 original independent A quant/mobile115 each; source cf24fe3d89d6009d27b20209ed62ae0f1cc42a2b, scoped run53177513597, registry run53177513463. Next independent lineage scope. No duplicate SCM credit.
+
+R268 original independent A quant/mobile116 each; source 1d2b30192346609863308446c84f07f13f68e479, scoped run53178535251, registry run53178535211. Next independent scope ancestry. No duplicate SCM credit.
