@@ -595,3 +595,6 @@ R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run5313994067
 
 ### R287 independent A scopes
 - Quant 135 cases and Thai mobile 135 cases, one accepted each; hosted exact source and raw evidence in `docs/r287-host-evidence-provenance.json`. No actual money, orders, devices or inference. Five model catalogs checked, four exact references match; Alibaba detail held. Registry narrow validates 364/16/2 with nine adverse rejections.
+
+### R288 independent A scopes
+- Quant 136 cases and Thai mobile 136 cases, one accepted each; hosted exact source and raw evidence in `docs/r288-host-evidence-provenance.json`. No actual money, orders, devices or inference. Five model catalogs checked, four exact references match; Alibaba detail held. Registry narrow validates 364/16/2 with nine adverse rejections.
