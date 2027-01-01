@@ -856,3 +856,5 @@ R210: A independent toy authority and Thai local mobile declaration scope contro
 R210 exact independent quant/mobile raw outputs. Provenance docs/r210-host-evidence-provenance.json.
 
 R211: A independent toy authority and Thai local mobile scope lineage controls. Actual results pending; no broker,funds,native device or inference.
+
+R211 exact independent quant/mobile raw outputs. Provenance docs/r211-host-evidence-provenance.json.
