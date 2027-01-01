@@ -1035,3 +1035,5 @@ R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run5313994067
 - R247 independent quant/mobile ancestry chain; five publisher watch exact references only.
 
 - R247 actual narrow53153586191/164598069916 and broad53153586163/164598069894 success. [Evidence](r247-host-evidence-provenance.json); 95 cases each, one accepted. Registry 364 unchanged; actual structural archive docs/model-registry/structural-validation-result-364-r247.json.
+
+- R248 independent quant/mobile chain scope; five publisher watch exact references only.
