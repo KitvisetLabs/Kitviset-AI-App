@@ -432,3 +432,6 @@ R235 actual scoped source 66fb1f0702069ab3597077615549c0eeefb53992 run5313458650
 A original EXP05 W86 or distinct Kit quant and local Thai controls; B special SCM inverse minimum cohort floor budget thresholds and deterministic tie rules. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: partial membership/cohort definitions and robust threshold bands.
 
 R236 actual scoped source e4a38bd0f1d4fa683ea395dca9c1036ac42ca66b run53135945962 job164542686956: quant84 cases/1 accept (epoch91/counter82/cap83); local Thai84/1 (revision87, versions79/3/77, consumed73). Broad host registry run53135946286 job164542687865 completed success actual364/16/2 and nine negatives, zero weights/native/inference. No funds or devices. Next independently pinned lineage.
+
+## R237 separate A/B queues (source first)
+A original EXP05 W87 or distinct Kit quant and local Thai controls; B special SCM bounded unknown width-cohort labels via balanced swaps and exact possible/robust inverse floor cost. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: unequal cohort sizes or unbalanced missing assignments.
