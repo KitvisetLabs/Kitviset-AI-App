@@ -1089,3 +1089,5 @@ R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run5313994067
 - R260 independent quant/mobile chain scope; five publisher watch exact references only. Narrow registry from outset.
 
 - R260 actual narrow53168825482/164645988454 and broad53168825446/164645988818 success; separate registry actual53168825488/164645988493 success. [Evidence](r260-host-evidence-provenance.json); 108 cases each, one accepted. Registry 364 unchanged.
+
+- R261 independent quant/mobile scope lineage; five publisher watch exact references only. Narrow registry from outset.
