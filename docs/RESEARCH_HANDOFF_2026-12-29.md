@@ -952,3 +952,6 @@ R228 actual scoped source 5ae2ae8a7c59e7c66acf3f8587aa185efdbb7a95 run5312703403
 A original EXP05 W79 or distinct Kit quant and local Thai controls; B special SCM exact support intervals under independent weight and direction uncertainty, interior direction knots. Synthetic only; no real device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: constrained nonrectangular joint weight/direction domains.
 
 R229 actual scoped source 5b8ad84e751050a6866c1026dc680522c8313727 run53128046055 job164518026856: quant77 cases/1 accept (epoch84/counter75/cap76); local Thai77/1 (revision80, versions72/3/70, consumed66). Broad host registry run53128046074 job164518026700 completed success actual364/16/2 and nine negatives, zero weights/native/inference. No funds or devices. Next independently pinned lineage.
+
+## R230 separate A/B queues (source first)
+A original EXP05 W80 or distinct Kit quant and local Thai controls; B special SCM coupled weight/direction paths, exact quadratic stationary certificates and prior independent rectangle containment. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: piecewise coupled bands and interior extrema sensitivity.
