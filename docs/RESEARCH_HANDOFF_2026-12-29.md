@@ -890,3 +890,5 @@ R218 exact independent quant/mobile raw outputs. Provenance docs/r218-host-evide
 R219: A independent toy authority and Thai local mobile scope anchor controls. Actual results pending; no broker,funds,native device or inference.
 
 R219 exact independent quant/mobile raw outputs. Provenance docs/r219-host-evidence-provenance.json.
+
+R220: A independent toy authority and Thai local mobile anchor lineage controls. Actual results pending; no broker,funds,native device or inference.
