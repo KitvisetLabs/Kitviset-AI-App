@@ -1,0 +1,21 @@
+{
+  "round": 218,
+  "source_commit": "0e451fbddc0777ff95f571e81d16bc742adb608c",
+  "scope": "exact scoped same-source host output packets, independent lanes",
+  "run": 53116510388,
+  "jobs": [
+    {
+      "id": 164481893922,
+      "name": "host",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "broad_run": 53116510394,
+  "broad_status": "not asserted",
+  "artifacts": [
+    "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r218-next-lineage-scope-v1/validation-result.json",
+    "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r218-next-lineage-scope-v1/validation-result.json"
+  ],
+  "owner": "Kanutsanan Pongpanna"
+}
