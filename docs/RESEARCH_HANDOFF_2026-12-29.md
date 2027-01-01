@@ -1099,3 +1099,5 @@ R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run5313994067
 - R262 actual narrow53171253518/164653672520 and broad53171253470/164653672145 success; separate registry actual53171253526/164653672492 success. [Evidence](r262-host-evidence-provenance.json); 110 cases each, one accepted. Registry 364 unchanged.
 
 R263 original independent A quant/mobile 111 each; source d822010a00b1e4033ee3cfb853796deca4c4fcb5, scoped run 53172567811, registry run53172567816. Next: separately declared lineage and local state controls. No duplicate SCM credit.
+
+R264 original independent A quant/mobile 112 each; source 1f3ead23191c76e8665294c54c1a555bbdf5cfa4, scoped run 53173965310, registry run53173965307. Next independent lineage scope and local state. No duplicate SCM credit.
