@@ -350,3 +350,6 @@ A original EXP05 W72 or Kit separate quant/mobile as applicable; B special SCM o
 R222 actual scoped source 05844e9f63498f4668e0eb5888a3966887f37239 run53120840468 job164495508051: quant 70 cases/1 accept (epoch77/counter68/cap69); local Thai 70/1 (revision73, versions65/3/63, consumed59). Broad registry run53120840512 pending. No funds, devices, models or inference. Next independently pinned scope lineage.
 
 R222 broad host contracts run53120840512 job164495508128 completed success; exact model registry structural stdout archived for 364/16/2, no weights or inference.
+
+## R223 separate A/B queues (source first)
+A original EXP05 W73 or distinct Kit quant and local Thai controls as applicable; B special SCM independent exact 4D vertices in population and reporting masses cross-check projected bounds. Synthetic ordinary controls only, no real device/person/sensing, physical effects, communication, supernatural proof, trading or model inference. Owner Kanutsanan Pongpanna. Next: interior rational witnesses and sensitivity near mass-strip boundaries.
