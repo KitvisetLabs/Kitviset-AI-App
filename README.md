@@ -1,3 +1,5 @@
+> **สำรวมกาย วาจา ใจ ลมหายใจ และเสรีภาพ / Research ethics extension:** [local charter](docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md) · [owner canonical extension](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6ec8b03a1b4c277658fea4e40bb7bc42df782090/research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md). Voluntary natural breath, bodily/speech/mental restraint, autonomy, non-harm and dignity; no supernatural reward, retaliation or ranking.
+
 > **หลักบารมี ความสำรวมและสันติภาพ / Research ethics:** [local methodological charter](docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md) · [owner canonical proposal](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c836823e9d6772368793f6f49d9f98dc301a221c/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md). Non-harm, humility, dignity and honest evidence are priority; no supernatural retaliation, ranking of persons, or inferred authority.
 
 # Kitviset-AI-App
@@ -373,3 +375,6 @@ A original EXP05 W75 or distinct Kit quant and local Thai controls; B special SC
 R225 actual scoped source 07ba695ff58e1e0b3b250628686286828db59194 run53123922486 job164505201043: quant73 cases/1 accept (epoch80/counter71/cap72); local Thai73/1 (revision76, versions68/3/66, consumed62). Broad registry run53123922494 pending. No funds, devices, inference. Next independently pinned ancestry scope.
 
 R225 broad host contracts run53123922494 job164505201263 completed success; exact model registry structural stdout archived for 364/16/2, no weights or inference.
+
+## R226 separate A/B queues (source first)
+A original EXP05 W76 or distinct Kit quant and local Thai controls; B special SCM fixed population score reporting-mass extrema, exact cap knots and dual prior endpoint containment. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: explicit joint frontier breakpoints and support certificates.
