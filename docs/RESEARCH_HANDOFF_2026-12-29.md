@@ -995,3 +995,5 @@ R237 actual scoped source 4a4b6f56d5326f4d39f860265f762444dbeb5b55 run5313676838
 
 ## R238 separate A/B queues (source first)
 A original EXP05 W88 or distinct Kit quant and local Thai controls; B special SCM bounded unbalanced cohort label moves, jointly unknown denominators and covered counts, exact possible/robust floor costs. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: compare balanced and unbalanced radius budget including distinct denominator assumptions.
+
+R238 actual scoped source 032757705ddb9f1b5897357f919dd188d5bc1aba run53137831126 job164548597022: quant86 cases/1 accept (epoch93/counter84/cap85); local Thai86/1 (revision89, versions81/3/79, consumed75). Broad host registry run53137831176 job164548598663 completed success actual364/16/2 and nine negatives, zero weights/native/inference. No funds or devices. Next independently pinned lineage.
