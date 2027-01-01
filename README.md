@@ -420,3 +420,5 @@ R233 actual scoped source e90e1da1121cdc82c7640c14360e10d7d0be4eef run5313268709
 
 ## R234 separate A/B queues (source first)
 A original EXP05 W84 or distinct Kit quant and local Thai controls; B special SCM shared corridor budgets and unequal lower/upper costs, exact maximum covered synthetic profiles. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: weighted or minimum cohort coverage with shared budget.
+
+R234 actual scoped source 5fd7698863cd2bb63090ab3bcf3533c9cc5e0ca9 run53133522305 job164535134677: quant82 cases/1 accept (epoch89/counter80/cap81); local Thai82/1 (revision85, versions77/3/75, consumed71). Broad host registry run53133522365 job164535135142 completed success actual364/16/2 and nine negatives, zero weights/native/inference. No funds or devices. Next independently pinned lineage.
