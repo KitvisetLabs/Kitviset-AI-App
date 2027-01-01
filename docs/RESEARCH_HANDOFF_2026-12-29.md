@@ -970,3 +970,5 @@ R232 actual scoped source 4b3e45f9e729a120494ccadf3a7a2127b93069ba run5313128316
 
 ## R233 separate A/B queues (source first)
 A original EXP05 W83 or distinct Kit quant and local Thai controls; B special SCM exact asymmetric lower/upper corridor Pareto widths for rectangle endpoint attainment, preserving symmetric threshold consistency. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: unequal lower/upper expansion cost or shared width across cases.
+
+R233 actual scoped source e90e1da1121cdc82c7640c14360e10d7d0be4eef run53132687090 job164532553117: quant81 cases/1 accept (epoch88/counter79/cap80); local Thai81/1 (revision84, versions76/3/74, consumed70). Broad host registry run53132687130 job164532553127 completed success actual364/16/2 and nine negatives, zero weights/native/inference. No funds or devices. Next independently pinned lineage.
