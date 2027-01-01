@@ -719,3 +719,5 @@ R240: [publisher watch](r240-publisher-watch.json), all five catalogues reached,
 - [R254 official publisher watch](r254-publisher-watch.json), unchanged registry; Alibaba API held.
 
 - [R255 official publisher watch](r255-publisher-watch.json), unchanged registry; Alibaba API held.
+
+- [R256 official publisher watch](r256-publisher-watch.json), unchanged registry; Alibaba API held.
