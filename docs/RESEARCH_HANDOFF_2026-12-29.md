@@ -1015,3 +1015,5 @@ R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run5313994067
 - R242 independent quant/mobile lineage scope; five publisher watch exact references only. Next independently declared chain scope.
 
 - R242 actual narrow53143454121/164566210450 and broad53143454140/164566210987 success. [Evidence](r242-host-evidence-provenance.json); 90 cases each, one accepted. Registry 364 unchanged; actual structural archive docs/model-registry/structural-validation-result-364-r242.json.
+
+- R243 independent quant/mobile scope chain; five publisher watch exact references only. Next independently declared chain lineage.
