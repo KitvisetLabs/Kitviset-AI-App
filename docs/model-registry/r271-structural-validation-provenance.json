@@ -1,0 +1,9 @@
+{
+  "source": "97b1736ceb59803c43912da183e1274256931f9f",
+  "run": 53182218919,
+  "job": 164688319644,
+  "conclusion": "success",
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "broad_run": 53182218903,
+  "broad_status": "not asserted at retrieval"
+}
