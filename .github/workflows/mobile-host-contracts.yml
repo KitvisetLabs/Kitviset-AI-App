@@ -448,6 +448,10 @@ jobs:
         run: |
           python research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r208-next-scope-ancestry-v1/events.py
           python docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r208-next-scope-ancestry-v1/events.py
+      - name: R209 independent ancestry declaration controls
+        run: |
+          python research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r209-next-ancestry-declaration-v1/events.py
+          python docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r209-next-ancestry-declaration-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
