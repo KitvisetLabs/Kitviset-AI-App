@@ -712,6 +712,10 @@ jobs:
         run: python research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r274-next-lineage-scope-v1/events.py
       - name: R274 independent local Thai
         run: python docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r274-next-lineage-scope-v1/events.py
+      - name: R275 original quant
+        run: python research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r275-next-scope-anchor-v1/events.py
+      - name: R275 independent local Thai
+        run: python docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r275-next-scope-anchor-v1/events.py
       - name: Confirm repository files were not changed
         shell: bash
         run: |
