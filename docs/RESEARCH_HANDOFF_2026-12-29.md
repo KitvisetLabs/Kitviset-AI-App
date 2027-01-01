@@ -942,3 +942,6 @@ R226 actual scoped source d968911106b41979d7191d7e79b692d3bc8c4be8 run5312495651
 A original EXP05 W77 or distinct Kit quant and local Thai controls; B special SCM exact joint score/mass frontier by weighted Minkowski projection, prior fixed mass and score controls independently reconciled. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: exact support functions and changes under alternative weights.
 
 R227 actual scoped source 289e83f30d45ef2d5b00a49a4397375ca2fa977a run53126258191 job164512452238: quant75 cases/1 accept (epoch82/counter73/cap74); local Thai75/1 (revision78, versions70/3/68, consumed64). Broad host registry run53126258248 job164512452517 completed success actual364/16/2 and nine negatives, zero weights/native/inference. No funds or devices. Next independently pinned lineage.
+
+## R228 separate A/B queues (source first)
+A original EXP05 W78 or distinct Kit quant and local Thai controls; B special SCM exact independent support functions under alternative weights and all objective signs. Synthetic only; no actual device/person/sensing, physical effects, communication, supernatural proof, trading or inference. Owner Kanutsanan Pongpanna. Next: support certificates under intervals in weights and objective direction.
