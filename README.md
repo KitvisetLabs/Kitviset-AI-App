@@ -348,3 +348,5 @@ R221 actual scoped: [Quant](research/quant-trading/prototypes/synthetic-recovery
 A original EXP05 W72 or Kit separate quant/mobile as applicable; B special SCM only in UQ. New scope declaration controls; SCM continuous exact population polygon with feasible mass witnesses. Synthetic only, no device, people, physical effects, sensing, communications, supernatural proof, live assets/trades or model inference. See round host archives once actual CI completes. Owner: Kanutsanan Pongpanna. Next: independent analytic bound comparison and distinct source scopes.
 
 R222 actual scoped source 05844e9f63498f4668e0eb5888a3966887f37239 run53120840468 job164495508051: quant 70 cases/1 accept (epoch77/counter68/cap69); local Thai 70/1 (revision73, versions65/3/63, consumed59). Broad registry run53120840512 pending. No funds, devices, models or inference. Next independently pinned scope lineage.
+
+R222 broad host contracts run53120840512 job164495508128 completed success; exact model registry structural stdout archived for 364/16/2, no weights or inference.
