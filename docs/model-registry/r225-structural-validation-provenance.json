@@ -1,0 +1,9 @@
+{
+  "source_commit": "07ba695ff58e1e0b3b250628686286828db59194",
+  "source_run": 53123922494,
+  "job": 164505201263,
+  "conclusion": "success",
+  "path": "docs/model-registry/structural-validation-result-364-r225.json",
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "scope": "actual host registry structure stdout; no weights, inference, native or rights expansion"
+}
