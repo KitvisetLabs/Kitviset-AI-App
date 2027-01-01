@@ -1065,3 +1065,5 @@ R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run5313994067
 - R254 actual narrow53161581000/164623130391 and broad53161580978/164623130289 success. [Evidence](r254-host-evidence-provenance.json); 102 cases each, one accepted. Registry 364 unchanged; actual structural archive docs/model-registry/structural-validation-result-364-r254.json.
 
 - R255 independent quant/mobile lineage scope; five publisher watch exact references only.
+
+- R255 actual narrow53163056668/164627771294 and broad53163056527/164627771449 success. [Evidence](r255-host-evidence-provenance.json); 103 cases each, one accepted. Registry 364 unchanged; actual structural archive docs/model-registry/structural-validation-result-364-r255.json.
