@@ -878,3 +878,5 @@ R215 exact independent quant/mobile raw outputs. Provenance docs/r215-host-evide
 R216: A independent toy authority and Thai local mobile scope chain controls. Actual results pending; no broker,funds,native device or inference.
 
 R216 exact independent quant/mobile raw outputs. Provenance docs/r216-host-evidence-provenance.json.
+
+R217: A independent toy authority and Thai local mobile chain lineage controls. Actual results pending; no broker,funds,native device or inference.
