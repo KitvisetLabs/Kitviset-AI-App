@@ -852,3 +852,5 @@ R209: A independent toy authority and Thai local mobile ancestry declaration con
 R209 exact independent quant/mobile raw outputs. Provenance docs/r209-host-evidence-provenance.json.
 
 R210: A independent toy authority and Thai local mobile declaration scope controls. Actual results pending; no broker, funds, native device or inference.
+
+R210 exact independent quant/mobile raw outputs. Provenance docs/r210-host-evidence-provenance.json.
