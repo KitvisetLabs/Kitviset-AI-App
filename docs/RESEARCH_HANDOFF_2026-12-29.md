@@ -910,3 +910,5 @@ R222 broad host contracts run53120840512 job164495508128 completed success; exac
 A original EXP05 W73 or distinct Kit quant and local Thai controls as applicable; B special SCM independent exact 4D vertices in population and reporting masses cross-check projected bounds. Synthetic ordinary controls only, no real device/person/sensing, physical effects, communication, supernatural proof, trading or model inference. Owner Kanutsanan Pongpanna. Next: interior rational witnesses and sensitivity near mass-strip boundaries.
 
 R223 actual scoped source f51f602737456039679efb118930be3041d4c574 run53121842484 job164498664073: quant71 cases/1 accept (epoch78/counter69/cap70); local Thai71/1 (revision74, versions66/3/64, consumed60). Broad registry run53121842480 pending. No funds, devices, inference. Next independently pinned ancestry scope.
+
+R223 broad host contracts run53121842480 job164498664070 completed success; exact model registry structural stdout archived for 364/16/2, no weights or inference.
