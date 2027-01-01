@@ -898,3 +898,6 @@ R220 exact independent quant/mobile raw outputs. Provenance docs/r220-host-evide
 R221: A independent toy authority and Thai local mobile lineage scope controls. Actual results pending; no broker,funds,native device or inference.
 
 R221 exact independent quant/mobile raw outputs. Provenance docs/r221-host-evidence-provenance.json.
+
+## R222 (separate A/B queues; source first)
+A original EXP05 W72 or Kit separate quant/mobile as applicable; B special SCM only in UQ. New scope declaration controls; SCM continuous exact population polygon with feasible mass witnesses. Synthetic only, no device, people, physical effects, sensing, communications, supernatural proof, live assets/trades or model inference. See round host archives once actual CI completes. Owner: Kanutsanan Pongpanna. Next: independent analytic bound comparison and distinct source scopes.
