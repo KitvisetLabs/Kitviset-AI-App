@@ -1,3 +1,5 @@
+> **หลักบารมี ความสำรวมและสันติภาพ / Research ethics:** [local methodological charter](docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md) · [owner canonical proposal](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c836823e9d6772368793f6f49d9f98dc301a221c/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md). Non-harm, humility, dignity and honest evidence are priority; no supernatural retaliation, ranking of persons, or inferred authority.
+
 # Kitviset-AI-App
 Python Qaunt Trading + AI(LLM) Live Research 
 
@@ -364,3 +366,6 @@ A original EXP05 W74 or distinct Kit quant and local Thai controls as applicable
 R224 actual scoped source 83b128d43709b532881eaa744ac6710b8f522b06 run53123030872 job164502367178: quant72 cases/1 accept (epoch79/counter70/cap71); local Thai72/1 (revision75, versions67/3/65, consumed61). Broad registry run53123030948 pending. No funds, devices, inference. Next independently pinned ancestry scope.
 
 R224 broad host contracts run53123030948 job164502367828 completed success; exact model registry structural stdout archived for 364/16/2, no weights or inference.
+
+## R225 separate A/B queues (source first)
+A original EXP05 W75 or distinct Kit quant and local Thai controls; B special SCM fixed exact aggregate mass extrema, piecewise affine knots and witnesses. Synthetic ordinary controls only; no real device/person/sensing, physical effects, communication, supernatural proof, trading or model inference. Owner Kanutsanan Pongpanna. Next: threshold mass for independent population bounds.
