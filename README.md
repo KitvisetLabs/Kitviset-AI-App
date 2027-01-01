@@ -357,3 +357,6 @@ A original EXP05 W73 or distinct Kit quant and local Thai controls as applicable
 R223 actual scoped source f51f602737456039679efb118930be3041d4c574 run53121842484 job164498664073: quant71 cases/1 accept (epoch78/counter69/cap70); local Thai71/1 (revision74, versions66/3/64, consumed60). Broad registry run53121842480 pending. No funds, devices, inference. Next independently pinned ancestry scope.
 
 R223 broad host contracts run53121842480 job164498664070 completed success; exact model registry structural stdout archived for 364/16/2, no weights or inference.
+
+## R224 separate A/B queues (source first)
+A original EXP05 W74 or distinct Kit quant and local Thai controls as applicable; B special SCM independent exact aggregate mass strip boundaries and interior witnesses. Synthetic ordinary controls only; no real device/person/sensing, physical effects, communication, supernatural proof, trading or model inference. Owner Kanutsanan Pongpanna. Next: feasible population extrema as a function of fixed aggregate mass.
