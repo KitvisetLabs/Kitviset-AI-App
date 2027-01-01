@@ -1,0 +1,12 @@
+{
+  "source_commit": "281c198f8f77a37fa3ea42a408972f23bf1f0607",
+  "source_run": 53167716971,
+  "source_job": 164642455186,
+  "workflow_blob": "ac0c0909ac06f94bcb2ebb93dc240f2e84ce8dc9",
+  "broad_source_run": 53167717041,
+  "broad_source_job": 164642455447,
+  "broad_conclusion": "success",
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "output": "docs/model-registry/structural-validation-result-364-r259.json",
+  "scope": "actual narrow structural metadata only; broad log not claimed"
+}

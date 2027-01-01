@@ -1083,3 +1083,5 @@ R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run5313994067
 - R258 actual narrow53166698787/164639259133 and broad53166698781/164639259579 success; separate registry actual53166698928/164639260174 success. [Evidence](r258-host-evidence-provenance.json); 106 cases each, one accepted. Registry 364 unchanged.
 
 - R259 independent quant/mobile scope chain; five publisher watch exact references only. Narrow registry from outset.
+
+- R259 actual narrow53167716976/164642455176 and broad53167717041/164642455447 success; separate registry actual53167716971/164642455186 success. [Evidence](r259-host-evidence-provenance.json); 107 cases each, one accepted. Registry 364 unchanged.
