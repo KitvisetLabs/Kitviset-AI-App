@@ -1,0 +1,10 @@
+{
+  "round": 213,
+  "source_commit": "bf697fe6423068ac69a07b324bc1749f613cd063",
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "validator_blob": "d0dee484e8595aef4d1999249dd6dcc0027850f2",
+  "workflow_run": 53111417096,
+  "job": 164466001342,
+  "conclusion": "success",
+  "scope": "unique actual registry structure packet from current broad host job"
+}

@@ -864,3 +864,5 @@ R212: A independent toy authority and Thai local mobile lineage anchor controls.
 R212 exact independent quant/mobile raw outputs. Provenance docs/r212-host-evidence-provenance.json.
 
 R213: A independent toy authority and Thai local mobile anchor scope controls. Actual results pending; no broker,funds,native device or inference.
+
+R213 exact independent quant/mobile raw outputs. Provenance docs/r213-host-evidence-provenance.json.
