@@ -1009,3 +1009,5 @@ A original EXP05 W90 or distinct Kit quant and local Thai controls; B special SC
 R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run53139940679 job164555171759: quant88 cases/1 accept (epoch95/counter86/cap87); local Thai88/1 (revision91, versions83/3/81, consumed77). Broad host registry run53139940707 job164555171987 completed success actual364/16/2 and nine negatives, zero weights/native/inference. No funds or devices. Next independently pinned lineage.
 
 - R241 independent quant/mobile anchor lineage; five publisher watch exact references only. Next independently declared directional scope.
+
+- R241 actual narrow53141028803/164558587107 and broad53141028908/164558587407 success. [Evidence](r241-host-evidence-provenance.json); 89 cases each, one accepted. Registry 364 unchanged; actual structural archive docs/model-registry/structural-validation-result-364-r241.json.

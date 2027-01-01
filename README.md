@@ -453,4 +453,5 @@ A original EXP05 W90 or distinct Kit quant and local Thai controls; B special SC
 
 R240 actual scoped source e3fb783e36a6ef83cd9c04010f1cbb93fee867f0 run53139940679 job164555171759: quant88 cases/1 accept (epoch95/counter86/cap87); local Thai88/1 (revision91, versions83/3/81, consumed77). Broad host registry run53139940707 job164555171987 completed success actual364/16/2 and nine negatives, zero weights/native/inference. No funds or devices. Next independently pinned lineage.
 
-- R241 independent [quant](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r241-next-anchor-lineage-v1/events.py) and [Thai mobile](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r241-next-anchor-lineage-v1/events.py) synthetic local anchor lineage; no real money/device/network. CI pending.
+- R241 independent [quant](research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r241-next-anchor-lineage-v1/events.py) and [Thai mobile](docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r241-next-anchor-lineage-v1/events.py) synthetic local anchor lineage; no real money/device/network. CI success; 89 cases each, one accepted, no funds or devices.
+
