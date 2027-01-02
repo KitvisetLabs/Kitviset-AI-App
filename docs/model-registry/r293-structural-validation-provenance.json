@@ -1,0 +1,17 @@
+{
+  "round": 293,
+  "source_commit": "11a9a4cfda2e746a020e550211eb4fffc8d89d96",
+  "run": 53266553233,
+  "job": 164957241260,
+  "scoped_status": "success",
+  "source_paths": [
+    "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r293-next-scope-anchor-v1/events.py",
+    "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r293-next-scope-anchor-v1/events.py"
+  ],
+  "evidence": "actual narrow registry metadata validation only",
+  "broad_run": 53266553193,
+  "broad_status": "in_progress",
+  "registry_run": 53266553348,
+  "registry_job": 164957241714,
+  "registry_status": "success"
+}
