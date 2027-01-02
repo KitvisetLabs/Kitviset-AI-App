@@ -1,0 +1,17 @@
+name: R313 narrow model registry evidence
+on:
+  push:
+    paths:
+      - ".github/workflows/r313-registry-structural.yml"
+permissions:
+  contents: read
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python docs/model-registry/validate_registry.py
+
+# R313 corrected source: revalidate identical pinned registry metadata.
