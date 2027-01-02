@@ -1,0 +1,44 @@
+{
+  "round": 354,
+  "source_commit": "8232bdf2ad8483c6d4f621294923fa1ec2bf6739",
+  "source_repository": "KitvisetLabs/Kitviset-AI-App",
+  "workflow_runs": [
+    {
+      "run_id": 53333705880,
+      "name": "R354 scoped host evidence",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "run_id": 53333705767,
+      "name": "Mobile host prototype contracts",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "run_id": 53333705738,
+      "name": "Open-source records check",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "run_id": 53333705721,
+      "name": "R354 narrow model registry evidence",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "scoped_jobs": [
+    {
+      "run_id": 53333705880,
+      "job_id": 165169943374,
+      "packet": "quant and mobile separate"
+    },
+    {
+      "run_id": 53333705721,
+      "job_id": 165169942621,
+      "packet": "registry"
+    }
+  ],
+  "scope": "actual host stdout packets only; no hardware/device, sensing, finance or inference; distinct lanes"
+}
