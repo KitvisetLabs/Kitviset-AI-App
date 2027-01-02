@@ -1,0 +1,8 @@
+{
+  "initial_source": "1a1d91f5e8ddba9b2c1cf939f9397d600566e443",
+  "run": 53283970273,
+  "job": 165012892778,
+  "conclusion": "failure",
+  "error": "SyntaxError: unterminated string literal line3, duplicated quote when appending prior consumed token; quant step success mobile not executed",
+  "correction": "remove duplicate quote only; rerun exact corrected source and same registry validation"
+}
