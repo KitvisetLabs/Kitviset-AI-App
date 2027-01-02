@@ -1,0 +1,9 @@
+{
+  "round": 334,
+  "source": "b9ea0375bd2401a6da11639320d43c069570da78",
+  "run": 53309946391,
+  "job": 165094609344,
+  "result": "docs/model-registry/structural-validation-result-364-r334.json",
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "scope": "reference metadata structure only"
+}
