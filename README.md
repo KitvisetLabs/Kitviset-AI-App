@@ -8,6 +8,11 @@
 > [จากลมหายใจถึงภาวะผู้นำในโลกาธิบดี](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/ce5336f71b13d75cc9b5037b291c381f8ad69db2/PHILOSOPHY/PARAMI_FROM_BREATH_TO_LEADERSHIP_2027-01-02.md) · [สันติภาพจุฬามณี P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/33c912aefe45aedc663bcebbfacb6231352db575/RESEARCH/P008_PEACE_DECISIONS_2027-01-02.md) · [วิธีใช้กับงานวิจัยและแบบบันทึก](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md)
 
 > [!IMPORTANT]
+> **เป้าหมายหลักร่วม • เศรษฐกิจชุมชน เมืองใหม่ และอุตสาหกรรมแห่งอนาคต**  
+> ออกแบบการบันทึกล็อต ผลตรวจ เงื่อนไขรับซื้อและยอดสุทธิที่ผู้ปลูกตรวจสอบได้ผ่านอุปกรณ์ของตนเอง ใช้ข้อมูลรวมแบบสมัครใจประเมินการเติบโตของเมือง  
+> [แผนร่วมจากไร่สู่เมืองและเศรษฐกิจอวกาศ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [หลักฐานและข้อจำกัด](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md)
+
+> [!IMPORTANT]
 > **ยุทธศาสตร์วัสดุแห่งอนาคตจากเกษตรท้องถิ่น • ข้อมูลภาคสนาม**  
 > [ฟางข้าว • หญ้าแพงโกล่าแห้ง • ใบอ้อย](https://github.com/KitvisetLabs/Pangola-Grass/blob/9e80af256b4cfe7d605c5f304e8c6d80222d26c7/research/operations/PG_BIOMASS_FUEL_LOCAL_CARBON_SUPPLY_CHAIN_2027-01-02.md) → ศึกษาถ่านร่วมผลิตและทางเลือกแยกสารตั้งต้นสำหรับคาร์บอนไฟเบอร์ กราฟีน เพชรสังเคราะห์ และแบตเตอรี่ความจุสูง  
 > กรณีศึกษาแอป AI บนอุปกรณ์สำหรับบันทึกรหัสล็อต มวลแห้ง ผลตรวจและต้นทุนแบบออฟไลน์ ให้ผู้ปลูกอ่านหลักฐานและทักท้วงข้อมูลได้ก่อนส่งต่อ โดยไม่ต้องเปิดเผยพิกัดหรือข้อมูลส่วนตัว  
