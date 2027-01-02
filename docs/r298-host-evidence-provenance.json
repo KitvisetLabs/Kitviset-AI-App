@@ -1,0 +1,17 @@
+{
+  "round": 298,
+  "source_commit": "5fe59492209bd52e16bf4d5d95e68cbba0891625",
+  "run": 53271571797,
+  "job": 164973182596,
+  "scoped_status": "success",
+  "source_paths": [
+    "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r298-next-lineage-scope-v1/events.py",
+    "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r298-next-lineage-scope-v1/events.py"
+  ],
+  "evidence": "actual scoped CPU host logs only",
+  "broad_run": 53271571937,
+  "broad_status": "in_progress",
+  "registry_run": 53271571798,
+  "registry_job": 164973182818,
+  "registry_status": "success"
+}
