@@ -1,0 +1,13 @@
+{
+  "round": 289,
+  "source_commit": "74d09325285ac205a650d4d34dbc04ad53fe9248",
+  "run": 53203941582,
+  "job": 164757192238,
+  "scoped_status": "success",
+  "broad_run": 53203941547,
+  "broad_status": "success",
+  "registry_run": 53203941642,
+  "registry_job": 164757192878,
+  "registry_status": "success",
+  "evidence": "actual scoped CPU synthetic only"
+}
