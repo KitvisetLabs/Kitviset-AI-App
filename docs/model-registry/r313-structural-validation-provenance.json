@@ -1,0 +1,8 @@
+{
+  "source_commit": "15525a991b98a694cb00c26cf029c61a37866e89",
+  "run": 53287107612,
+  "job": 165022954793,
+  "conclusion": "success",
+  "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+  "scope": "metadata only"
+}
