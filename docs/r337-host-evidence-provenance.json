@@ -1,0 +1,15 @@
+{
+  "round": 337,
+  "source": "2d0246b0d2a50d1424423d89be4c694d0ebe1377",
+  "run": 53313420877,
+  "job": 165105500880,
+  "results": [
+    "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r337-next-lineage-scope-v1/validation-result.json",
+    "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r337-next-lineage-scope-v1/validation-result.json"
+  ],
+  "scope": "two independent synthetic offline host prototypes only",
+  "broad": {
+    "run": 53313420949,
+    "conclusion": "pending at archive"
+  }
+}
