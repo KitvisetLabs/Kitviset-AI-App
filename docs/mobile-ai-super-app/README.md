@@ -1,4 +1,7 @@
 # Mobile AI Super App
+
+> **บารมีจากความสำรวมและเสรีภาพของผู้ใช้** เมื่อผู้ใช้ไม่อนุญาตให้เข้าถึงข้อมูล แอปแจ้งผลต่อการใช้งานและให้เปลี่ยนใจได้อย่างไร [ดูเกณฑ์ทบทวนและตัวอย่างการส่งต่องาน](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md)
+
 ## Project vision and requirements
 
 **Status:** Concept / architecture specification — not yet implemented  
