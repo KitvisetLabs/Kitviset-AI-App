@@ -1,0 +1,17 @@
+{
+  "round": 305,
+  "source_commit": "70bda363820dd250ea83716f1fa4064a0ba35a57",
+  "run": 53279044701,
+  "job": 164997271407,
+  "scoped_status": "success",
+  "source_paths": [
+    "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r305-next-scope-anchor-v1/events.py",
+    "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r305-next-scope-anchor-v1/events.py"
+  ],
+  "evidence": "actual scoped CPU host logs only",
+  "broad_run": 53279044845,
+  "broad_status": "in_progress",
+  "registry_run": 53279044763,
+  "registry_job": 164997271577,
+  "registry_status": "success"
+}
