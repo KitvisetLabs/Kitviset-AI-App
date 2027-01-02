@@ -1,0 +1,13 @@
+{
+  "source_commit": "95301910659b952018fe6a55a0ee08ff932c20c9",
+  "run": 53295599473,
+  "job": 165049577395,
+  "conclusion": "success",
+  "prior_broad": {
+    "run": 53294784836,
+    "conclusion": "success"
+  },
+  "scope": "original A independent quant and Thai mobile local synthetic only; no live funds, network, models or device",
+  "broad_run": 53295599401,
+  "broad_status": "pending when checked"
+}
