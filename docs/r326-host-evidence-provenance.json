@@ -1,0 +1,14 @@
+{
+  "source_commit": "b157aa1714d885b750cd12bd7a66f6eee47f6dd8",
+  "run": 53301495800,
+  "job": 165068130285,
+  "conclusion": "success",
+  "prior_broad": {
+    "run": 53299919315,
+    "conclusion": "success"
+  },
+  "source_tree_note": "initial API tree creation timeout no ref change; exact files committed via incremental tree",
+  "scope": "original A independent quant and Thai mobile local synthetic only; no live funds, network, models or device",
+  "broad_run": 53301494723,
+  "broad_status": "pending when checked"
+}
