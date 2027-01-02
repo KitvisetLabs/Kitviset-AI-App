@@ -1,0 +1,15 @@
+{
+  "source_commit": "994690cee6e60121e4a6368e022f4a6cb917f5a1",
+  "run": 53284087764,
+  "job": 165013270390,
+  "conclusion": "success",
+  "initial_failure": {
+    "source_commit": "1a1d91f5e8ddba9b2c1cf939f9397d600566e443",
+    "run": 53283970273,
+    "job": 165012892778,
+    "scope": "quant executed success, mobile syntax failed before execution"
+  },
+  "scope": "original A independent quant and Thai mobile local synthetic only; no live funds, network, models or device",
+  "broad_run": 53284087806,
+  "broad_status": "pending when checked"
+}
